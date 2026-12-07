@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:54:01.725Z",
+  "generatedAt": "2026-12-07T19:05:37.699Z",
   "source": "Google News RSS",
   "topics": [
     {
@@ -7,52 +7,52 @@
       "label": "ENI",
       "items": [
         {
+          "title": "Adriano Alfani (AD Versalis) vende azioni ENI per oltre 333 mila euro",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYksxTFR5aENVbFRQZVY5NmVQam5kMUVBbUlMM09kcTU1cy1sQk5kOUQ1WHo5WlFScEhRWlQ5aEFVaFFXcjdwakZ2S3dOcGUza1kxZ3ByRDVuTnBrbkZhWGNSYlRXeTBvUG5EaXhGWVA1N1hFQ0JVaGtYRk15Y1JjdjdhNV9icWlldDhoa3FWZ0RMejY4UF9kSXFJWGhKa0pRakVpUDcta0FIbHE0Mk5tT2duby13YnMtMDJMdVExTlJLWFBhaG9XLUxuYw?oc=5",
+          "source": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
+          "publishedAt": "2026-12-07T17:02:00.000Z"
+        },
+        {
+          "title": "Eni stacca il dividendo straordinario da 1,3 miliardi di euro, pagamento previsto il 9 dicembre",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUEI4NUVZYkNZclMyYkN5ZVlkUVhybTZvemhOdFdwMVctY011RENhTGxpcFN1c0tzbzlxbEFwbTJRdE5HRWVxSG1DWjFla1hERXRqc3FMLVdHVGdOaElrVnROaXFoYUw2MktMNFhzbldFRE1PMjhwWHg4eG1MZHRaMTBOUHUtSU1kZ0FRNkp5S1ZvR00?oc=5",
+          "source": "Yahoo Finanza",
+          "publishedAt": "2026-12-07T10:08:01.000Z"
+        },
+        {
+          "title": "Eni stacca oggi il dividendo straordinario da 0,46 euro: calendario, rendimenti e giudizi degli analisti",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVlVbkRTaTlRbHBLd2hZS0sxd20wZy1tbk5La0FZaC1NRGJsODNHa2k0UU5fLWJrS1NlQXk1bGgzcUNaV01xZzRUbTVlTlJ4LVVKOW82ODZFUURveTNFT0hqWndtWVdkOXB3WDBYbkxFelQ5VFNHZFJ4cVU2Nk1aTzRGeXlEVmtOMWdsT1hGU3htODg2Rmg0WVRSbmZ3RE9qRTZjV0FqUzk1SGx4LTN0dQ?oc=5",
+          "source": "Benzinga Italia",
+          "publishedAt": "2026-12-07T09:54:06.000Z"
+        },
+        {
+          "title": "Eni stacca oggi il dividendo straordinario: cedola extra per gli azionisti",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaUtBcUZVQVNfTWRuRGEwWl9Gb24wTXd5N20yUzlFeEpaVnh0LUY2V0hyUzJWell1VjZVc2laQ25qLU1oZEpsdzBpQWJLd3VCQTUxQ05FNXdrMjU2RU1hZTVrNUduSk94VWpDaEZtVDhfa1B3cTQ3VllfYmJ1VS1rWlRwVTVjTUVwRXg4WjVacWx6aUJJRU9IRTBFdEdMUGp4SkIzdA?oc=5",
+          "source": "OraFinanza.it",
+          "publishedAt": "2026-12-06T23:04:00.000Z"
+        },
+        {
+          "title": "Azioni Eni: dividendo extra 0,46 €, ultimo giorno il 4/12",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwZHVwRXhSNnM3ZWJsOGJlYUtjR1Joc2VmRGs4dmF5QXdmY0hLRVJWc1FPbkFLUE5maW5xYVN2ZEhmMUxJWlNvOWdGbl9EckU5NkE?oc=5",
+          "source": "Rankia IT",
+          "publishedAt": "2026-12-04T16:35:13.000Z"
+        },
+        {
+          "title": "Eni prosegue il buyback e acquista azioni per EUR124 milioni",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNDRrNnBWS1ZwUXBISi15aGxOOXQxRExjSVIzUzZyUzQ5ZV9rbFYzbVJlWFRGUkQ5TktIaVlRdWRzMHR0LWVxZU03czVrUkd3ZGVUY1ViRVBZMW9yaFU5NlRvMzBEU2FMcjlqbVZHN1Q4Y041aGNqeHJ1SlZHTXVBNjlJX1d3Q3lKd0dsNXl1QWR4UGVuNG01bC1zdGFXTmZsMnhTSkRnaFNYeVVkdWl1RkJSN20zdw?oc=5",
+          "source": "MarketScreener Italia",
+          "publishedAt": "2026-12-04T08:00:00.000Z"
+        },
+        {
           "title": "ENI, approvato un dividendo straordinario di 0,46 euro",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON25fdWhHUW9hSnpwOHU0a0hqcWRYYnVlTHNzSHAtd2E2WFhGSXpMQVIteng2TVRGSnV6bnVuNGtCa0VrR0Z2akhLbjMwWWJERk5xWGJSenV4TmZtMW45S255NW5oaDVTdHgyM0xSb1g3Ymo1ekdEaGtiOXd4OTFsZUxkYkxWdlV4NFEwVE02ZUJpQjVmRUE?oc=5",
           "source": "SoldiOnline.it",
           "publishedAt": "2026-12-04T07:29:00.000Z"
         },
         {
-          "title": "ENI, acquistate 5.164.554 azioni proprie tra il 24 e il 27 novembre 2026",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEV4S3Z0bUhBcTJWd0NkSG9MTUpaUDFKeXlyZjhBaXRpeV9ZRlhPT2Q0ZnBILTBXWDRGNDA1WXVEX1RmaUdGYzFCbTZuUmtZRGkyYVBlTXlyenIwY3FFbVVtdUpYcExfTERwWWs4V3BoR0x5eXg5ZHpQcmdFV2F3NEhUc1YxWFlPeFV1UU1pdHFoOUpNMjhuYjhpNHo?oc=5",
-          "source": "SoldiOnline.it",
-          "publishedAt": "2026-12-02T11:46:00.000Z"
-        },
-        {
-          "title": "Le azioni Eni salgono grazie allo slancio rialzista, ma gli indicatori segnalano condizioni di ipercomprato",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSkduZjFiQXRCa1N5SU1kd0QwbzhrSGJIUmZFQk1vbG9ZQk56U2l0dzBtZzJ2ek9BMnZzX25jYzZyUjJTLWdtY2RYQVVmOWpEbnBBRk0tcUF3NXFCMkhCMlRfNmczdjZvMXh0SHZKb3I0NDNpWjNRcXgtZHJaUklzWHFmaVFvRnpvM2NDaDhqaE4?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-12-02T08:07:36.000Z"
-        },
-        {
-          "title": "Dividendo Eni 2026: Ammontare e date stacco",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9uQVRDcGtlS3h5MGFyVHFTdmNscEtRcGNiUjlXVUZhdmgwQjNyWHpXRVJ4dlJEbk5rR2ViUm9kemFjTGo0Q1RWMlFnODE4aldWSklXczdmWk5vNWZtRnkzMmRxZGZLY2tqTTVrRTNzaXBLR1dfZ1RQR25hcw?oc=5",
-          "source": "OraFinanza.it",
-          "publishedAt": "2026-12-01T08:00:00.000Z"
-        },
-        {
-          "title": "Dividendi ENI: tutte le cedole dal 2000",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQTg2QjBGTV9nVHJmMHRBZVZlb0hPVFpwVHRwNmROQlFaZWJMRTdhWEhNZ3FROEUyb3MtRnVLUjJYR0xCVmxXMHFJU3B1QVdKTVdFLW9QNmk5ZEU4eEotcVZITHdYTUtQcnVrMXdBSVlNZFRMa3pGRU92VTJhakNZcWVYSQ?oc=5",
-          "source": "SoldiOnline.it",
-          "publishedAt": "2026-11-25T13:32:00.000Z"
-        },
-        {
-          "title": "Analisi tecnica delle azioni Eni: la pressione dei venditori pesa e il prezzo scende sotto le medie chiave",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3VneGdzT2xUUnMtdlVIeU1hbWVxWDFDZFdOaWpuWF9WS04zdTlkVy1TdVJtcGZVWVdZd2JiOElETlpDVlZUOWQ2bVBBWmQ2dGcxUUNyNDVNQnNQamRIZ216Q0xIMUJNMzYxWEVPUWFHSi05NnRKc01HWGhlQ1BTemczUlNkV1NNOG9DWXFR?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-11-24T08:03:31.000Z"
-        },
-        {
-          "title": "Le azioni Eni riusciranno a mantenersi sopra il supporto a €23,11 mentre la pressione dei venditori persiste?",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdDg4bTRMMzctZnotZXBCLWJVM3ozLWZRREs2a0t6ei03XzVpSTJpZ1pEWTN0LTEzSmxxUFFIRFk4Nk1kNDN6SDRpM183a1FSU3lQMmpiRnlHZVdKNE4xVTBMZ1FKR21rNE1FSDdwbVJOX0F3blFWSmRZQW5SbWt3VG95UFJrczVFZzhDVkx3?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-11-23T08:02:23.000Z"
-        },
-        {
-          "title": "Dividendo ENI 2027: calendario, ammontare e rendimento della seconda tranche",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVlk0REcyLUdXZm5IYWJ0RmdSQzQ3bEZEM242cGpDUTZoMHNMWUN5LVBGZDdwaEt4eVo5TmdtSTRON1pKaW83VHdESU9pNGtYZzF6SGtjdVZESUVGNXNKV0QtRlhnZ2Z5UldpRHAyTnkxTFFVNkRSY1dVTE1uWmJ5dXNUU292T2xZSDAzajNCV3REeEstRmNCT2d6S0h0cXN1R3RGc203Qjk?oc=5",
-          "source": "SoldiOnline.it",
-          "publishedAt": "2026-11-23T08:00:00.000Z"
+          "title": "Eni, acquistate azioni per 124 milioni di euro nella seconda tranche del buyback",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTE03X2psYWgtOVREVDBYcXkxcHN4aF8yOTJ6SzBrTnZRZEcyZVpta3phc1FjWS04bkExR3kwS0FiUkkxVDlOX0VZaGNWZkpkeVhJZmw4VllMY0E0OWd1TTlvaXBsQ2NTak5fTnk5VFJMb1lBSzhHZWdzMnpFWWFNYW1jWkhDRHVHNkVSUHpJYlhOZU9yT2I4RFVkZll6MHdFZExyc3NPYW5WcnZPQ0ZHSUo5NGp0Qk92cEpNaG1aUUlETlRTM0V5eHJB?oc=5",
+          "source": "la Repubblica",
+          "publishedAt": "2026-12-02T12:04:00.000Z"
         }
       ]
     },
@@ -61,28 +61,22 @@
       "label": "ENEL",
       "items": [
         {
+          "title": "Migliori azioni energie rinnovabili 2026: i 6 titoli",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zeEdsQUFfTUxncWlDY2tOLVVTcExqSE9CQVZnaHZKOWJ4TFVfZVFqLWNZTmZwR1FTZWk0VkNzdWZoeXUweEZMZ2RyRmc1eks2U2ROMV9Raml6MGprcDJYbmZlcHNEX1hq?oc=5",
+          "source": "Rankia IT",
+          "publishedAt": "2026-12-03T22:16:07.000Z"
+        },
+        {
           "title": "Enel, Naturgy e Orsted: 45 miliardi per le acquisizioni. Ecco le utility su cui punta Citi nel 2027",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNUJGNy0xSy1jT19GdGdKem8zbXI1OEp0bFFVdTFqay1Wa29CU2ctTGxXVzdySENueUxPMzRaNFp3MzFwTU8xWkYxRlZQZEE5YVQ1RnlNdzhYYjNFUk5vWVJWMldBZ09laTBacjRDZnhhLTVISWgyZ3dsOEl6YmVwMFZHYTg0YXJZallxOFJBZ1FOS0lqc2I4MF9GT29qRnV3MTkxU0gwTUtPdno2cVdiLWxlakxvbG1UaU1UNE9RcVo5d1luZGxBRGF3SWZlU3BnY2ZremJRWDFZbWtDWHc2aWNyMA?oc=5",
           "source": "Milano Finanza",
           "publishedAt": "2026-12-03T10:10:00.000Z"
         },
         {
-          "title": "Le azioni di Enphase Energy perdono oltre il 7% dopo la vendita di 1.000.000 di azioni da parte del direttore Rodgers",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSVU5c1lzeEUyTEFGaXFTZ3JJb1pfblRFYnhkeFhVU29jclFwaExhYnVzOHdySFRzckR4VkZ5eTVydTcwVTNrTmQ2dlNFSXliM0FFcEdXb1lSdlltMEg1YVlEOTliYUxkak44ZTU3SVFJWWstaDIyLS1JczV5TS1sdWtRZ2pTVDc4ZnptSjRsaDVDS1pWZ0w3Vw?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-11-20T17:19:40.000Z"
-        },
-        {
-          "title": "Azioni energie rinnovabili: le migliori da comprare nel 2026",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zeEdsQUFfTUxncWlDY2tOLVVTcExqSE9CQVZnaHZKOWJ4TFVfZVFqLWNZTmZwR1FTZWk0VkNzdWZoeXUweEZMZ2RyRmc1eks2U2ROMV9Raml6MGprcDJYbmZlcHNEX1hq?oc=5",
-          "source": "Rankia IT",
-          "publishedAt": "2026-11-19T11:50:03.000Z"
-        },
-        {
-          "title": "Azioni Enel novità 3 Novembre: IRAP al 5%, target price",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53MGIzM2dVWm5oVW5VNGthNTVWd0ZyYVFDVE5hSkp6bUxlQjZyb3FYUVc2MkpGLVNNalZMTDN1OHpZMnE4bFI2bWZIdXRmNlJfd1B2VGpCZ1hzaXotQ3A2eXdvc3B0c1B3dWZpVGZ4b1k?oc=5",
-          "source": "Finanza Italiacom",
-          "publishedAt": "2026-11-10T08:00:00.000Z"
+          "title": "NANO Nuclear Energy Inc.: azionisti, dirigenti e profilo società | NNE | US63010H1086",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON2doMGhobi13LTlQaU5KYlQxQXllLUctMTFBaUZWZTVwUjlXRFBQdEZWRUVwamJ6Wk1rbDZzVWFtalJRYURJVVNHYTI2NERQR2NXSE9BYU9Gemh5MTlzc0ZEdkNfUS1PU1dJdHg0cVpoNnRwOXJoLWxla2EzOW5wRDZkQTVnNGlmd0ZsajYxZGVBLWg2?oc=5",
+          "source": "MarketScreener Italia",
+          "publishedAt": "2026-11-27T08:00:00.000Z"
         },
         {
           "title": "Azioni ENEL (ENEL.MI): Quotazione, Dividendi e Target Price",
@@ -107,6 +101,12 @@
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTdveFF1bTFvckR0djhWLXZfSXIyVk5acDVJeGlJOEs3N3lpR2xWNGp5NjJrd25pQlZRX1FCNVVhelhCeU1SMzg5Z1B2enYya21keG5HbEIzZl9zY29hNnZYdGdTalRhMUdDVVBWeXBVTV9UM3hkWXZpR2IxcjQxUEZQblpjeVFGVGJRd0JSZkJFWHFuZVJISzlET3hLdVh6N25nTFlrLUFFRzNQamx0d3diU0MxVVhzZmh3VmlGblpwa25nQ2lVZQ?oc=5",
           "source": "MarketScreener Italia",
           "publishedAt": "2026-10-20T07:00:00.000Z"
+        },
+        {
+          "title": "Azioni Enel 16 ottobre 2026: quotazione e target price",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqMnIyWDl1dDFDaHBCX1hvQVJObmNGV1lIRDBQNnd5aEdZX1pOaFdRWkwyUnBhTzUtNHF3cWNkdm8zYS1RV0JGYms2djU3ejhBVHZDbTZ2UTk1cjY1a2ZnZVhTd0JpOWhwZDVLeWJoOHA?oc=5",
+          "source": "Finanza Italiacom",
+          "publishedAt": "2026-10-16T07:00:00.000Z"
         }
       ]
     },
@@ -116,33 +116,33 @@
       "items": [
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNlpGRzFZcDdDZ1BCcVBSY1VxM0lWa3d6d0NtWi1EVHRhVzJmUHo0Y2tmcWdEQkxfUm01Wld6cUF0MWRtUWtENWIxTUtQSjJnSjlqZUh0VWE1ZGJGdTgtaEExbFc0QkJsVTNUREZXMWl2UzlGbUI1Ukk1UlBDNkxoTmZYYw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rU2RicHFXeG1Ib2F3OWdkUVFjODZ0OFFta3RtQ0IzTW9oSmhzZ0ZtWF9pd3ZiMjdEZ2JpcE00ZnVYeHJOMmkwbzA1M19KMlg3ZVZJUkJ6Y3AxOFgtZVZkcktHX0V2QQ?oc=5",
           "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-12-03T06:29:55.000Z"
+          "publishedAt": "2026-12-04T10:35:55.000Z"
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaFFiR3F3a3NNUVJmcTM1VUZKUjdNR2VSQ2pWM0xlVDhNUWZiOFBWRDFYTHYycWFMLWJQY05fOVF0Y0ZrVFZ3M0ppQW9xWEZFLW93aFJDRzVuRGlWNEc0MEVZU3JOTTdrN0dKSG9hVnFVVGJDNy10ZmgzVHh4SnFQN2pTZmVKQQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11eTFMcl9ueGNKSWNyQWdOMGZraTdvRlMzRmNrV0FpN0pWMVFERll6ZzR0TklRSXpzVG8zeHdBTkpSSW0yY0tRMks0bEhwcDRxanplZjNBTlkzVVNoTjNXdmR1bkwwNElVVTY4dV9hNXBYMmNLd01sOTE3aw?oc=5",
           "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-12-02T05:00:21.000Z"
+          "publishedAt": "2026-12-03T04:06:30.000Z"
+        },
+        {
+          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3dWZEstMXNBcXhnOWEwN0NQOUl4MkJpOHZTTWp4c04tWmh4YVdXMWNXaDVfckw4NEJzV04xRVlkTUZNV3p4ZC1IRWVDejRONnpwdzJnTW1aQ0EtSWxfSzVvWmd0QUtwdFU2eVdGSS1oZU5fazJwZ3dDamtEMHA3VkFUdw?oc=5",
+          "source": "Staffetta Quotidiana",
+          "publishedAt": "2026-12-03T02:00:30.000Z"
+        },
+        {
+          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQeUlqdnAxd19mYTlHQlg2TnRjUUhWWVZfUjk2aHg2dkxPUDNLc2FRbko5WDBYQVREOWJXRGNlWW5hMVg4WnFOWmFrOHh0OUNtc0dLRXQ3bzV6bXM5ZXRGS2F0dzhKOWR1UjRuZER2cmFyTE9xV0Y4?oc=5",
+          "source": "Staffetta Quotidiana",
+          "publishedAt": "2026-12-03T01:36:25.000Z"
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FOGVIdnJKcGlKbFRLMUNxRnJfRWJDMTFrM1JjZTZhTW56SjFqcWlpT3k3Wm11Rjh0bkVlT0Uta0RNcV9tN3BhWG0xc0dyRDJsaWRMQmd5QWZJN0s2cUEzbW1sVmJPdw?oc=5",
           "source": "Staffetta Quotidiana",
           "publishedAt": "2026-11-23T10:33:59.000Z"
-        },
-        {
-          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtVnp3aUphaTF6X2FZWmVJZWNBX2pRYXBMM0hRUmYyeVR1Nm82QmR5ZzhMOHRWVlFZMUJ4b05pYTFtZ2pQWERQYmNsYkNMR1g5aG9kbDVsRUR2Z2RKVlZqSnZLemFUQQ?oc=5",
-          "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-11-20T11:01:49.000Z"
-        },
-        {
-          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tazRQeWlMa0plQmVsbzhXYTNIWWwtTkF1YUFkSEY3c3dPMVViV1hpLS1hVEo3OTNGNm13TkRaNm90RjdFUUZHd2VzRHRBZEhVX0ZRTm5wOWpRdTlEX1dLNXZZMTlRUQ?oc=5",
-          "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-11-13T08:00:00.000Z"
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
@@ -157,10 +157,10 @@
           "publishedAt": "2026-11-03T08:00:00.000Z"
         },
         {
-          "title": "Prezzi Azionario FtseMIB: Snam Rete Gas, Serie Di Resistenze A 6.162, 6.220 E 6.274",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdkRlV1paOF9ieVZXaXJwQjJrd2lhT2FkcFdMVk9zcFdCaGRBaVc2QUpyRGhpZnVDMGpOdlpsVmJHVE1UdFc1anpIVUxvWHNKNHg2Qjc4QTF2dF95N0Y3LTdmQnBIem85ekUtZHdFOWMzQ29PWE1xMWxlRnFEMG5LWUYwMVhma2w2MmE0SjVQQlJnMVM4cDZ3ZERKX0JJV0hrSThlWjk0YkRIOUd2REE3SWZZRXFScDd5SDQzNEh1U2NnUG9zaWt3Sg?oc=5",
-          "source": "FXEmpire",
-          "publishedAt": "2026-10-30T07:00:00.000Z"
+          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UYXBIS2h6ajVQS2tYU0JqU2swY1VyS05tcE9XWjVNZFlsZXpCWFA0WXdzWWZzZzJiWjNtLW1UV3NSdk9pLVFWSElidlpUYmdYNFN0b2JtYzNZdWpZbkFPVUxsMWlKZw?oc=5",
+          "source": "Staffetta Quotidiana",
+          "publishedAt": "2026-11-02T08:00:00.000Z"
         }
       ]
     },
@@ -283,12 +283,6 @@
           "publishedAt": "2026-12-01T10:38:12.000Z"
         },
         {
-          "title": "Dove investire oggi: miglior investimento attuale | Novembre 2026",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSVY4UkxDajM5TFNBOFlFazJyVy1xM2l5M0NaZjRrS1FGRkZtZHJYWEpCc2JDcXlHZzVIbmVFNC1nN24zV3hFNWJMTHJsVU5tTTVlNWo5a1BlUkRqeEVESEpXTnFXN2hZeWE2YVpPd2hiRFI5ZC0xc0ZDQW1pN01qY1RkQ2ZhSmpRekFFM09rYnFCY2V5ZGlXLUdBdkNSV05LcWtZWEdERmt0QzA?oc=5",
-          "source": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
-          "publishedAt": "2026-11-13T08:00:00.000Z"
-        },
-        {
           "title": "Come andrà lo spread e cosa succederà ai Btp",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHYxZ1dzVmIyM3hwT3NLRmRzRjVWZjE1MVdZd1MzZHIxaTlHM3VkakVFT2MxSmNwS01fdEJpdFdEVC1acTRsc25GMUN2N0VZS0x6a2YxTXYxUWNrMGJCWDlsbEM3OGxuZHlRdkF4Sl80SkxfaTFPQnFmelFqSktBQ1B1M2k?oc=5",
           "source": "Startmag",
@@ -323,6 +317,12 @@
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV0JQOFYzcEx3SlJOc3R4OERhQ1g4ZjRtNUZjdHpMQV9fQjZtNFJTX3EtaFFIcHBYXzNpSjRIazVFWjRkdGNJUkxueEFxLS1fdnlrdjhmcUhHN2ozUm5BalkydHBmZXVDSnQzY01KdVZ4TnZ2UlZic1NmSWY3d3JzQnU5SGhwSFJtMHA1emYxZ2xnTFdqTjA4aTVmbFR2bGxUOW5uTk5MSHJyUUhXVEdwVkZ4UEJtaWs5SXY0?oc=5",
           "source": "Morningstar",
           "publishedAt": "2026-10-05T07:00:00.000Z"
+        },
+        {
+          "title": "Perché i titoli di Stato italiani sono ok",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVRGMWlNMDd4TzlzYURKSTdrZHVoM0Fzc1NGazhybkp5cUlPSEtJRGozVGdhWnhJSDdyRU1Oc2NwbmFhV01kZWNzMlowZUl2bnc0czRGTmgyOTZkYmtmbi1IVm9lVGlUMW5tZUlVTDNaMWZKTzUxVkxEeDFuUlN1WQ?oc=5",
+          "source": "Startmag",
+          "publishedAt": "2026-10-03T07:00:00.000Z"
         }
       ]
     }
