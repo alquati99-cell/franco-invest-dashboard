@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:25:27.505Z",
+  "generatedAt": "2026-12-10T06:27:20.465Z",
   "base": "EUR",
   "fx": {
     "EUR": 1,
@@ -10,96 +10,48 @@
   },
   "counts": {
     "total": 78,
-    "resolved": 54,
-    "manual": 24
+    "resolved": 50,
+    "manual": 28
   },
   "prices": {
-    "IT0005421703": {
-      "price": 72.77,
-      "currency": "EUR",
-      "changePct": -0.23,
-      "name": "Btp Tf 1,8%",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:obbligazioni"
-    },
     "IT0005680753": {
-      "price": 98.97,
+      "price": 98.829,
       "currency": "EUR",
-      "changePct": -0.02,
+      "changePct": -0.004,
       "name": "Cct-Eu Fr Eur6m+0,8% APR. 2035",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:obbligazioni"
-    },
-    "IT0005491250": {
-      "price": 101.13,
-      "currency": "EUR",
-      "changePct": -0.05,
-      "name": "Cct-Eu Tv Eur6m+0,75% ot30",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:obbligazioni"
-    },
-    "IT0005554982": {
-      "price": 102.59,
-      "currency": "EUR",
-      "changePct": 0.06,
-      "name": "CCT-EU-TVEU6M-15-OT-31",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:obbligazioni"
-    },
-    "CCT-EU-TVEU6M-15-OT-31": {
-      "price": 102.59,
-      "currency": "EUR",
-      "changePct": 0.06,
-      "name": "CCT-EU-TVEU6M-15-OT-31",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:obbligazioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:IT0005680753.SG"
     },
     "LU0109666635": {
-      "price": 14.37,
+      "price": 14.38,
       "currency": "EUR",
-      "changePct": 0.244,
+      "changePct": 0.314,
       "name": "FONDITALIA BOND GL. E.M.",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P00000UCO.F"
     },
-    "IT0005365165": {
-      "price": 99.23,
-      "currency": "EUR",
-      "changePct": -0.02,
-      "name": "Btp Tf 3,00% Ag29 Eur",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:obbligazioni"
-    },
-    "BTP-TF-3-00-AG29-EUR": {
-      "price": 99.23,
-      "currency": "EUR",
-      "changePct": -0.02,
-      "name": "Btp Tf 3,00% Ag29 Eur",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:obbligazioni"
-    },
     "IT0005707689": {
-      "price": 98.33,
+      "price": 98.13,
       "currency": "EUR",
-      "changePct": 0.09,
+      "changePct": -0.003,
       "name": "CCT 15 APRILE 2036",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:obbligazioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:IT0005707689.SG"
     },
     "LU0771412946": {
-      "price": 9.324,
+      "price": 9.305,
       "currency": "EUR",
-      "changePct": 0.097,
+      "changePct": -0.107,
       "name": "FONDI ITALIA BOND US S",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P0000W2AJ.F"
     },
     "LU0814405493": {
-      "price": 8.557,
+      "price": 8.563,
       "currency": "EUR",
-      "changePct": 0.246,
+      "changePct": 0.316,
       "name": "FONDI ITALIA BOND GLOBAL EMERGIN MARKET S",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P0000XP0S.F"
     },
     "LU1422817830": {
@@ -107,39 +59,39 @@
       "currency": "EUR",
       "changePct": 0.203,
       "name": "FONDI ITALIA FINANCIAL CREDIT BOND S",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P00018BDG.F"
     },
     "LU0553726596": {
-      "price": 8.424,
+      "price": 8.436,
       "currency": "EUR",
-      "changePct": 0.31,
+      "changePct": 0.452,
       "name": "FONDI ITALIA EURO CORPORATE BOND S",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P0000S2QO.F"
     },
     "IT0003128367": {
       "price": 10.044,
       "currency": "EUR",
-      "changePct": 1.56,
+      "changePct": 1.547,
       "name": "ENEL",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:ENEL.MI"
     },
     "ENEL.MI": {
       "price": 10.044,
       "currency": "EUR",
-      "changePct": 1.56,
+      "changePct": 1.547,
       "name": "ENEL",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:ENEL.MI"
     },
     "FR0000121667": {
       "price": 173.4,
       "currency": "EUR",
       "changePct": 2.573,
       "name": "ESSILORLUXOTTICA",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:EL.PA"
     },
     "EL.PA": {
@@ -147,7 +99,7 @@
       "currency": "EUR",
       "changePct": 2.573,
       "name": "ESSILORLUXOTTICA",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:EL.PA"
     },
     "IE00B4BNMY34": {
@@ -155,7 +107,7 @@
       "currency": "USD",
       "changePct": 3.513,
       "name": "Accenture plc",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:ACN"
     },
     "ACN": {
@@ -163,7 +115,7 @@
       "currency": "USD",
       "changePct": 3.513,
       "name": "Accenture plc",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:ACN"
     },
     "US0846707026": {
@@ -171,7 +123,7 @@
       "currency": "USD",
       "changePct": -0.776,
       "name": "Berkshire Hathaway Inc. New",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:BRK-B"
     },
     "BRK-B": {
@@ -179,7 +131,7 @@
       "currency": "USD",
       "changePct": -0.776,
       "name": "Berkshire Hathaway Inc. New",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:BRK-B"
     },
     "US67066G1040": {
@@ -187,7 +139,7 @@
       "currency": "USD",
       "changePct": -12.457,
       "name": "NVIDIA Corporation",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:NVDA"
     },
     "NVDA": {
@@ -195,7 +147,7 @@
       "currency": "USD",
       "changePct": -12.457,
       "name": "NVIDIA Corporation",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:NVDA"
     },
     "US6745991058": {
@@ -203,7 +155,7 @@
       "currency": "USD",
       "changePct": -2.996,
       "name": "Occidental Petroleum Corporatio",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:OXY"
     },
     "OXY": {
@@ -211,7 +163,7 @@
       "currency": "USD",
       "changePct": -2.996,
       "name": "Occidental Petroleum Corporatio",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:OXY"
     },
     "US5949181045": {
@@ -219,7 +171,7 @@
       "currency": "USD",
       "changePct": -3.914,
       "name": "Microsoft Corporation",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:MSFT"
     },
     "MSFT": {
@@ -227,7 +179,7 @@
       "currency": "USD",
       "changePct": -3.914,
       "name": "Microsoft Corporation",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:MSFT"
     },
     "DE0008404005": {
@@ -235,7 +187,7 @@
       "currency": "EUR",
       "changePct": 0.468,
       "name": "Allianz SE                    v",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:ALV.DE"
     },
     "ALV.DE": {
@@ -243,47 +195,47 @@
       "currency": "EUR",
       "changePct": 0.468,
       "name": "Allianz SE                    v",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:ALV.DE"
     },
     "IT0003153415": {
       "price": 6.096,
       "currency": "EUR",
-      "changePct": -0.52,
+      "changePct": -1.709,
       "name": "SNAM",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:SRG.MI"
     },
     "SRG.MI": {
       "price": 6.096,
       "currency": "EUR",
-      "changePct": -0.52,
+      "changePct": -1.709,
       "name": "SNAM",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:SRG.MI"
     },
     "IT0001233417": {
       "price": 2.161,
       "currency": "EUR",
-      "changePct": 0.14,
+      "changePct": -3.441,
       "name": "A2A",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:A2A.MI"
     },
     "A2A.MI": {
       "price": 2.161,
       "currency": "EUR",
-      "changePct": 0.14,
+      "changePct": -3.441,
       "name": "A2A",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:A2A.MI"
     },
     "US0304201033": {
       "price": 157.17,
       "currency": "USD",
       "changePct": 2.471,
       "name": "American Water Works Company, I",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:AWK"
     },
     "AWK": {
@@ -291,7 +243,7 @@
       "currency": "USD",
       "changePct": 2.471,
       "name": "American Water Works Company, I",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:AWK"
     },
     "US02079K3059": {
@@ -299,7 +251,7 @@
       "currency": "USD",
       "changePct": -3.432,
       "name": "Alphabet Inc. Class C",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:GOOG"
     },
     "GOOG": {
@@ -307,7 +259,7 @@
       "currency": "USD",
       "changePct": -3.432,
       "name": "Alphabet Inc. Class C",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:GOOG"
     },
     "US68389X1054": {
@@ -315,7 +267,7 @@
       "currency": "USD",
       "changePct": -7.314,
       "name": "Oracle Corporation",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:ORCL"
     },
     "ORCL": {
@@ -323,7 +275,7 @@
       "currency": "USD",
       "changePct": -7.314,
       "name": "Oracle Corporation",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:ORCL"
     },
     "FR0000121014": {
@@ -331,7 +283,7 @@
       "currency": "EUR",
       "changePct": -0.74,
       "name": "LVMH",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:MC.PA"
     },
     "MC.PA": {
@@ -339,7 +291,7 @@
       "currency": "EUR",
       "changePct": -0.74,
       "name": "LVMH",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:MC.PA"
     },
     "US0378331005": {
@@ -347,7 +299,7 @@
       "currency": "USD",
       "changePct": 0.376,
       "name": "Apple Inc.",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:AAPL"
     },
     "AAPL": {
@@ -355,135 +307,135 @@
       "currency": "USD",
       "changePct": 0.376,
       "name": "Apple Inc.",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:AAPL"
     },
     "IT0005239360": {
       "price": 80.8,
       "currency": "EUR",
-      "changePct": 2.28,
+      "changePct": 0.698,
       "name": "UNICREDIT",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:UCG.MI"
     },
     "UCG.MI": {
       "price": 80.8,
       "currency": "EUR",
-      "changePct": 2.28,
+      "changePct": 0.698,
       "name": "UNICREDIT",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:UCG.MI"
     },
     "LU0533033238": {
       "price": 599.84,
       "currency": "EUR",
-      "changePct": -0.84,
+      "changePct": -0.574,
       "name": "Amundi MSCI Wld H Care UCITS ET",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:etf"
+      "asOf": "2026-12-10",
+      "source": "yahoo:HLTW.MI"
     },
     "HLTW.MI": {
       "price": 599.84,
       "currency": "EUR",
-      "changePct": -0.84,
+      "changePct": -0.574,
       "name": "Amundi MSCI Wld H Care UCITS ET",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:etf"
+      "asOf": "2026-12-10",
+      "source": "yahoo:HLTW.MI"
     },
     "IT0001250932": {
       "price": 3.726,
       "currency": "EUR",
-      "changePct": 0.16,
+      "changePct": -1.167,
       "name": "HERA",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:HER.MI"
     },
     "HER.MI": {
       "price": 3.726,
       "currency": "EUR",
-      "changePct": 0.16,
+      "changePct": -1.167,
       "name": "HERA",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:HER.MI"
     },
     "IT0000072618": {
       "price": 5.803,
       "currency": "EUR",
-      "changePct": 2.08,
+      "changePct": -0.854,
       "name": "INTESA SANPAOLO",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:ISP.MI"
     },
     "ISP.MI": {
       "price": 5.803,
       "currency": "EUR",
-      "changePct": 2.08,
+      "changePct": -0.854,
       "name": "INTESA SANPAOLO",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:ISP.MI"
     },
     "IT0003796171": {
       "price": 24.4,
       "currency": "EUR",
-      "changePct": 2.52,
+      "changePct": 0.082,
       "name": "POSTE ITALIANE",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:PST.MI"
     },
     "PST.MI": {
       "price": 24.4,
       "currency": "EUR",
-      "changePct": 2.52,
+      "changePct": 0.082,
       "name": "POSTE ITALIANE",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:PST.MI"
     },
     "IT0003132476": {
       "price": 24.655,
       "currency": "EUR",
-      "changePct": 0.59,
+      "changePct": -2.318,
       "name": "ENI",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:ENI.MI"
     },
     "ENI.MI": {
       "price": 24.655,
       "currency": "EUR",
-      "changePct": 0.59,
+      "changePct": -2.318,
       "name": "ENI",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:ENI.MI"
     },
     "IT0005495657": {
       "price": 5.256,
       "currency": "EUR",
-      "changePct": 3.06,
+      "changePct": 1.979,
       "name": "SAIPEM",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:SPM.MI"
     },
     "SPM.MI": {
       "price": 5.256,
       "currency": "EUR",
-      "changePct": 3.06,
+      "changePct": 1.979,
       "name": "SAIPEM",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:SPM.MI"
     },
     "LU0058496836": {
-      "price": 8.644,
+      "price": 8.686,
       "currency": "EUR",
-      "changePct": -3.505,
+      "changePct": -3.036,
       "name": "FONDITALIA EQ. PACIFIC EX JAPAN",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P00000UBV.F"
     },
     "LU0109666981": {
-      "price": 23.339,
+      "price": 23.405,
       "currency": "EUR",
-      "changePct": -3.434,
+      "changePct": -3.161,
       "name": "FONDITALIA EQ. GL. E.M.",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P00000UCE.F"
     },
     "LU0072913022": {
@@ -491,47 +443,47 @@
       "currency": "EUR",
       "changePct": -0.141,
       "name": "UBS LUX. EQ. GREATER CHINA",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:UBFN.F"
     },
     "IT0005218380": {
       "price": 13.87,
       "currency": "EUR",
-      "changePct": 0.95,
+      "changePct": -0.787,
       "name": "BANCO BPM",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:BAMI.MI"
     },
     "BAMI.MI": {
       "price": 13.87,
       "currency": "EUR",
-      "changePct": 0.95,
+      "changePct": -0.787,
       "name": "BANCO BPM",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:BAMI.MI"
     },
     "LU0579995191": {
-      "price": 16.6,
+      "price": 16.69,
       "currency": "EUR",
-      "changePct": 0,
+      "changePct": 0.542,
       "name": "BLACK ROCK EURO EQUITY EUR DIS",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P0000SB48.F"
     },
     "LU0147408487": {
-      "price": 107.91,
+      "price": 108.84,
       "currency": "USD",
-      "changePct": -3.272,
+      "changePct": -2.438,
       "name": "BALCK ROCK WORLD TECHNOLOGIES E2 USD",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P00000SK7"
     },
     "LU1093290960": {
-      "price": 169.29,
+      "price": 169.46,
       "currency": "EUR",
-      "changePct": -0.03,
+      "changePct": 0.071,
       "name": "KAIROS INTERNATIONAL ITALIA DK",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P000150IX.F"
     },
     "LU0868754382": {
@@ -539,7 +491,7 @@
       "currency": "EUR",
       "changePct": -1.16,
       "name": "MORGAN STANLEY INVESTMENT FOUND GLOBAL INSIGHTS AH EUR",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:MSJL.MU"
     },
     "LU0868753731": {
@@ -547,7 +499,7 @@
       "currency": "EUR",
       "changePct": -0.698,
       "name": "MORGAN STANLEY INVESTMEENT FOUDN GLOBAL INSIGHTS A USD",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:MSJ0.F"
     },
     "LU0289215948": {
@@ -555,71 +507,71 @@
       "currency": "EUR",
       "changePct": -0.579,
       "name": "JPM GLOBAL FOCUS ACC A HDG EUR",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:L7F0.MU"
     },
     "IT0001083424": {
-      "price": 25.821,
+      "price": 25.289,
       "currency": "EUR",
-      "changePct": -1.567,
+      "changePct": -3.595,
       "name": "EURIZON AZIONARIO INTERNATIONAL ETICO",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P00000U1V.F"
     },
     "IE00B83BYG91": {
-      "price": 11.04,
+      "price": 11.05,
       "currency": "EUR",
-      "changePct": -1.34,
+      "changePct": -1.251,
       "name": "Janus Hend. Balanced A Dis EUR Hdg,",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P0000ZND4.F"
     },
     "IT0005508921": {
       "price": 11.02,
       "currency": "EUR",
-      "changePct": 1.72,
+      "changePct": -0.181,
       "name": "BANCA MONTE PASCHI SIENA",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:BMPS.MI"
     },
     "BMPS.MI": {
       "price": 11.02,
       "currency": "EUR",
-      "changePct": 1.72,
+      "changePct": -0.181,
       "name": "BANCA MONTE PASCHI SIENA",
-      "asOf": "2026-12-09",
-      "source": "borsaitaliana:azioni"
+      "asOf": "2026-12-10",
+      "source": "yahoo:BMPS.MI"
     },
     "LU0937587227": {
-      "price": 14.156,
+      "price": 14.133,
       "currency": "EUR",
-      "changePct": -0.282,
+      "changePct": -0.444,
       "name": "FONDI ITALIA EQUITY GLOBAL S",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P0000Z33J.F"
     },
     "LU0937586252": {
-      "price": 9.766,
+      "price": 9.759,
       "currency": "EUR",
-      "changePct": -1.244,
+      "changePct": -1.315,
       "name": "FONDI ITALIA GLOBAL CONVERTIBLE S",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P0000Z31T.F"
     },
     "LU0615749727": {
-      "price": 6.449,
+      "price": 6.453,
       "currency": "EUR",
-      "changePct": -0.325,
+      "changePct": -0.263,
       "name": "FONDI ITALIA DYNAMIC ASSET ALLOCATION MULTIASSETT DIS",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P0000TFCK.F"
     },
     "LU0937586500": {
-      "price": 7.068,
+      "price": 7.043,
       "currency": "EUR",
-      "changePct": -0.24,
+      "changePct": -0.593,
       "name": "FONDI ITALIA EMERGIN MARKET CURRENCY S",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P0000Z31B.F"
     },
     "LU0731782826": {
@@ -627,23 +579,23 @@
       "currency": "EUR",
       "changePct": 0.153,
       "name": "FIDELITY GLOBAL DIVIDEND S EUR",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:FPGM.F"
     },
     "LU0058496919": {
-      "price": 309.153,
+      "price": 309.687,
       "currency": "EUR",
-      "changePct": -1.4,
+      "changePct": -1.23,
       "name": "FONDI ITALIA GLOBAL R",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P00000UBQ.F"
     },
     "LU1481510169": {
-      "price": 9.421,
+      "price": 9.409,
       "currency": "EUR",
-      "changePct": -0.053,
+      "changePct": -0.18,
       "name": "FONDIITALIA FLEXI STRATEGY S",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:0P000195BT.F"
     },
     "LU0210534227": {
@@ -651,7 +603,7 @@
       "currency": "EUR",
       "changePct": 0.361,
       "name": "JPM INVESTEMENT FOUND  GLOBAL FOCUS A EUR",
-      "asOf": "2026-12-09",
+      "asOf": "2026-12-10",
       "source": "yahoo:JR6L.F"
     }
   }
