@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T22:29:26.639Z",
+  "generatedAt": "2026-12-11T23:19:14.059Z",
   "source": "Google News RSS",
   "topics": [
     {
@@ -7,10 +7,28 @@
       "label": "ENI",
       "items": [
         {
-          "title": "Eni S.p.A.: Nuovo test di un'area di supporto",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFWNjllODBldF9LNEQxLXYyY0FYLXQ2RkxubHViakFPS05ONFFTNE1tcllaYm5LTHFINEpaNXV2MnloeFg2OGYxZU10M2VPQVhyRmlFR2Y5TGhuZWhEMGhlU1RHak9zUGpXdzdKNnVKNGcxT0g3YlpTZkR3clVmZlhfLUdsenlIQjB5OXFySXVpQQ?oc=5",
-          "source": "MarketScreener Italia",
-          "publishedAt": "2026-12-10T09:48:55.000Z"
+          "title": "Azioni Eni: perché il piano sul gas in Algeria merita l’attenzione degli investitori",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ09mUTVYTFQ0c3NLci1lWDRWd0FtWTJudWw0TnJnZ3VSeW5DSGtZRUJKZHJ4MXo0eXhvcW9wUFB4bHJwMlQ1d1V0cE1yalRWV0Z6SnZ4Q010Sk5QMmZlZUVuckVPUzRxWkcxcjdVZld2U2ZxVTMza21yN2dXcFFCUDg5MmJJRXZPTEhTeVNUVGp2WjBzRmNrcHVvMA?oc=5",
+          "source": "Meteofinanza.com",
+          "publishedAt": "2026-12-11T10:14:37.000Z"
+        },
+        {
+          "title": "Big Oil europee, Goldman Sachs vede più buyback nel 2027 ma Eni frena",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFdwZWd1ZUpldVl0UmVwdzEzNGZVSVRyTk1GVEJVN3B3Q3FONGJCYmhmcHoyQXNHSDRaekxYSTd2RDQzNC1BSHFLd2wxU0duTkxYUXFKUWNqNnBLWkRqUjU5b1VOMVlhOXBfbWg4MVZDbldOdWlqc0owUG5YWnpWaGJfSFAxVWsxRVMtMUlHR1Q0cDI2enpTQVpKNkVxUQ?oc=5",
+          "source": "OraFinanza.it",
+          "publishedAt": "2026-12-11T02:00:00.000Z"
+        },
+        {
+          "title": "Azioni Eni, calendario finanziario 2027: trimestrali, assemblea e dividendo",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwMWk0Z05LR0g4MS1FbmJwMU9uSWE0c3g3MGJYUWg1YzdoU1RQZFBpejZOc1JieWpEQU40bUktY0pHRUlWNmRKa0hpNDdqeTcza2tMNHN4S1pVUUZJZGpWa0NUTlRDekU2b0E2MHBaamU?oc=5",
+          "source": "OraFinanza.it",
+          "publishedAt": "2026-12-11T00:45:00.000Z"
+        },
+        {
+          "title": "Analisi tecnica delle azioni Eni: il sostegno degli acquirenti mantiene il prezzo sopra il supporto a €24,31",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUxBbHl5UTI2QmlsSy05aGJnb2lCM1pINjdoMTZMZGdqRlp1MDI5MU9VMm84Y08zd0JMNUd6a3RyNXZRamhBOWs2T09RaGZWQTJiUjB0WGswUUtmMXBtZFJTdGVidWx3Y29iYXVvcFQyV0lWTldFcU9USGRSWEdodVRibUJKY0N2dkdhLWtyNVk?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-10T08:07:44.000Z"
         },
         {
           "title": "ENI, il calendario finanziario del 2027 e le date di stacco dei dividendi",
@@ -35,24 +53,6 @@
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX2ZNVHh2NFBuSElUVkRid2h6ZTc4bW5aQUNNSEI3dUg4RlNSQXJ2NUtFOC0tRDZuT2xGX2xyc0h1QUk5UHdCZEJlNHQyWkUxZkY1Tkl4clRHck5LaHQyaUNDVGdRSlRSWmhzZE1NUGRPaG1DaGJaTmtDR1ktZUt2SGhFMUViXzduTDAwWHo5WXE4RFVZQnJFQWtuVzQyV3c?oc=5",
           "source": "la Repubblica",
           "publishedAt": "2026-12-09T12:16:00.000Z"
-        },
-        {
-          "title": "Adriano Alfani (AD Versalis) vende azioni ENI per oltre 333 mila euro",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYksxTFR5aENVbFRQZVY5NmVQam5kMUVBbUlMM09kcTU1cy1sQk5kOUQ1WHo5WlFScEhRWlQ5aEFVaFFXcjdwakZ2S3dOcGUza1kxZ3ByRDVuTnBrbkZhWGNSYlRXeTBvUG5EaXhGWVA1N1hFQ0JVaGtYRk15Y1JjdjdhNV9icWlldDhoa3FWZ0RMejY4UF9kSXFJWGhKa0pRakVpUDcta0FIbHE0Mk5tT2duby13YnMtMDJMdVExTlJLWFBhaG9XLUxuYw?oc=5",
-          "source": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
-          "publishedAt": "2026-12-07T17:02:00.000Z"
-        },
-        {
-          "title": "Azioni Eni, giornata speciale per gli investitori: dividendo extra e rendimento oltre il 6%",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObjdadVNkUURlMU9Ka0tCd2lEcHc2aW9acmtZT0UtUWpza0d5aUlXbGJWS0xNNnBQdVJ6V2FMQ0lPZ2k2SEk1RW1DQVlZN05oVno5R2lDVk9vTW1XdTc3MkNLemQzdUZQUm1aSHdmdHh4VWlOU1pEaU5uYkc3dkRQX1J6NEM1cm8zVENyRThaeVA2ZFlkNnBGY2hMZ3NGQQ?oc=5",
-          "source": "Meteofinanza.com",
-          "publishedAt": "2026-12-07T09:35:37.000Z"
-        },
-        {
-          "title": "Eni stacca oggi il dividendo straordinario: cedola extra per gli azionisti",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaUtBcUZVQVNfTWRuRGEwWl9Gb24wTXd5N20yUzlFeEpaVnh0LUY2V0hyUzJWell1VjZVc2laQ25qLU1oZEpsdzBpQWJLd3VCQTUxQ05FNXdrMjU2RU1hZTVrNUduSk94VWpDaEZtVDhfa1B3cTQ3VllfYmJ1VS1rWlRwVTVjTUVwRXg4WjVacWx6aUJJRU9IRTBFdEdMUGp4SkIzdA?oc=5",
-          "source": "OraFinanza.it",
-          "publishedAt": "2026-12-06T23:04:00.000Z"
         }
       ]
     },
@@ -60,6 +60,12 @@
       "id": "enel",
       "label": "ENEL",
       "items": [
+        {
+          "title": "Cosa c'è dietro l'ultimo calo del 3,4% del titolo Constellation Energy?",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdkNsUXh4MXlnb3FxVE10M0psOElPMGxlMDI0Nl9wTE9XQlJJT3RET0RRR0RsZWlmNWROcm1ITjhyYjVRY2FOaEozSnRVWU5HeG1lRzBOXzVVN3dJMWlYOHJ6VnF2TGRKT3JVVmQzcUs4OHZrNUhmdzZKZUdINFhCMV9KWjdCbXZWT05jbTA3dk9QTDNYcmdDVEx2ZDQ0OWtC?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-10T22:44:45.000Z"
+        },
         {
           "title": "Perché le azioni di Patterson-UTI Energy scendono oggi del 3,1%?",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOVdqZU51ZFhCN0ZoeFh6U01PTkxBSXctdkZ0N0o3MkxXX2xlSXdRY1lqQXJGMFI4YjlyU0tTVmYwQXI3dHQwR1hpc0tqV3FlV0gtdEptOUgtVURUX2NoS2g1ck1LajJhbUlKMTRmQUMxOEMteFF1MUlpR1pBUnJ3eFlCak10MG45RUNsdTlxYkoyOHhzbGNyWktYdVI0TDli?oc=5",
@@ -91,22 +97,16 @@
           "publishedAt": "2026-12-04T08:00:00.000Z"
         },
         {
-          "title": "Migliori azioni energie rinnovabili 2026: i 6 titoli",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zeEdsQUFfTUxncWlDY2tOLVVTcExqSE9CQVZnaHZKOWJ4TFVfZVFqLWNZTmZwR1FTZWk0VkNzdWZoeXUweEZMZ2RyRmc1eks2U2ROMV9Raml6MGprcDJYbmZlcHNEX1hq?oc=5",
-          "source": "Rankia IT",
-          "publishedAt": "2026-12-03T22:16:07.000Z"
-        },
-        {
-          "title": "Azioni italiane da comprare oggi: top titoli del 2026",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JRXdqWVVXMy1vUGdYMU9hV1c2bnZrbmh6aTJNRF9XUDhKS2ZBY2JSak1QVVhfbnF4WGI0QXFBR3Z3QzBDSFk2T0NEbk9YS0lja3NySA?oc=5",
-          "source": "Rankia IT",
-          "publishedAt": "2026-12-02T19:36:08.000Z"
-        },
-        {
           "title": "Azioni ENEL (ENEL.MI): Quotazione, Dividendi e Target Price",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Cc05LSmM2QWktMkd2SG01Um9qQTB3Y1Fka1EyLTRXTUdYaUNQa1lkOEE0dk8wZ1U2bWdqZ2txLTYwd1pESXdvMFRFRHlUMHNlbVZQai1NTXFSOEhqaDBYT3psajAwdXQ0NU5jZA?oc=5",
           "source": "Finanza Italiacom",
           "publishedAt": "2026-11-09T08:00:00.000Z"
+        },
+        {
+          "title": "Azioni Terna (TRN): Quotazione oggi e Target Price",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHOFBfQjItYmZhZDBwcG1hSW94aVdMRUc2OW1JX3YzSGtfZmhHQlRtZGd1MVBmZmJSM1UzTEdPU2pZUnZaLURkS05OOHAzSWktdmtwanhBR09ac0czNE9wck53?oc=5",
+          "source": "Finanza Italiacom",
+          "publishedAt": "2026-11-07T08:00:00.000Z"
         }
       ]
     },
@@ -116,9 +116,9 @@
       "items": [
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZQnc3UGpRY0MwVmJsUVd1aXNnTS1EYzFoaE4zS2g4a1JQUVlreGstU1RFdTBpWXZWcUZhNTVaTTFINmhYaFFuNTB2R0E0a0d2WjZYVFh4VEdoaXpwUktEQzUzenZYUQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45UkNiSjRJZmt6cjY5TjhpdFlOZU1rVlNwdXRsQVhLOU9jaDdoWmtXOFgtZVVzcHdjaWxOUlhpV29ObW9IWURodDVPNUhQN3Rodk9SaEJmZ01hWmtEa0U4aVVXU2ZLQQ?oc=5",
           "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-12-10T12:13:07.000Z"
+          "publishedAt": "2026-12-11T10:53:53.000Z"
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
@@ -127,10 +127,10 @@
           "publishedAt": "2026-12-07T10:25:37.000Z"
         },
         {
-          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rU2RicHFXeG1Ib2F3OWdkUVFjODZ0OFFta3RtQ0IzTW9oSmhzZ0ZtWF9pd3ZiMjdEZ2JpcE00ZnVYeHJOMmkwbzA1M19KMlg3ZVZJUkJ6Y3AxOFgtZVZkcktHX0V2QQ?oc=5",
-          "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-12-04T10:35:55.000Z"
+          "title": "Ex Ilva, il Consiglio di Stato conferma: Snam può interrompere la fornitura di gas. Lavorazione bramme ora a rischio",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYlJuaS1SSEdEQlpUbEdFczNSSXBHUjZOYWVlb3Z2dUpISkczbmxkcWZEeDZYNEtmNzd3eWRnWGk5S0VtMGMxbHozX2tLZlZUREVDYUlZUm94aGhBSmtiMzdTeXVaUFJhdlpKQWZXYzdzdmdrR1pYSGFvUktkQldNaGxka0NadHNDbWw4VDR3S2U0MGl0MkdUMGx3S1V4RTZLLVRkNDE4ck9nTHAwUkhSdURfdTZTUUxQUUtneUstdFpDWW4zUldIb182U2lHUUZ0YkFidEt2TQ?oc=5",
+          "source": "Il Sole 24 ORE",
+          "publishedAt": "2026-12-02T08:00:00.000Z"
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
@@ -139,16 +139,10 @@
           "publishedAt": "2026-11-23T10:33:59.000Z"
         },
         {
-          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oNkY3T0FueDFMVkY3bnR4VUlFQUlPN0x5ZWxPbjlwTjhBb1ByTDFvUzQwaHNOWjdTcEJLU3FlSy1sbGxkelZfQjRXMkNtLWJNZmNSZ0RxTmFRbHllMWhLbklUWTRPdw?oc=5",
-          "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-11-12T08:00:00.000Z"
-        },
-        {
           "title": "33mila km sotto i nostri piedi: viaggio nella rete del gas",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY3hzQU5MejhMNzAwVUd5SllWY3hQWG9YNXplWkoxaHhrbnNqc1psVGVRbjh5VkxibEUzeDlHNU84QXhueC1SeVMySUJlbjBNVHROdE05YXJzbnd4X0g4aDFOOE9DZjN6ZkZ6LW10YkZhR1B5YkJaaWpxc2NjdkJYU1JSNjZEbjlFTGRRc0ljS1dwNnU3cjVuRVdsckVXQkdQRktIZGVmcDZsaWU2UWpERDlMYmZyOXRXblh0Q3VB0gFoQVVfeXFMTko2ZGxhYk9NekN3aW43Nk1MYWdoMnBZRG4zRWtoMjlZWHpEcGZ0UWZiNU9tdG9YWVpyWndTU2ctUkZpVUJ2ZHNfMkU3NTdHdC1tREpnWXBfQUV4bnptdjNzc1kzRWJPTEk?oc=5",
           "source": "Tgcom24",
-          "publishedAt": "2026-11-06T08:00:00.000Z"
+          "publishedAt": "2026-11-07T07:22:34.000Z"
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
@@ -161,6 +155,12 @@
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UOTA2TzEtT19ZcElqOHlUUHdINmxGVEVXcW1pQ0w2NHp4Tk1FaUdqMGhnUmMtV3dCLUJoaV9qbVBldWpwV3p6aGFHdXJ3TXNIRFhVNW1FdUZjWXZ6MnEtX013OUdqUQ?oc=5",
           "source": "Staffetta Quotidiana",
           "publishedAt": "2026-10-30T10:28:42.000Z"
+        },
+        {
+          "title": "Prezzi Azionario FtseMIB: Snam Rete Gas, Serie Di Resistenze A 6.162, 6.220 E 6.274",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdkRlV1paOF9ieVZXaXJwQjJrd2lhT2FkcFdMVk9zcFdCaGRBaVc2QUpyRGhpZnVDMGpOdlpsVmJHVE1UdFc1anpIVUxvWHNKNHg2Qjc4QTF2dF95N0Y3LTdmQnBIem85ekUtZHdFOWMzQ29PWE1xMWxlRnFEMG5LWUYwMVhma2w2MmE0SjVQQlJnMVM4cDZ3ZERKX0JJV0hrSThlWjk0YkRIOUd2REE3SWZZRXFScDd5SDQzNEh1U2NnUG9zaWt3Sg?oc=5",
+          "source": "FXEmpire",
+          "publishedAt": "2026-10-30T07:00:00.000Z"
         }
       ]
     },
@@ -168,12 +168,6 @@
       "id": "saipem",
       "label": "Saipem",
       "items": [
-        {
-          "title": "Saipem rafforza la presenza in Arabia | due contratti da 650 milioni con Aramco",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeG5CM1I1VlVVbHM0cGxNMHBjNGc1S2VTcC1aTkVhTTBKOW53OWtMTXJnOFFPQTVYbVVyZDlJc2hXZmNtRjhsazJ1Q282c2pzSEhhdS0zNHJLd0NOWUVlMXpCeTJGbVZUOE1GN0JBaXV2Z0ZfT040Ql9qZVpBakVLeUtOWUttMU1jU0hGRko2eFBWaTBESVJJQ0d4bWo0b2VPcHNxWFVqeGpjS2NHdGpENVM2VGhHcUMxQzl5NQ?oc=5",
-          "source": "Zazoom Social News",
-          "publishedAt": "2026-12-01T16:16:16.000Z"
-        },
         {
           "title": "Due nuovi contratti per Saipem in Arabia Saudita",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yQW5SUWtrTEpiUHpLeGtFQUtxbGkzLU1OTUZ4aFB1SnE4bHVXd1JtdzhHVzA4T0oxM01JcERIVjVUOHJlMnVLbXJScG14UVNHNVJDMGFJc1ZJVHJrQ1RrQXhkQzl0SVRxX2FYMXByRnA4NS1XTjFJQmpBdw?oc=5",
@@ -184,19 +178,19 @@
           "title": "Saipem si aggiudica due nuovi contratti offshore da Aramco per 650 milioni di dollari",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeTNNVmpWSWdmb1dZbGVXOWZrZFN5UU10MUZwX0c4RERIYWlHRmZ4TmQ0RENCei1DcXdyYjhNSTMtaDlTTVdjYU1BLWZORWJuSldGQjlIR2l5eTdTYVR2Z1g0N1g4WlpIdWJvOEExM0c2V0ZyTVVqWllzYmdRU211X0JRNUhtVFpPRDRIRUJrelZmYkNpa3c0bk1TaHBGNlc2T19Ld3JTc3dhaDg3NlE?oc=5",
           "source": "Shipmag",
-          "publishedAt": "2026-11-26T09:42:54.000Z"
+          "publishedAt": "2026-11-26T08:00:00.000Z"
         },
         {
-          "title": "Saipem ottiene nuovi contratti offshore in Arabia Saudita",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRWR3RXMxYXRhcm1Td3VXTGM5WUo1WUFuY2pEbmdPNmZPb1pBUmpuRXpwM1QzdE4yMnI0WmZpMjktMmRiVmNoT3I4bUtNc3EzZ24tRnJCaWVKUTFfQ2duZm51YzdNeThNMFF5MU5RT3BmaGM2U0hKS3R0cHRBUHk3dlNORTF5V0JFaktQSmRJQQ?oc=5",
-          "source": "Ship2Shore",
-          "publishedAt": "2026-11-25T15:41:00.000Z"
+          "title": "Saipem, due contratti offshore per 650 mln $ in Arabia Saudita",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4ejY2YlppbDNMdV9ZOV82MGZhTWRnOEtZOWVGZGdJYS1zT2pnUExLY25PWE1wOE0yY1FnRHotejgxQXNycDA4REE4UU9DdWhFSk9yZGpVNURid1M2NjRuelFTM1ZNMktWT25SRkczTmlSX2s?oc=5",
+          "source": "Quotidiano Energia",
+          "publishedAt": "2026-11-25T11:26:16.000Z"
         },
         {
-          "title": "Saipem - Nuovi contratti con Saudi Aramco per 650 milioni di dollari",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVF9GNHZOa2o4RzVhaUpaRmR2anh1dlBuazFjaDFKai1FczlHb0ItMXRPdGhVd1NYWDNvdHZsT3BKWFRYam9ZZFV3cWphQWh3NjM5a1JsdHZfRzNwdDM0SXo5YXA2ckJXSjNmX29yVGV4bng4RnBOTnBnVG5UdWRMVUd2bVRTZVFOOVZWVHB0TFFjNU5xRVlieWxUTXh0d2wxWlViZloycFctZw?oc=5",
-          "source": "Websim",
-          "publishedAt": "2026-11-25T08:29:12.000Z"
+          "title": "Saipem si aggiudica contratti offshore con Aramco in Arabia Saudita per 650 milioni $",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS0h5VXJ4ZXpobUdwSXhGZ29uamRfOGw0VGxmUXREbTA2dkQ3Q1dCME1CaUR3aElxTXhMQTJFX1laYXplUkY2WDB4dG40NC1pd1RXMlV1Ny00OGtqd0FGYlAzWll4aXU3SmxGcWdOdExIdUhEaWpGVldYSWlSQTlRaVMwNjZBOW1lb3ROMDJOVEhmbTc5ckxDbXEzTjdQNWxCYW5yaWVWMGh5QWphblNkekpzeEdoVUxsRmNYSUxxcS1fd9IBygFBVV95cUxNNkVDTmJBbWotb2VvNGd3bC1LSUJTd3NHT0Zmd2lsN2lXdnA5eXA2RFJNS1EwVU5iNFhuVmlLMkhBT2JxQjV4U0gtM0k2UUIxbzJvWDVyQVJGV2hGYVN6SVpESmZRTmV2d182NldTYjM1ZWY4Mm9DSWRPYzdWbmlqRmthNGM0ZHFHNUNtakVNdzBwUkZiRnRNckVfNW9jUWJRWmJDUWVRZVhhRVo4cE5kalNlN1o1MHNHTlRwd2pYOWFucl93RXVUdWhn?oc=5",
+          "source": "Shipping Italy",
+          "publishedAt": "2026-11-25T08:50:28.000Z"
         },
         {
           "title": "Saipem: contratti offshore con Aramco in Arabia Saudita per 650 mln$",
@@ -211,9 +205,15 @@
           "publishedAt": "2026-11-25T08:00:00.000Z"
         },
         {
-          "title": "Saipem si aggiudica contratti offshore in Arabia Saudita per 650 milioni di dollari",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbFl6VnpnUXdoV01LZVVoUk1uSTVFYTZHdkFWeDZqdk9hVjJ3VmE0RGtOZW5UTzU3empscGdwNGZ0X1pseW81Z3ByN1RJZVVJaGhGTy1FZGpwX0hGNS1uLWFtN1NXOVhHeU1hTkJlOUFsdXowZHlDa2VWVUNxeWNmZUJJakhGRG5fX19wOHRTbUVhTXUtclRTdVhsLWRReHJfLWJnLXN3VTBrZjlqUDdSNm41REFsTFFXX3V3cjIxdHQ3dGR4QWRaV0FBcw?oc=5",
-          "source": "Teleborsa",
+          "title": "Saipem, nuovi contratti offshore con Aramco: rafforzato il portafoglio ordini in Arabia Saudita",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRE9jUmJsMW5xaU1ibjhYb0FTQUhyZGZjWXgweFNCY0FaRl9MTW5FNXBsQ05sVUVPNE9JZk9mYzhvM0NVdEJLMzNUS01UOWw2Q2hseFU0RER1cjVYZ01ZYVhLTjYyMk1vOFl3OUp2OG1IVUY3RU13blJ1QXgtZG55ZTJXVXBLVnhJOE9GMzVyY3E0YXd1OEFPZmYxUXdISXE3WlBENjk2eDY3eXE0X19yeTJPMXhHN0V3TUNIdFhkVlY?oc=5",
+          "source": "OraFinanza.it",
+          "publishedAt": "2026-11-25T08:00:00.000Z"
+        },
+        {
+          "title": "Saipem, due nuovi contratti offshore in Arabia Saudita",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3M3NWgtc1dWcnZCUFY1T0VLZGF3M21rWFNOUmZMdXMwdjlBSXBTb05tSkFWQWcwbkVYaFVLQnZXdkUwbnpiMXU0cWpBTjNFd0VBRzNWX2Fuc3pNdVRBMllNemVUckFNcVF6S2JiT3RWY2JWSW1zUnF2N05ac1RBUDlMckFGY2lXX05CQWllMkpBbTlRQXNVbTBVVjhFVzNY?oc=5",
+          "source": "SoldiOnline.it",
           "publishedAt": "2026-11-25T08:00:00.000Z"
         }
       ]
@@ -229,12 +229,6 @@
           "publishedAt": "2026-12-09T04:00:00.000Z"
         },
         {
-          "title": "Risiko bancario: Intesa ha tutte le autorizzazioni su MPS",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5jd0R4ck5DMzNfc0JSTFgxazZRSG0zanhMeU92MGZhcGRRbFkyT2Mxell4OGhBSWZBNWlLcldrOW9KRTFuNGZWb29B?oc=5",
-          "source": "Rankia IT",
-          "publishedAt": "2026-12-04T08:00:00.000Z"
-        },
-        {
           "title": "Generali-UniCredit, Donnet scopre le sue carte. Piazza Affari guarda anche altri due grandi dossier",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOEtfNTByM254V1laTlJTZWJ0SkZnMWxVeERzdXpiRDQ2T0JfVU43OVpEZ1RDYjNwcllmdWVNWlZUQ0lINzBtYTQ4UnZDWEFFSk4zd0dOZHp0N3V1NlJVYzFyWC10NUNRLTJhU0QwZEtUN3VvVE8wRUZGYjdCc2F2ZU9yZDZIOHFyX0d2bA?oc=5",
           "source": "Forbes Italia",
@@ -245,6 +239,12 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2xyeEZrX1dmanh5UVRGOHlxejk4Rmt4cTYwOUhnZzBIRFVmLTZUMVNRVnc5eGNJX1hVbjdJYUhnM0E3VDI5dGpXbEd2eHllN2dNSU03YVJsMEtsZVM5U29KeHhrWl9sc1RBVFdzcUc3MkNBYXNyTExQYjh4ZUMzWTlpN01VeHczM2UxM0xVeXpiZXdQSy1ZaFQwRldpYV9qN1ZiSHJLSjA?oc=5",
           "source": "PLTV.it",
           "publishedAt": "2026-11-25T08:00:00.000Z"
+        },
+        {
+          "title": "Focus sulle banche tra Opas Intesa-Mps e stretta Unicredit-Commerz",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa295cloyV284cWRFM3IyX1hhZDJFZVVXT1VYRTNCYS1NQTJxUEpUc015U2tyNjhsR2VxNnkyTWV5TGd0QjV5T01aaGJJU2NZbktrbWp6Y1JHdDF0R3FGWnlnYllReHFMOFdKSDBKNHZ3SDBfeDRxckFmajBEcGxxRTZ1MndSTVNWS293R1VNdEZmNlVoR1dza3dLXzIyQQ?oc=5",
+          "source": "Il Sole 24 ORE",
+          "publishedAt": "2026-11-23T08:00:00.000Z"
         },
         {
           "title": "Da Intesa Sanpaolo a Bper ecco come cambia la mappa delle banche in Italia dopo il risiko",
@@ -313,16 +313,16 @@
           "publishedAt": "2026-10-08T06:33:39.000Z"
         },
         {
-          "title": "Piazza Affari, cosa guardare dopo il rialzo dei rendimenti dei titoli di Stato",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV0JQOFYzcEx3SlJOc3R4OERhQ1g4ZjRtNUZjdHpMQV9fQjZtNFJTX3EtaFFIcHBYXzNpSjRIazVFWjRkdGNJUkxueEFxLS1fdnlrdjhmcUhHN2ozUm5BalkydHBmZXVDSnQzY01KdVZ4TnZ2UlZic1NmSWY3d3JzQnU5SGhwSFJtMHA1emYxZ2xnTFdqTjA4aTVmbFR2bGxUOW5uTk5MSHJyUUhXVEdwVkZ4UEJtaWs5SXY0?oc=5",
-          "source": "Morningstar",
-          "publishedAt": "2026-10-05T07:00:00.000Z"
-        },
-        {
           "title": "Perché i titoli di Stato italiani sono ok",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMVRGMWlNMDd4TzlzYURKSTdrZHVoM0Fzc1NGazhybkp5cUlPSEtJRGozVGdhWnhJSDdyRU1Oc2NwbmFhV01kZWNzMlowZUl2bnc0czRGTmgyOTZkYmtmbi1IVm9lVGlUMW5tZUlVTDNaMWZKTzUxVkxEeDFuUlN1WQ?oc=5",
           "source": "Startmag",
           "publishedAt": "2026-10-03T07:00:00.000Z"
+        },
+        {
+          "title": "Btp, spread alle stelle. I gestori: premio eccessivo, ma occhio alla parte lunga della curva",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJd0pLZVJTMk4tOWRHNVE1dENkN1gyTG1hTDZFOEhhM1JOSG5iRkZ5dGdjNTg4UVNLU3hJLW1IWmtUMV9pSTlnVVBYT056TDk1SzZnbUxTbmlfM0NPYm1STVMxbjU?oc=5",
+          "source": "FocusRisparmio",
+          "publishedAt": "2026-10-01T07:00:00.000Z"
         }
       ]
     }
