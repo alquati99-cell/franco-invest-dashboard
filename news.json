@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:25:22.473Z",
+  "generatedAt": "2026-12-16T02:13:59.963Z",
   "source": "Google News RSS",
   "topics": [
     {
@@ -7,10 +7,40 @@
       "label": "ENI",
       "items": [
         {
-          "title": "Eni S.p.A.: parere al rialzo da parte di Scotiabank",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeV9WZXBJMTBlV3haT0F0MkNnNDQ4Y2dKZExhWjJsM0tfbDZwQ2N6dUVTZHMyVnBrVmhDdTVlRHBtQWI3T0YydkFKRmVzTVl2VHQtMGR6a3B6U3ZYX3VNMVhMS01nZC02dnl6MzZBODRJT1RTLUlnZVF3N1F1THR2alRMVG1lRWZTcEtEYmtIVTdUTGd6UnVsdVY1NXF1VHBVT1p4dWc5QQ?oc=5",
+          "title": "ENI, il punto sulla nostra posizione",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM2ZOdzVRTktWMEZfYndldlR1cHdseU9SNW5feUtGemQ4b0JiSUk3bkhOb2RVNmF6ZDBTbnROZTRTVmd5c295eVpmMEt1cVM0RGxVb3d5b2tsWkY0UEVUenhHQlJaYmMyVlZVdjBQT1BiUmFoY2VfZjE5c2Z0V2FUQkhoMzFqaDNyZGxrQTBVS3hKU1VfTEdDSkw3cHZQZFBsbm4wSlp3?oc=5",
+          "source": "Websim",
+          "publishedAt": "2026-12-15T16:53:45.000Z"
+        },
+        {
+          "title": "Azioni Eni: stop alle vendite dopo i nuovi finanziamenti a Hergo Renewables",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DR05kb0Z4WEtEYW95QmplZTV5dGJFUm50WlFRWUVqTVFYWHZTSE9uU2hTMHRvcjZueVBmRGx4ZHZXX0otQTVxYUJSUWhYVEZmSGIxcVlhMUxTUzVOSTQ3RjFySmVEb3h5LXJ4LWFjQQ?oc=5",
+          "source": "TradingView",
+          "publishedAt": "2026-12-15T14:00:46.000Z"
+        },
+        {
+          "title": "Piano azionariato Eni 2026: perché hanno aderito in 14.000 dipendenti",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnNtYWlxcGNhbHFaTkp5UEdLV1FUU3hXejVsWDc0emVwaEhIY25PM29mRlg1Q3hhajFCTFl2dXZYbnZYcThuUm9rNzF6Vk9IdWxnbVpEY2pzZ2d1ZEdQYUJlNUZlRjdaOUxTdmFITHlUUHloY3hPRnVzQkxxbzRiUHNkY0pHOE56YmpFV2ozM2JUeFBFT2N0RFBad3BBWUtUUTBXMUlyMTVqdXc0RGI2ZkkzRzhEZFE?oc=5",
+          "source": "SoldiOnline.it",
+          "publishedAt": "2026-12-15T12:49:00.000Z"
+        },
+        {
+          "title": "Eni ha concluso la terza fase del piano di azionariato diffuso",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWVB6SF9xTWVPYy1UYlZfOUJkUEU1eWJmcG5hd3lWdGxndVNnOTlGeXhLS083UHhoRlRXZlh3cnptSTB5aXU4R2pkUjBKN1lkQnI0MmVnZVFjUUluTTVKZ2p3T09mVzdoSkVkMGpObHNmeEFHUHpmSXBPdFRaOVBWRENITWwyMGVWVFJkNHlJcE5KVDhPZkwwZmxnamU1dE4tUUZheHVNYldpZTY1NUlfdE1xTlhYcHZl?oc=5",
           "source": "MarketScreener Italia",
-          "publishedAt": "2026-12-14T13:04:11.000Z"
+          "publishedAt": "2026-12-15T12:41:30.000Z"
+        },
+        {
+          "title": "Eni, conclusa la terza fase del Piano di azionariato diffuso",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcS01U2tUSUNKaGxlcUtwX0RvMWVJR2pobGxJOTVTU015YWlkXzJlR2hXdVo1cW93cnBDS1VtcklkU0JTbnV5Tm5zV2NYTjZwREtEbkladm9kZi1aemN6aHYwZHhVbjRBc2N0ZTJ4eTNsZ21wWUxLY3VhT1JDcjg5S0NHS0ZFM3hR?oc=5",
+          "source": "Quotidiano Nazionale",
+          "publishedAt": "2026-12-15T11:50:18.000Z"
+        },
+        {
+          "title": "Previsioni sul prezzo delle azioni Eni: quadro ribassista, con il titolo sotto le principali medie mobili",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ1c4a0lyeF96ZkRhd0R6cjJuNFhHZTFNVzhNYnRPeGhGZmhkd2VPYXdTYVUxdlB1NTM0YzBwdUp3emcwRHJMOUhDMHJWN1hjSkpyV1BTMWZBREoxOVE3emtYUlEwTkROeXNHU1pTYzd1d2RQWGFIeE43enp3cGVYS0xNT2pQWTZ0ZVg2anEtOHU?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-15T08:07:35.000Z"
         },
         {
           "title": "Azioni Eni: perché il piano sul gas in Algeria merita l’attenzione degli investitori",
@@ -23,36 +53,6 @@
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzBERDFvV183cEdXdkJOejhsOWczSjFmcHFGZm5uZExkY0lyRFQwLTFGdGp2aWJvZ0djNlhMYm04dENNa0xMcnU2aHBHUVJhUTJST2hFYTFoN0NyamhxdDRvS3M2dFFyWHBaSzhpMHBuel85WXpsemk4YXIxTUxjV2lSZmNXV1IzN3MtS1p6aFhyZ1R0d25YX19tTUE0OVE?oc=5",
           "source": "OraFinanza.it",
           "publishedAt": "2026-12-11T02:00:00.000Z"
-        },
-        {
-          "title": "Analisi tecnica delle azioni Eni: il sostegno degli acquirenti mantiene il prezzo sopra il supporto a €24,31",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUxBbHl5UTI2QmlsSy05aGJnb2lCM1pINjdoMTZMZGdqRlp1MDI5MU9VMm84Y08zd0JMNUd6a3RyNXZRamhBOWs2T09RaGZWQTJiUjB0WGswUUtmMXBtZFJTdGVidWx3Y29iYXVvcFQyV0lWTldFcU9USGRSWEdodVRibUJKY0N2dkdhLWtyNVk?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-12-10T08:07:44.000Z"
-        },
-        {
-          "title": "ENI, il calendario finanziario del 2027 e le date di stacco dei dividendi",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUXlIOW85bmtHYk5Ibzh2YXZaaE1OaFpOckw2U2dvRGpiV1dtNnZ3UXdOcGlOQVJkX2h4cXBXTjZHdUs1Sy12TWkzNXBra0ZtclF2R04zVmhDa1RXeGhRNkZHejB4cFJHZmgzNGY5MnJ6SC1xR0p6ZmFUdm9zV3NabUhGLXZLRFJJb0dOREZFWlR2RzVz?oc=5",
-          "source": "SoldiOnline.it",
-          "publishedAt": "2026-12-09T17:47:00.000Z"
-        },
-        {
-          "title": "ENI, approvato un dividendo straordinario di 0,46 euro",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxON25fdWhHUW9hSnpwOHU0a0hqcWRYYnVlTHNzSHAtd2E2WFhGSXpMQVIteng2TVRGSnV6bnVuNGtCa0VrR0Z2akhLbjMwWWJERk5xWGJSenV4TmZtMW45S255NW5oaDVTdHgyM0xSb1g3Ymo1ekdEaGtiOXd4OTFsZUxkYkxWdlV4NFEwVE02ZUJpQjVmRUE?oc=5",
-          "source": "SoldiOnline.it",
-          "publishedAt": "2026-12-09T16:02:00.000Z"
-        },
-        {
-          "title": "ENI, acquistate 1.256.159 azioni proprie il 30 novembre 2026",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdTUxQWRkSFFsbXR1TXhVRGQwYmR3LVZwOTRxSnk4NUo4cEdmbVZUZ1dCai1wYVRBTGdTMGo4VEpNRjJHa21YenBVVVJBZ2VUNV9xSUhVbkpfV3o3ME9CNnpkZ2phNnhiaHdLSkZzblhXbno2d1VrTzZSYTNpU2FoYlRFbnFHbWRIRkRNZGZxTEdYQVVTTmphMg?oc=5",
-          "source": "SoldiOnline.it",
-          "publishedAt": "2026-12-09T12:26:00.000Z"
-        },
-        {
-          "title": "Le azioni Eni consolidano mentre persistono le pressioni e la resistenza a €24,79",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX0NUNG5qS2tzVUx3NU9yMkszbzZlYWUxQWtQOC1fSngxS2x1Mk9WV3lSSzVsNUVrT3ZKSnBIRmtoYTJSem9NT3JOYjZkMHhFREZvZlY1Zll0b2lfMnFYZE13RG5NVTNxVEwycVV3WFd6UTFVcVdma0tHTEJxWkJkc2tuVlpCc203?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-12-09T08:07:42.000Z"
         }
       ]
     },
@@ -60,6 +60,18 @@
       "id": "enel",
       "label": "ENEL",
       "items": [
+        {
+          "title": "Cosa si cela dietro l’ultimo balzo del 4,4% delle azioni di NRG Energy?",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbWN6M1Nrbi1aTDVfZTEtZnoxSFhzcDNKSTZKZURxSWI3Q0dWVmJxYi1NRFhDcHVrR2Y2MzRwaUl4cm52UG9lb3VmdVhpV0JvNU9HTzNPYVNqTEpjX0t4NUJkZ200ZTZqMXBwblBCSUxsY3puQ0dFd0l3ZkxBM3ByRnY0NHlrU1JiVUZraWRTSllSQQ?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-15T22:35:29.000Z"
+        },
+        {
+          "title": "Analisi tecnica delle azioni Constellation Energy: il rally punta alla resistenza a $253,63 mentre il momentum persiste",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR3JSNXBFTUxYWTJIOEtxWG5CNm1HbEl2UWk3TWlmc2hOSWlYRWtJZ0VVaHVyRUJ0UTZ0M1dBbjg3R3RPX0ZmV1hvQmNHd1c2YWEzOUEtNVVUbElwei1yb2NRaVlia0dRN0FCM0xnVllfcEc1X0ZsUzlCRmhHeERMUXZ4U0dNM0liZnZwcmdsZUtVZzltTEdwMl85VQ?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-15T19:30:25.000Z"
+        },
         {
           "title": "Cosa si cela dietro l’ultimo rialzo del 5,5% del titolo Constellation Energy?",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOW1xc1pXN2xKNTVuLXJxQlRXWVJKQlJLb3NvdC03RzNoX0tIcmFIUGNsb0ZQMk5OMTZoenZ4SUN3Q0N6MFo0bENFdk5oZGRiZ011cU5VRFcwUU9Tb0FGclJIdWpEN2RnTG1qem5VN1RtY2I2ODRUSHNEV1djOGZNT0s4Z2JXMFc2RGYzMWcycy14U21tdVhMZjlYWXlha00?oc=5",
@@ -73,10 +85,16 @@
           "publishedAt": "2026-12-14T17:01:19.000Z"
         },
         {
-          "title": "Enel (ENEL: BIT): prezzo delle azioni e notizie - Google Finanza",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jWnJaalUxcVRzNnJ6UEtScUZyQi1mbTBGM0U2TXN5cE9paENSaVZGMXY3UmRhRXdTM2ZaMUdlMU9ieFlNdVktVUQ3ZWJzRXlJc3BzNjBqMnNLd0ZVVkVLSA?oc=5",
-          "source": "Google",
-          "publishedAt": "2026-12-11T16:38:46.000Z"
+          "title": "Le azioni di Iris Energy crollano di oltre il 10% dopo una fase di persistente debolezza e una brusca svendita",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc1RCQ2oxUG9Sc0Fpak96ckpFUHlLY19FVmZmNEpIbG5kQVdyaHR1T1FBWUVPWmVUVUlidFpUUVJrTGpfVHlXd0M5UXJIY3RMSzJTSVJxeVVMb2xyVEx5WnhMVTc1U21LeXpGanNkYlFHS2wzZE9zZWMtaFljWS1PTk9pTWp1czk3SEZEdEttOHJsS0NJSHc?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-11T17:57:56.000Z"
+        },
+        {
+          "title": "Perché le azioni di Patterson-UTI Energy scendono oggi del 3,1%?",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOVdqZU51ZFhCN0ZoeFh6U01PTkxBSXctdkZ0N0o3MkxXX2xlSXdRY1lqQXJGMFI4YjlyU0tTVmYwQXI3dHQwR1hpc0tqV3FlV0gtdEptOUgtVURUX2NoS2g1ck1LajJhbUlKMTRmQUMxOEMteFF1MUlpR1pBUnJ3eFlCak10MG45RUNsdTlxYkoyOHhzbGNyWktYdVI0TDli?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-10T16:41:01.000Z"
         },
         {
           "title": "Enel tra le utility da comprare nel 2027: un anno a due facce secondo JP Morgan. Tutti i nuovi target price",
@@ -89,24 +107,6 @@
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3duZjVBV1dNeXJfX1RjejJWVzFNRWtPRGpyYnQ3cVBFb1dNN0F6QS1SWU4wSEhSa01yNnpSR3R4cDZZczVfR3NWdXpuR1dzWnozaFhUb2JJWEhJcXJMYzduVC1DbHdNM1ZwSjFKMzRLb18yZElzY2hFX2NGWlhGTk80NnhQVDJqMGJxNjhiUTVkaV9sMFVoTg?oc=5",
           "source": "Traders Union",
           "publishedAt": "2026-12-09T19:49:43.000Z"
-        },
-        {
-          "title": "Azioni Enel: Grafico e Quotazione",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0cVRiVTduQVNIVnExQVJjUWk4bnJhbE9Rbl9vTF9YZ2dFcWcwUC1tM3ZGUjdxazNYUVExMXNpdmhRUnh4bU14NGY0UmFidXZPOC1UdmFSZw?oc=5",
-          "source": "TradingView",
-          "publishedAt": "2026-11-16T08:00:00.000Z"
-        },
-        {
-          "title": "Trimestrale Enel: risultati superiori alle attese e guidance per il 2026 confermate",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORHlSUEhidzh4LVdkYldScUIwM2xXbXBKdmJ5cFp2c1pPOFVPS0JTM3VxVXhkaFhmdV84NlR6a0F1aHc1VEl0OHJBSXFWRGh1S3MyODJwTklub2owZGhVRFFMU05IMEFqUjk5TXYyZ1BCMEVCMUpYRzYtNlhfZE01NXpQVlJhZVFXZ0JfbzJ2RG9jbDdieHNfUU5yaDF1Y2xxaHVpOFNPY19kSl9KM1pZUWMwSklpQVNKNThPVGZIa1k?oc=5",
-          "source": "Morningstar",
-          "publishedAt": "2026-11-16T08:00:00.000Z"
-        },
-        {
-          "title": "Enel, le indicazioni delle banche d’affari alla vigilia dei conti: il mercato stima un utile di 5,8 miliardi. I rating degli analisti",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3ZJeDVPblVISVp1Zjlmb2c5VnhaZVNGNlFuZ2FjM0Y1VDQ5MU9MQ0NzOXYybjRCUmVuQTVUUDhQRjZSc2FCczVVZzFpa2JOdW5vYjhiLWp0dFJZZjRTakY3aHJOd2ZpV2pZVGxraGE3SE5GemczM3BQeTRCbklKSFdkaGotRWdOaXRSYXVNVmhfX3pha2NrZV9aYUoxRTI1cHowaHo0cjdsa2l0STczSTRWd19OMGNhVXhDMnpUa1k2VFI3V1dzR2Rn?oc=5",
-          "source": "Milano Finanza",
-          "publishedAt": "2026-11-11T08:00:00.000Z"
         }
       ]
     },
@@ -172,7 +172,7 @@
           "title": "Due nuovi contratti per Saipem in Arabia Saudita",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yQW5SUWtrTEpiUHpLeGtFQUtxbGkzLU1OTUZ4aFB1SnE4bHVXd1JtdzhHVzA4T0oxM01JcERIVjVUOHJlMnVLbXJScG14UVNHNVJDMGFJc1ZJVHJrQ1RrQXhkQzl0SVRxX2FYMXByRnA4NS1XTjFJQmpBdw?oc=5",
           "source": "OilGas News",
-          "publishedAt": "2026-11-30T10:57:05.000Z"
+          "publishedAt": "2026-11-30T08:00:00.000Z"
         },
         {
           "title": "Saipem, contratti offshore da 650 milioni con Aramco",
@@ -199,6 +199,12 @@
           "publishedAt": "2026-11-25T08:50:28.000Z"
         },
         {
+          "title": "Saipem, due nuovi contratti offshore in Arabia Saudita",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3M3NWgtc1dWcnZCUFY1T0VLZGF3M21rWFNOUmZMdXMwdjlBSXBTb05tSkFWQWcwbkVYaFVLQnZXdkUwbnpiMXU0cWpBTjNFd0VBRzNWX2Fuc3pNdVRBMllNemVUckFNcVF6S2JiT3RWY2JWSW1zUnF2N05ac1RBUDlMckFGY2lXX05CQWllMkpBbTlRQXNVbTBVVjhFVzNY?oc=5",
+          "source": "SoldiOnline.it",
+          "publishedAt": "2026-11-25T08:00:00.000Z"
+        },
+        {
           "title": "Saipem si aggiudica due nuovi contratti offshore in Arabia Saudita da Aramco",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMG1YRVJaWHN6VjRFUG92cVJjcHpfd0pQb3FfN1h6VXdjTFpOczNIaE5EYmtHeFFTdnhETWNpOTVaQ3J2UmZSY25zU1JQSVZIM08zOUFCSEU2NVFzV201a3RzWnVOZi05aHdMcDZ4bW1IN2JJZmdfZXNRSEMyTUJyWDdxQzB0clZpWGl1ZjNMbXJRVTVKVUd2dTFmWnF5OUJTTUJBZE5yaDVqYWs2UXhBenNyai1wYy1LbzZIX1I3dURzX005am9HOQ?oc=5",
           "source": "Milano Finanza",
@@ -208,12 +214,6 @@
           "title": "Saipem, nuovi contratti offshore con Aramco: rafforzato il portafoglio ordini in Arabia Saudita",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRE9jUmJsMW5xaU1ibjhYb0FTQUhyZGZjWXgweFNCY0FaRl9MTW5FNXBsQ05sVUVPNE9JZk9mYzhvM0NVdEJLMzNUS01UOWw2Q2hseFU0RER1cjVYZ01ZYVhLTjYyMk1vOFl3OUp2OG1IVUY3RU13blJ1QXgtZG55ZTJXVXBLVnhJOE9GMzVyY3E0YXd1OEFPZmYxUXdISXE3WlBENjk2eDY3eXE0X19yeTJPMXhHN0V3TUNIdFhkVlY?oc=5",
           "source": "OraFinanza.it",
-          "publishedAt": "2026-11-25T08:00:00.000Z"
-        },
-        {
-          "title": "Saipem, due nuovi contratti offshore in Arabia Saudita",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3M3NWgtc1dWcnZCUFY1T0VLZGF3M21rWFNOUmZMdXMwdjlBSXBTb05tSkFWQWcwbkVYaFVLQnZXdkUwbnpiMXU0cWpBTjNFd0VBRzNWX2Fuc3pNdVRBMllNemVUckFNcVF6S2JiT3RWY2JWSW1zUnF2N05ac1RBUDlMckFGY2lXX05CQWllMkpBbTlRQXNVbTBVVjhFVzNY?oc=5",
-          "source": "SoldiOnline.it",
           "publishedAt": "2026-11-25T08:00:00.000Z"
         }
       ]
@@ -259,16 +259,16 @@
           "publishedAt": "2026-11-23T08:00:00.000Z"
         },
         {
+          "title": "Banche, con il risiko cambia la geografia del credito: ecco tutti i numeri su filiali e dipendenti in Italia",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcTBrQVN4b3d2by1TeUFaRTFBZk0xS3JtandhY1g0R0g3cDN0QThLZHc1eUlheFhYbFlXWS15LVA2WGhOY0FJQWlRZDdDcHd2MklpbUdMTVliNmJBeGkyWjZfbkVJT0hETDNZa3l3b2Z3Uk1EMGxVanBxc1pWLTh1Z2FTZmtiYk14bWFzYjVneXdqSWZJdnVWVlRTT3MyVkF5YWM1R1h3bWV6ZG9qM2pndHh6aUZSb1Qtb2FoSTlydXY2M0tZWGVkc1p0RU1JaVA2SnZ3RlMtdVJhM3dsYkRVbkxURnI3Mkk?oc=5",
+          "source": "Milano Finanza",
+          "publishedAt": "2026-11-20T08:00:00.000Z"
+        },
+        {
           "title": "La tua banca è abbastanza «solida»? I risultati dei test Bce per il 2027: da Credem a Intesa, da UniCredit a Mps e Mediolanum, tutti i dati",
           "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQUEFoUWlCWVE0aEZiTk9OUTZkOU4wNzMyd0hGX1BDSGZHRzdtc2pocjZhSHdDRmxoa3dpUHU4WkxJa1l4VUxZMDFPMXVHY3RVeFRaQ2lTQ1JDM0hpMDFZeTRUczZvQVRqWmhOWWRxVUpSTy11aHRvNWhaVUVFbW82enc1d09WLWNQNEd0UmF0dm5xQ3RlNG13U2hfQXQyUDBRTWtVUkgyM2lnX2Ezc0VKSFZmQzR2M0lRTVlFUWJ1MWtaTmQxcmlxcGQ2N2FPS1BjZmszQ0o0R0pzTjBGWng4b2xyT3hieVcxVHN3M1VvOFVKUkJOTnlVSWhqQndQeE5XTGhCSG9La25UbUpRQ3dseFFQamdQSHE2cEp1UDF4V2NKaTBsTHhObXVjZENtdDNnR0JodEFLLWpNMjJD0gHCAkFVX3lxTE5rUFJzM0xXeW53ajRDdm5udjAtT3g3aVcyUWNmZnJUQXQwczJoS1FMWWVuc1o2ckVHLUE4S1NIRTBUVE5nRWp1bWp1aG80RHNsVmpoWE5CaHpsWE5oTkVKRnlGd3ViLWdjN3dGTkpTQUNXdzIxem42WGFyeFdpMzhqZy1RSEtnQ3VVOVg5YkZKWHNNcllUYlhYcW9Rdm1QWmVQTGF4cm5IbkF1eGdMU3JkNXp0cW0tLVZrX3Z5SlNTYVVtbUxpZzA0NVV5YXBub1hjdF9aVHFVNGsydzJBM2x6b3IyQzVpak9DeEJfUXgyTTFXX0k4RXdRUmh6LW5ZSG43RGo3alh2TlVGRHJUYjVKVGFQOVZvUUdjZ09EY0RzdG1pOXlFc1JJbXVWbjVCSjVabnZKR1FzTEZJZXVpd3llc3c?oc=5",
           "source": "Corriere della Sera",
           "publishedAt": "2026-11-19T08:00:00.000Z"
-        },
-        {
-          "title": "UniCredit, Orcel spiega cosa vuole fare con Generali. L'appunto sul dossier Crédit Agricole-Banco Bpm",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONnRKQzhHVWdWSHFBdXk0QTBVb2pjZi1QYjlaLW1nelZ0MjNPUnB0TDZCN3RPczBRanJnSHBPM2JRR3pDMXcwMlhudHdpUDhDMksyNnNHcWVrcEV4dlZhV3B4Z3pCMnNXdE41YXFKTUJoaG9lY3NXQW1MMlpmSzFYbGhxa25GVk0?oc=5",
-          "source": "Forbes Italia",
-          "publishedAt": "2026-11-18T08:00:00.000Z"
         }
       ]
     },
