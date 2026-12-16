@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:57:30.392Z",
+  "generatedAt": "2026-12-16T23:15:15.758Z",
   "base": "EUR",
   "fx": {
     "EUR": 1,
@@ -151,81 +151,81 @@
       "source": "yahoo:EL.PA"
     },
     "IE00B4BNMY34": {
-      "price": 219.59,
+      "price": 220.9,
       "currency": "USD",
-      "changePct": -9.893,
+      "changePct": -9.356,
       "name": "Accenture plc",
       "asOf": "2026-12-16",
       "source": "yahoo:ACN"
     },
     "ACN": {
-      "price": 219.59,
+      "price": 220.9,
       "currency": "USD",
-      "changePct": -9.893,
+      "changePct": -9.356,
       "name": "Accenture plc",
       "asOf": "2026-12-16",
       "source": "yahoo:ACN"
     },
     "US0846707026": {
-      "price": 558.055,
+      "price": 558.17,
       "currency": "USD",
-      "changePct": -2.351,
+      "changePct": -2.331,
       "name": "Berkshire Hathaway Inc. New",
       "asOf": "2026-12-16",
       "source": "yahoo:BRK-B"
     },
     "BRK-B": {
-      "price": 558.055,
+      "price": 558.17,
       "currency": "USD",
-      "changePct": -2.351,
+      "changePct": -2.331,
       "name": "Berkshire Hathaway Inc. New",
       "asOf": "2026-12-16",
       "source": "yahoo:BRK-B"
     },
     "US67066G1040": {
-      "price": 119.89,
+      "price": 123.28,
       "currency": "USD",
-      "changePct": -9.735,
+      "changePct": -7.183,
       "name": "NVIDIA Corporation",
       "asOf": "2026-12-16",
       "source": "yahoo:NVDA"
     },
     "NVDA": {
-      "price": 119.89,
+      "price": 123.28,
       "currency": "USD",
-      "changePct": -9.735,
+      "changePct": -7.183,
       "name": "NVIDIA Corporation",
       "asOf": "2026-12-16",
       "source": "yahoo:NVDA"
     },
     "US6745991058": {
-      "price": 48.105,
+      "price": 48.34,
       "currency": "USD",
-      "changePct": -11.572,
+      "changePct": -11.14,
       "name": "Occidental Petroleum Corporatio",
       "asOf": "2026-12-16",
       "source": "yahoo:OXY"
     },
     "OXY": {
-      "price": 48.105,
+      "price": 48.34,
       "currency": "USD",
-      "changePct": -11.572,
+      "changePct": -11.14,
       "name": "Occidental Petroleum Corporatio",
       "asOf": "2026-12-16",
       "source": "yahoo:OXY"
     },
     "US5949181045": {
-      "price": 425,
+      "price": 422.29,
       "currency": "USD",
-      "changePct": -7.183,
+      "changePct": -7.775,
       "name": "Microsoft Corporation",
       "asOf": "2026-12-16",
       "source": "yahoo:MSFT"
     },
     "MSFT": {
-      "price": 425,
+      "price": 422.29,
       "currency": "USD",
-      "changePct": -7.183,
+      "changePct": -7.775,
       "name": "Microsoft Corporation",
       "asOf": "2026-12-16",
       "source": "yahoo:MSFT"
@@ -279,49 +279,49 @@
       "source": "borsaitaliana:azioni"
     },
     "US0304201033": {
-      "price": 153.41,
+      "price": 152.97,
       "currency": "USD",
-      "changePct": -2.392,
+      "changePct": -2.672,
       "name": "American Water Works Company, I",
       "asOf": "2026-12-16",
       "source": "yahoo:AWK"
     },
     "AWK": {
-      "price": 153.41,
+      "price": 152.97,
       "currency": "USD",
-      "changePct": -2.392,
+      "changePct": -2.672,
       "name": "American Water Works Company, I",
       "asOf": "2026-12-16",
       "source": "yahoo:AWK"
     },
     "US02079K3059": {
-      "price": 259.45,
+      "price": 261.96,
       "currency": "USD",
-      "changePct": -6.87,
+      "changePct": -5.969,
       "name": "Alphabet Inc. Class C",
       "asOf": "2026-12-16",
       "source": "yahoo:GOOG"
     },
     "GOOG": {
-      "price": 259.45,
+      "price": 261.96,
       "currency": "USD",
-      "changePct": -6.87,
+      "changePct": -5.969,
       "name": "Alphabet Inc. Class C",
       "asOf": "2026-12-16",
       "source": "yahoo:GOOG"
     },
     "US68389X1054": {
-      "price": 107.72,
+      "price": 112.42,
       "currency": "USD",
-      "changePct": 8.425,
+      "changePct": 13.156,
       "name": "Oracle Corporation",
       "asOf": "2026-12-16",
       "source": "yahoo:ORCL"
     },
     "ORCL": {
-      "price": 107.72,
+      "price": 112.42,
       "currency": "USD",
-      "changePct": 8.425,
+      "changePct": 13.156,
       "name": "Oracle Corporation",
       "asOf": "2026-12-16",
       "source": "yahoo:ORCL"
@@ -343,17 +343,17 @@
       "source": "yahoo:MC.PA"
     },
     "US0378331005": {
-      "price": 326.2,
+      "price": 326.57,
       "currency": "USD",
-      "changePct": -7.401,
+      "changePct": -7.296,
       "name": "Apple Inc.",
       "asOf": "2026-12-16",
       "source": "yahoo:AAPL"
     },
     "AAPL": {
-      "price": 326.2,
+      "price": 326.57,
       "currency": "USD",
-      "changePct": -7.401,
+      "changePct": -7.296,
       "name": "Apple Inc.",
       "asOf": "2026-12-16",
       "source": "yahoo:AAPL"
@@ -487,9 +487,9 @@
       "source": "yahoo:0P00000UCE.F"
     },
     "LU0072913022": {
-      "price": 383.685,
+      "price": 383.551,
       "currency": "EUR",
-      "changePct": 1.221,
+      "changePct": 1.186,
       "name": "UBS LUX. EQ. GREATER CHINA",
       "asOf": "2026-12-16",
       "source": "yahoo:UBFN.F"
@@ -543,9 +543,9 @@
       "source": "yahoo:MSJL.MU"
     },
     "LU0868753731": {
-      "price": 80.039,
+      "price": 79.92,
       "currency": "EUR",
-      "changePct": 0.679,
+      "changePct": 0.53,
       "name": "MORGAN STANLEY INVESTMEENT FOUDN GLOBAL INSIGHTS A USD",
       "asOf": "2026-12-16",
       "source": "yahoo:MSJ0.F"
@@ -647,9 +647,9 @@
       "source": "yahoo:0P000195BT.F"
     },
     "LU0210534227": {
-      "price": 67.888,
+      "price": 67.987,
       "currency": "EUR",
-      "changePct": 1.031,
+      "changePct": 1.179,
       "name": "JPM INVESTEMENT FOUND  GLOBAL FOCUS A EUR",
       "asOf": "2026-12-16",
       "source": "yahoo:JR6L.F"
