@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:50:46.089Z",
+  "generatedAt": "2026-12-18T23:38:44.103Z",
   "source": "Google News RSS",
   "topics": [
     {
@@ -61,10 +61,16 @@
       "label": "ENEL",
       "items": [
         {
-          "title": "Selloff sulle utilities: A2A (-6%), Enel (-2,4%), giù Iren ed Hera: ecco perché. Gli analisti",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQekg2SnBXWDQzcjBmOS16VmlrNGtIUlp4U000NXRoc2JfODVtWW5ZdG5CNHByeVhnOTVGZGpidVVjMWE0SU1mRXgxRDQwT2xnX2JoR1FSSDRXaVNCMENXNHQ1S0htelZSTWZJdF9pc3kzR0gwZHkzdXhsYmM3YUV1elV4ZEkwNkttRTRZalFwZFRzOFhJd0FKN09DQ2I0LU42MlA3UHhkdTlucE84?oc=5",
-          "source": "Milano Finanza",
-          "publishedAt": "2026-12-18T09:05:00.000Z"
+          "title": "Le azioni delle utility italiane penalizzate dalle norme proposte sull'energia idroelettrica nella legge di bilancio",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVDVWQTU5QlZHZjVfVC1wTHB1MEpuajNfdXRYaXhUQ01fMTJGM0tWZ2dvU3lIRVRkV2dXTDc3bXJ4MnIxOXQ0ZGc2UGNFNmdTalMyQklfNVM0NjZ6c09SdzZfOVVqSGo3N2JxbDJxY2JzMGRIQnZrZnd6X3BfVzdBbGpKM1lIS25VdUdPM2UyU1JweTZ2U3VGN2R4anh6UlRGWmdmSllNWXVjTVBETWlGenQ0T0k1Q2VJRkVnekRjV3VmSEF3cENlSnhFOWxJcTdudmdWazF1NFppMmNkQ08tOUJnYzRybFJqTG13?oc=5",
+          "source": "MarketScreener Italia",
+          "publishedAt": "2026-12-18T11:30:24.000Z"
+        },
+        {
+          "title": "Azioni Enel 17 Dic.: BCE alza i tassi, il dividendo regge?",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4SW1SWmJFQ2VNcUY4eEsxN0UtamR3YXA3TlRpZGMxaHRUcFFwaTdsTEhZeHBmaXRkZnEzOGV0cVcwS0pjeDhENWJqeC1BVDc4REdvWEJocGRoMzdUazJDWU9pQmVwN2o3dGpocDBBQUZqMlFwOTdPSU1KZU1Kb1k?oc=5",
+          "source": "Finanza Italiacom",
+          "publishedAt": "2026-12-17T09:43:48.000Z"
         },
         {
           "title": "Analisi tecnica delle azioni Constellation Energy: il supporto degli acquirenti e lo slancio al rialzo indicano un orientamento rialzista",
@@ -101,12 +107,6 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc1RCQ2oxUG9Sc0Fpak96ckpFUHlLY19FVmZmNEpIbG5kQVdyaHR1T1FBWUVPWmVUVUlidFpUUVJrTGpfVHlXd0M5UXJIY3RMSzJTSVJxeVVMb2xyVEx5WnhMVTc1U21LeXpGanNkYlFHS2wzZE9zZWMtaFljWS1PTk9pTWp1czk3SEZEdEttOHJsS0NJSHc?oc=5",
           "source": "Traders Union",
           "publishedAt": "2026-12-11T17:57:56.000Z"
-        },
-        {
-          "title": "Perché le azioni di Patterson-UTI Energy scendono oggi del 3,1%?",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOVdqZU51ZFhCN0ZoeFh6U01PTkxBSXctdkZ0N0o3MkxXX2xlSXdRY1lqQXJGMFI4YjlyU0tTVmYwQXI3dHQwR1hpc0tqV3FlV0gtdEptOUgtVURUX2NoS2g1ck1LajJhbUlKMTRmQUMxOEMteFF1MUlpR1pBUnJ3eFlCak10MG45RUNsdTlxYkoyOHhzbGNyWktYdVI0TDli?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-12-10T16:41:01.000Z"
         }
       ]
     },
@@ -133,6 +133,12 @@
           "publishedAt": "2026-12-07T10:24:56.000Z"
         },
         {
+          "title": "Ex Ilva, il Consiglio di Stato conferma: Snam può interrompere la fornitura di gas. Lavorazione bramme ora a rischio",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYlJuaS1SSEdEQlpUbEdFczNSSXBHUjZOYWVlb3Z2dUpISkczbmxkcWZEeDZYNEtmNzd3eWRnWGk5S0VtMGMxbHozX2tLZlZUREVDYUlZUm94aGhBSmtiMzdTeXVaUFJhdlpKQWZXYzdzdmdrR1pYSGFvUktkQldNaGxka0NadHNDbWw4VDR3S2U0MGl0MkdUMGx3S1V4RTZLLVRkNDE4ck9nTHAwUkhSdURfdTZTUUxQUUtneUstdFpDWW4zUldIb182U2lHUUZ0YkFidEt2TQ?oc=5",
+          "source": "Il Sole 24 ORE",
+          "publishedAt": "2026-12-02T08:00:00.000Z"
+        },
+        {
           "title": "33mila km sotto i nostri piedi: viaggio nella rete del gas",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY3hzQU5MejhMNzAwVUd5SllWY3hQWG9YNXplWkoxaHhrbnNqc1psVGVRbjh5VkxibEUzeDlHNU84QXhueC1SeVMySUJlbjBNVHROdE05YXJzbnd4X0g4aDFOOE9DZjN6ZkZ6LW10YkZhR1B5YkJaaWpxc2NjdkJYU1JSNjZEbjlFTGRRc0ljS1dwNnU3cjVuRVdsckVXQkdQRktIZGVmcDZsaWU2UWpERDlMYmZyOXRXblh0Q3VB0gFoQVVfeXFMTko2ZGxhYk9NekN3aW43Nk1MYWdoMnBZRG4zRWtoMjlZWHpEcGZ0UWZiNU9tdG9YWVpyWndTU2ctUkZpVUJ2ZHNfMkU3NTdHdC1tREpnWXBfQUV4bnptdjNzc1kzRWJPTEk?oc=5",
           "source": "Tgcom24",
@@ -155,12 +161,6 @@
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UOTA2TzEtT19ZcElqOHlUUHdINmxGVEVXcW1pQ0w2NHp4Tk1FaUdqMGhnUmMtV3dCLUJoaV9qbVBldWpwV3p6aGFHdXJ3TXNIRFhVNW1FdUZjWXZ6MnEtX013OUdqUQ?oc=5",
           "source": "Staffetta Quotidiana",
           "publishedAt": "2026-10-30T10:28:42.000Z"
-        },
-        {
-          "title": "Prezzi Azionario FtseMIB: Snam Rete Gas, Serie Di Resistenze A 6.162, 6.220 E 6.274",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdkRlV1paOF9ieVZXaXJwQjJrd2lhT2FkcFdMVk9zcFdCaGRBaVc2QUpyRGhpZnVDMGpOdlpsVmJHVE1UdFc1anpIVUxvWHNKNHg2Qjc4QTF2dF95N0Y3LTdmQnBIem85ekUtZHdFOWMzQ29PWE1xMWxlRnFEMG5LWUYwMVhma2w2MmE0SjVQQlJnMVM4cDZ3ZERKX0JJV0hrSThlWjk0YkRIOUd2REE3SWZZRXFScDd5SDQzNEh1U2NnUG9zaWt3Sg?oc=5",
-          "source": "FXEmpire",
-          "publishedAt": "2026-10-30T07:00:00.000Z"
         }
       ]
     },
@@ -265,9 +265,9 @@
           "publishedAt": "2026-11-25T08:00:00.000Z"
         },
         {
-          "title": "Da Intesa Sanpaolo a Bper ecco come cambia la mappa delle banche in Italia dopo il risiko",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON25SN2lYZ2R3ZmhHbWlxS1dfWWZjemVlZlhjNUR0UVV0aF82S05ITWxWWGJtd0U2VzlKOUZtSW9EX0E0Q3kzV0M0cGRlaGVmWE1GQjlGcnVxSzdBdlozZjVYZTRNeWR0Q0xSVm1pV1ppd1RBLUFJencyX2hxWTcyN3hpTUs5NEtXalV6N0RwMTZEcWxhM3k4SzFmZXdxQ0xFeVV6Sk5EbUdxYjk2Q0xMWXFjWTBYVlM2LWhXeHJ4aUtzZ2VPeWhHQlhkNW1zNTdBNGpPZVJSVnRuUQ?oc=5",
-          "source": "Milano Finanza",
+          "title": "Focus sulle banche tra Opas Intesa-Mps e stretta Unicredit-Commerz",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPa295cloyV284cWRFM3IyX1hhZDJFZVVXT1VYRTNCYS1NQTJxUEpUc015U2tyNjhsR2VxNnkyTWV5TGd0QjV5T01aaGJJU2NZbktrbWp6Y1JHdDF0R3FGWnlnYllReHFMOFdKSDBKNHZ3SDBfeDRxckFmajBEcGxxRTZ1MndSTVNWS293R1VNdEZmNlVoR1dza3dLXzIyQQ?oc=5",
+          "source": "Il Sole 24 ORE",
           "publishedAt": "2026-11-23T08:00:00.000Z"
         }
       ]
