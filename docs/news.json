@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T12:33:15.849Z",
+  "generatedAt": "2026-12-18T18:50:46.089Z",
   "source": "Google News RSS",
   "topics": [
     {
@@ -67,12 +67,6 @@
           "publishedAt": "2026-12-18T09:05:00.000Z"
         },
         {
-          "title": "Azioni Enel 17 Dic.: BCE alza i tassi, il dividendo regge?",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4SW1SWmJFQ2VNcUY4eEsxN0UtamR3YXA3TlRpZGMxaHRUcFFwaTdsTEhZeHBmaXRkZnEzOGV0cVcwS0pjeDhENWJqeC1BVDc4REdvWEJocGRoMzdUazJDWU9pQmVwN2o3dGpocDBBQUZqMlFwOTdPSU1KZU1Kb1k?oc=5",
-          "source": "Finanza Italiacom",
-          "publishedAt": "2026-12-17T09:43:48.000Z"
-        },
-        {
           "title": "Analisi tecnica delle azioni Constellation Energy: il supporto degli acquirenti e lo slancio al rialzo indicano un orientamento rialzista",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVHJOTTJRdG5iZVNPSU5GeGNFXzU1VTZCZFhfbmJhdzZhRHg1UlU1Qm1EWlpLU2RaWmRqTzRVV19lQ1NEMkFnRnZsX2VIYmpwUFFzbTU2ZlJyR3JRN0xMSGZJQmRLMGtJRWp3al9wWGdMZ0k3aUtubDgteHpCdEEtaF9VclZRNTJnUU9ucHlyWGlRaDhtV0dPeUpSbw?oc=5",
           "source": "Traders Union",
@@ -107,6 +101,12 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc1RCQ2oxUG9Sc0Fpak96ckpFUHlLY19FVmZmNEpIbG5kQVdyaHR1T1FBWUVPWmVUVUlidFpUUVJrTGpfVHlXd0M5UXJIY3RMSzJTSVJxeVVMb2xyVEx5WnhMVTc1U21LeXpGanNkYlFHS2wzZE9zZWMtaFljWS1PTk9pTWp1czk3SEZEdEttOHJsS0NJSHc?oc=5",
           "source": "Traders Union",
           "publishedAt": "2026-12-11T17:57:56.000Z"
+        },
+        {
+          "title": "Perché le azioni di Patterson-UTI Energy scendono oggi del 3,1%?",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOVdqZU51ZFhCN0ZoeFh6U01PTkxBSXctdkZ0N0o3MkxXX2xlSXdRY1lqQXJGMFI4YjlyU0tTVmYwQXI3dHQwR1hpc0tqV3FlV0gtdEptOUgtVURUX2NoS2g1ck1LajJhbUlKMTRmQUMxOEMteFF1MUlpR1pBUnJ3eFlCak10MG45RUNsdTlxYkoyOHhzbGNyWktYdVI0TDli?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-10T16:41:01.000Z"
         }
       ]
     },
@@ -133,18 +133,6 @@
           "publishedAt": "2026-12-07T10:24:56.000Z"
         },
         {
-          "title": "Ex Ilva, il Consiglio di Stato conferma: Snam può interrompere la fornitura di gas. Lavorazione bramme ora a rischio",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYlJuaS1SSEdEQlpUbEdFczNSSXBHUjZOYWVlb3Z2dUpISkczbmxkcWZEeDZYNEtmNzd3eWRnWGk5S0VtMGMxbHozX2tLZlZUREVDYUlZUm94aGhBSmtiMzdTeXVaUFJhdlpKQWZXYzdzdmdrR1pYSGFvUktkQldNaGxka0NadHNDbWw4VDR3S2U0MGl0MkdUMGx3S1V4RTZLLVRkNDE4ck9nTHAwUkhSdURfdTZTUUxQUUtneUstdFpDWW4zUldIb182U2lHUUZ0YkFidEt2TQ?oc=5",
-          "source": "Il Sole 24 ORE",
-          "publishedAt": "2026-12-02T08:00:00.000Z"
-        },
-        {
-          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pNUVtU0lXcFNvLXYycjFubjBiTUpHUUp0UjQwZmxXaXVvc1lPOXVrSDR1UjJWSG1vYURndnJHMTQ3clQ1bDY2Wk45Q19LMEstV1NNdG1zRjZzSUgwNjhyRnUwTTBjdw?oc=5",
-          "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-11-19T10:22:49.000Z"
-        },
-        {
           "title": "33mila km sotto i nostri piedi: viaggio nella rete del gas",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQY3hzQU5MejhMNzAwVUd5SllWY3hQWG9YNXplWkoxaHhrbnNqc1psVGVRbjh5VkxibEUzeDlHNU84QXhueC1SeVMySUJlbjBNVHROdE05YXJzbnd4X0g4aDFOOE9DZjN6ZkZ6LW10YkZhR1B5YkJaaWpxc2NjdkJYU1JSNjZEbjlFTGRRc0ljS1dwNnU3cjVuRVdsckVXQkdQRktIZGVmcDZsaWU2UWpERDlMYmZyOXRXblh0Q3VB0gFoQVVfeXFMTko2ZGxhYk9NekN3aW43Nk1MYWdoMnBZRG4zRWtoMjlZWHpEcGZ0UWZiNU9tdG9YWVpyWndTU2ctUkZpVUJ2ZHNfMkU3NTdHdC1tREpnWXBfQUV4bnptdjNzc1kzRWJPTEk?oc=5",
           "source": "Tgcom24",
@@ -161,6 +149,18 @@
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xSGhwTU5ZT2h3V09BNEx1Y2t5UERoMHgzOVJPRlJtR216YmZBUnJLazdGMDI1c3pLRVVOV2dQMVc2OUdEWkdpR291UWpxVzRUdUV0bnhCM1lzWkNfSEVGVERXYXZ1QQ?oc=5",
           "source": "Staffetta Quotidiana",
           "publishedAt": "2026-11-04T11:45:49.000Z"
+        },
+        {
+          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UOTA2TzEtT19ZcElqOHlUUHdINmxGVEVXcW1pQ0w2NHp4Tk1FaUdqMGhnUmMtV3dCLUJoaV9qbVBldWpwV3p6aGFHdXJ3TXNIRFhVNW1FdUZjWXZ6MnEtX013OUdqUQ?oc=5",
+          "source": "Staffetta Quotidiana",
+          "publishedAt": "2026-10-30T10:28:42.000Z"
+        },
+        {
+          "title": "Prezzi Azionario FtseMIB: Snam Rete Gas, Serie Di Resistenze A 6.162, 6.220 E 6.274",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdkRlV1paOF9ieVZXaXJwQjJrd2lhT2FkcFdMVk9zcFdCaGRBaVc2QUpyRGhpZnVDMGpOdlpsVmJHVE1UdFc1anpIVUxvWHNKNHg2Qjc4QTF2dF95N0Y3LTdmQnBIem85ekUtZHdFOWMzQ29PWE1xMWxlRnFEMG5LWUYwMVhma2w2MmE0SjVQQlJnMVM4cDZ3ZERKX0JJV0hrSThlWjk0YkRIOUd2REE3SWZZRXFScDd5SDQzNEh1U2NnUG9zaWt3Sg?oc=5",
+          "source": "FXEmpire",
+          "publishedAt": "2026-10-30T07:00:00.000Z"
         }
       ]
     },
@@ -223,6 +223,12 @@
       "label": "Banche ITA",
       "items": [
         {
+          "title": "Azioni UniCredit, Intesa Sanpaolo e MPS: la mossa della BCE riaccende i riflettori sulle banche",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXVza0JhRmdhVGoyRGFTZXZtZjRPLTNkdXpDVjdzZnVHSDg2WWtXN1RWRk14RmZGTWx5bVlwZnhNYXVILXBFZGNYLTRLZ2hFb3ExR0RjZTlnalN1Nm1LcHp4d2hyamNXTERBRnBJNVc0ZlRldS1wczNfaTd5MGxqek1WeVhvTTBkZTFDYnZoLTdLWlFWV2UwWEZB?oc=5",
+          "source": "Meteofinanza.com",
+          "publishedAt": "2026-12-18T09:21:00.000Z"
+        },
+        {
           "title": "Da Mps a Tim, si chiude l’anno del grande risiko finanziario",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0xpTmJnRUJmamY4WmFpQVNOZXBVMGd0SW8yWGo4WkU4aVVSV2JsUFZsOVNEeXRJWDEtY2V3TzZQS3JreEJkZTJWdlptVnNfUzRDNzF3RnpONFNYMDFENURjbGZiTUM3QlM2MjljT1ZRZWtSQUMtSjA5OVBYd0djN21Pem92bUlIT0EyeXFIbERoQQ?oc=5",
           "source": "la notizia",
@@ -244,13 +250,13 @@
           "title": "Ultimo via libera per l’offerta di Intesa Sanpaolo su Mps: il governo rinuncia alla Golden power",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZWpDcElzYXRHaTk5NklLYkdTUml6TXhmOVNwZEN1OXdNTTZvcDFxWXdnVk9CQ0hXVjl4UlFUV0FNWWRLYnE5LU9yYjkzNGhKU1RSMFNpaDl3RFZnYjFTMmRCQk9tZlpBRXpWeDQ4ZTk2M05lTFY2MTRuSkZ3bDRpYTFnUjROVmZlR2ZEb3NEcVVfZ1ZhanF0b1c4Y2VEaUw1NWNwUXlnMDdoVC1meFZhMkRXYUU5M2p3RnNEc3p4VjlGcDY1M3NwNg?oc=5",
           "source": "T24 Economia",
-          "publishedAt": "2026-12-04T22:13:43.000Z"
+          "publishedAt": "2026-12-04T08:00:00.000Z"
         },
         {
           "title": "Generali-UniCredit, Donnet scopre le sue carte. Piazza Affari guarda anche altri due grandi dossier",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOEtfNTByM254V1laTlJTZWJ0SkZnMWxVeERzdXpiRDQ2T0JfVU43OVpEZ1RDYjNwcllmdWVNWlZUQ0lINzBtYTQ4UnZDWEFFSk4zd0dOZHp0N3V1NlJVYzFyWC10NUNRLTJhU0QwZEtUN3VvVE8wRUZGYjdCc2F2ZU9yZDZIOHFyX0d2bA?oc=5",
           "source": "Forbes Italia",
-          "publishedAt": "2026-11-30T13:06:03.000Z"
+          "publishedAt": "2026-11-30T08:00:00.000Z"
         },
         {
           "title": "Dopo Intesa-MPS c’è Credit Agricole-BPM, Andrea Orcel: “Resteremo in quattro”",
@@ -263,12 +269,6 @@
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON25SN2lYZ2R3ZmhHbWlxS1dfWWZjemVlZlhjNUR0UVV0aF82S05ITWxWWGJtd0U2VzlKOUZtSW9EX0E0Q3kzV0M0cGRlaGVmWE1GQjlGcnVxSzdBdlozZjVYZTRNeWR0Q0xSVm1pV1ppd1RBLUFJencyX2hxWTcyN3hpTUs5NEtXalV6N0RwMTZEcWxhM3k4SzFmZXdxQ0xFeVV6Sk5EbUdxYjk2Q0xMWXFjWTBYVlM2LWhXeHJ4aUtzZ2VPeWhHQlhkNW1zNTdBNGpPZVJSVnRuUQ?oc=5",
           "source": "Milano Finanza",
           "publishedAt": "2026-11-23T08:00:00.000Z"
-        },
-        {
-          "title": "Banche, con il risiko cambia la geografia del credito: ecco tutti i numeri su filiali e dipendenti in Italia",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcTBrQVN4b3d2by1TeUFaRTFBZk0xS3JtandhY1g0R0g3cDN0QThLZHc1eUlheFhYbFlXWS15LVA2WGhOY0FJQWlRZDdDcHd2MklpbUdMTVliNmJBeGkyWjZfbkVJT0hETDNZa3l3b2Z3Uk1EMGxVanBxc1pWLTh1Z2FTZmtiYk14bWFzYjVneXdqSWZJdnVWVlRTT3MyVkF5YWM1R1h3bWV6ZG9qM2pndHh6aUZSb1Qtb2FoSTlydXY2M0tZWGVkc1p0RU1JaVA2SnZ3RlMtdVJhM3dsYkRVbkxURnI3Mkk?oc=5",
-          "source": "Milano Finanza",
-          "publishedAt": "2026-11-20T08:00:00.000Z"
         }
       ]
     },
