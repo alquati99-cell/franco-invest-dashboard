@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:35:16.765Z",
+  "generatedAt": "2026-12-18T12:33:15.849Z",
   "source": "Google News RSS",
   "topics": [
     {
@@ -17,12 +17,6 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYVhIbldyYUZGcURVTFZZUm1CMFBaZGpoWUZON2ZmTVdSRW5nOVhQLVBQM0xGYUZIMnBLQjRVZFdEeEhvdVpVOFJBa19KRHgyNGo4c2VZSFRoQ0hJbWhWbUYyUS1KdEtPLXI0Q0JuV3p6WWxDa2RQWDBiLWp5a3Nyc1lkc05YY1pBcFo4QTdIdjI0VmFXZDVVUm42Zw?oc=5",
           "source": "SoldiOnline.it",
           "publishedAt": "2026-12-16T12:44:00.000Z"
-        },
-        {
-          "title": "Eni prosegue riacquisti e rileva azioni proprie per EUR124 milioni",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT21fRkhPOXdKVGZZRWV2a29BMnRVcDBPazFRTElBOW9mWTVoaEVmdVZ4bWdhT0d6eEpnRmFjUWlGTkdGT0Z3N0tmRV9mMjdHSWdyMDF3bmZaMW9hSEZiX3lnN0cyVGFuVlQtQ1RHY0pyM1BfcWtrd2xSTEVLWmRoWTN3RGU0Tm9RUXkxOHdaQ3pURkdkcU1DbXdLdnNwZnk1eHVMRDN1bzdvMWxaNVFqcThUY1Y1VFhQWTcxMkdB?oc=5",
-          "source": "MarketScreener Italia",
-          "publishedAt": "2026-12-16T11:54:58.000Z"
         },
         {
           "title": "Dividendi ENI: tutte le cedole dal 2000",
@@ -43,16 +37,22 @@
           "publishedAt": "2026-12-15T12:49:00.000Z"
         },
         {
-          "title": "Eni ha concluso la terza fase del piano di azionariato diffuso",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWVB6SF9xTWVPYy1UYlZfOUJkUEU1eWJmcG5hd3lWdGxndVNnOTlGeXhLS083UHhoRlRXZlh3cnptSTB5aXU4R2pkUjBKN1lkQnI0MmVnZVFjUUluTTVKZ2p3T09mVzdoSkVkMGpObHNmeEFHUHpmSXBPdFRaOVBWRENITWwyMGVWVFJkNHlJcE5KVDhPZkwwZmxnamU1dE4tUUZheHVNYldpZTY1NUlfdE1xTlhYcHZl?oc=5",
-          "source": "MarketScreener Italia",
-          "publishedAt": "2026-12-15T12:41:30.000Z"
-        },
-        {
           "title": "Eni, conclusa la terza fase del Piano di azionariato diffuso",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcS01U2tUSUNKaGxlcUtwX0RvMWVJR2pobGxJOTVTU015YWlkXzJlR2hXdVo1cW93cnBDS1VtcklkU0JTbnV5Tm5zV2NYTjZwREtEbkladm9kZi1aemN6aHYwZHhVbjRBc2N0ZTJ4eTNsZ21wWUxLY3VhT1JDcjg5S0NHS0ZFM3hR?oc=5",
           "source": "Quotidiano Nazionale",
           "publishedAt": "2026-12-15T11:50:18.000Z"
+        },
+        {
+          "title": "ENI scende mentre il debole momentum e la forte pressione dei venditori guidano l’andamento del prezzo",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZnpmWVJqVzUwUEk2Rnk1bEJFV3phZjRJTlEzS2lid1l6SmZuSElTQjhRUzV0Z2lEQVdjY0U3WUtoLTJFZmpOSjVsVVdLNjBfcFo5SjlNVzJIZzJfd3BMQ0J5V2J3MG5HY05uRU9rc2ZiTUhRTm50VFUtSmJTNHMxVm1TNXFISDNFQ3RycA?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-14T08:07:27.000Z"
+        },
+        {
+          "title": "Big Oil europee, Goldman Sachs vede più buyback nel 2027 ma Eni frena",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVzBERDFvV183cEdXdkJOejhsOWczSjFmcHFGZm5uZExkY0lyRFQwLTFGdGp2aWJvZ0djNlhMYm04dENNa0xMcnU2aHBHUVJhUTJST2hFYTFoN0NyamhxdDRvS3M2dFFyWHBaSzhpMHBuel85WXpsemk4YXIxTUxjV2lSZmNXV1IzN3MtS1p6aFhyZ1R0d25YX19tTUE0OVE?oc=5",
+          "source": "OraFinanza.it",
+          "publishedAt": "2026-12-11T02:00:00.000Z"
         }
       ]
     },
@@ -60,6 +60,12 @@
       "id": "enel",
       "label": "ENEL",
       "items": [
+        {
+          "title": "Selloff sulle utilities: A2A (-6%), Enel (-2,4%), giù Iren ed Hera: ecco perché. Gli analisti",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQekg2SnBXWDQzcjBmOS16VmlrNGtIUlp4U000NXRoc2JfODVtWW5ZdG5CNHByeVhnOTVGZGpidVVjMWE0SU1mRXgxRDQwT2xnX2JoR1FSSDRXaVNCMENXNHQ1S0htelZSTWZJdF9pc3kzR0gwZHkzdXhsYmM3YUV1elV4ZEkwNkttRTRZalFwZFRzOFhJd0FKN09DQ2I0LU42MlA3UHhkdTlucE84?oc=5",
+          "source": "Milano Finanza",
+          "publishedAt": "2026-12-18T09:05:00.000Z"
+        },
         {
           "title": "Azioni Enel 17 Dic.: BCE alza i tassi, il dividendo regge?",
           "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4SW1SWmJFQ2VNcUY4eEsxN0UtamR3YXA3TlRpZGMxaHRUcFFwaTdsTEhZeHBmaXRkZnEzOGV0cVcwS0pjeDhENWJqeC1BVDc4REdvWEJocGRoMzdUazJDWU9pQmVwN2o3dGpocDBBQUZqMlFwOTdPSU1KZU1Kb1k?oc=5",
@@ -101,12 +107,6 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc1RCQ2oxUG9Sc0Fpak96ckpFUHlLY19FVmZmNEpIbG5kQVdyaHR1T1FBWUVPWmVUVUlidFpUUVJrTGpfVHlXd0M5UXJIY3RMSzJTSVJxeVVMb2xyVEx5WnhMVTc1U21LeXpGanNkYlFHS2wzZE9zZWMtaFljWS1PTk9pTWp1czk3SEZEdEttOHJsS0NJSHc?oc=5",
           "source": "Traders Union",
           "publishedAt": "2026-12-11T17:57:56.000Z"
-        },
-        {
-          "title": "Perché le azioni di Patterson-UTI Energy scendono oggi del 3,1%?",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOVdqZU51ZFhCN0ZoeFh6U01PTkxBSXctdkZ0N0o3MkxXX2xlSXdRY1lqQXJGMFI4YjlyU0tTVmYwQXI3dHQwR1hpc0tqV3FlV0gtdEptOUgtVURUX2NoS2g1ck1LajJhbUlKMTRmQUMxOEMteFF1MUlpR1pBUnJ3eFlCak10MG45RUNsdTlxYkoyOHhzbGNyWktYdVI0TDli?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-12-10T16:41:01.000Z"
         }
       ]
     },
@@ -119,6 +119,12 @@
           "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNVZubC15My1vUnB5d05JSS0zaGZMQ0Fld1hLYkJoQUhyYlRoYnhXS0ZOTEZmb240T2NMSUJ5SU9Vcmg0dmQxb1hkMkJoT3RPTEVHdXJWdWNaRlFtcnpRY0RHUjhIdjdEYzhiV3ppQ2NqT2JJbHh0ZFhVajAxRUJPZW9RTkRWeFRsTTFVWGRKV0hjY003TWtoQkZrb1d5NElCOHRVNWM2R3pCM3RpcTlxcFpscmRScHhleWlDd2RWTnlvQ0ozc0R0LW82QkdINlZTY0xXZnVfRE1wUC1uSk9Hb1pLRFMxTGM5MllUTFVnSXdrclU?oc=5",
           "source": "CrotoneNews",
           "publishedAt": "2026-12-16T08:40:26.000Z"
+        },
+        {
+          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45UkNiSjRJZmt6cjY5TjhpdFlOZU1rVlNwdXRsQVhLOU9jaDdoWmtXOFgtZVVzcHdjaWxOUlhpV29ObW9IWURodDVPNUhQN3Rodk9SaEJmZ01hWmtEa0U4aVVXU2ZLQQ?oc=5",
+          "source": "Staffetta Quotidiana",
+          "publishedAt": "2026-12-11T10:53:53.000Z"
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
@@ -152,15 +158,9 @@
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UOTA2TzEtT19ZcElqOHlUUHdINmxGVEVXcW1pQ0w2NHp4Tk1FaUdqMGhnUmMtV3dCLUJoaV9qbVBldWpwV3p6aGFHdXJ3TXNIRFhVNW1FdUZjWXZ6MnEtX013OUdqUQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xSGhwTU5ZT2h3V09BNEx1Y2t5UERoMHgzOVJPRlJtR216YmZBUnJLazdGMDI1c3pLRVVOV2dQMVc2OUdEWkdpR291UWpxVzRUdUV0bnhCM1lzWkNfSEVGVERXYXZ1QQ?oc=5",
           "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-10-30T10:28:42.000Z"
-        },
-        {
-          "title": "Prezzi Azionario FtseMIB: Snam Rete Gas, Serie Di Resistenze A 6.162, 6.220 E 6.274",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdkRlV1paOF9ieVZXaXJwQjJrd2lhT2FkcFdMVk9zcFdCaGRBaVc2QUpyRGhpZnVDMGpOdlpsVmJHVE1UdFc1anpIVUxvWHNKNHg2Qjc4QTF2dF95N0Y3LTdmQnBIem85ekUtZHdFOWMzQ29PWE1xMWxlRnFEMG5LWUYwMVhma2w2MmE0SjVQQlJnMVM4cDZ3ZERKX0JJV0hrSThlWjk0YkRIOUd2REE3SWZZRXFScDd5SDQzNEh1U2NnUG9zaWt3Sg?oc=5",
-          "source": "FXEmpire",
-          "publishedAt": "2026-10-30T07:00:00.000Z"
+          "publishedAt": "2026-11-04T11:45:49.000Z"
         }
       ]
     },
@@ -168,6 +168,12 @@
       "id": "saipem",
       "label": "Saipem",
       "items": [
+        {
+          "title": "Saipem rafforza la presenza in Arabia: due contratti da 650 milioni con Aramco",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94SkJmbkZOOEVmTHprVTNKWDRTMnQ5c09JT19BVWN3Z3hfblNsb3BSek9QTGszaEpieHU2VlJmeTRNeXN3RThjN254VmEwZTNhamNlQkdfdnNjWEhkVWFnZGN0LVRYMnVz?oc=5",
+          "source": "La Verità",
+          "publishedAt": "2026-12-01T08:00:00.000Z"
+        },
         {
           "title": "Due nuovi contratti per Saipem in Arabia Saudita",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yQW5SUWtrTEpiUHpLeGtFQUtxbGkzLU1OTUZ4aFB1SnE4bHVXd1JtdzhHVzA4T0oxM01JcERIVjVUOHJlMnVLbXJScG14UVNHNVJDMGFJc1ZJVHJrQ1RrQXhkQzl0SVRxX2FYMXByRnA4NS1XTjFJQmpBdw?oc=5",
@@ -209,12 +215,6 @@
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3M3NWgtc1dWcnZCUFY1T0VLZGF3M21rWFNOUmZMdXMwdjlBSXBTb05tSkFWQWcwbkVYaFVLQnZXdkUwbnpiMXU0cWpBTjNFd0VBRzNWX2Fuc3pNdVRBMllNemVUckFNcVF6S2JiT3RWY2JWSW1zUnF2N05ac1RBUDlMckFGY2lXX05CQWllMkpBbTlRQXNVbTBVVjhFVzNY?oc=5",
           "source": "SoldiOnline.it",
           "publishedAt": "2026-11-25T08:00:00.000Z"
-        },
-        {
-          "title": "Saipem, nuovi contratti offshore con Aramco: rafforzato il portafoglio ordini in Arabia Saudita",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRE9jUmJsMW5xaU1ibjhYb0FTQUhyZGZjWXgweFNCY0FaRl9MTW5FNXBsQ05sVUVPNE9JZk9mYzhvM0NVdEJLMzNUS01UOWw2Q2hseFU0RER1cjVYZ01ZYVhLTjYyMk1vOFl3OUp2OG1IVUY3RU13blJ1QXgtZG55ZTJXVXBLVnhJOE9GMzVyY3E0YXd1OEFPZmYxUXdISXE3WlBENjk2eDY3eXE0X19yeTJPMXhHN0V3TUNIdFhkVlY?oc=5",
-          "source": "OraFinanza.it",
-          "publishedAt": "2026-11-25T08:00:00.000Z"
         }
       ]
     },
@@ -222,6 +222,12 @@
       "id": "banks",
       "label": "Banche ITA",
       "items": [
+        {
+          "title": "Da Mps a Tim, si chiude l’anno del grande risiko finanziario",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0xpTmJnRUJmamY4WmFpQVNOZXBVMGd0SW8yWGo4WkU4aVVSV2JsUFZsOVNEeXRJWDEtY2V3TzZQS3JreEJkZTJWdlptVnNfUzRDNzF3RnpONFNYMDFENURjbGZiTUM3QlM2MjljT1ZRZWtSQUMtSjA5OVBYd0djN21Pem92bUlIT0EyeXFIbERoQQ?oc=5",
+          "source": "la notizia",
+          "publishedAt": "2026-12-18T07:19:05.000Z"
+        },
         {
           "title": "Banche a picco in Borsa, ecco perché. I due titoli con più upside tra Intesa, Unicredit, Mps, Bpm e Bper",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWkhhSVZUT05IUVZRcDRVOV9OQ3E5UDJVVWtWV3JTemUzNHlmNlBsRjVqckxySEJQX3REa3FIRlBMVEJkM0VxdHN4UXlTZC1iVHZNckFLa3F3OWp1OXlKdUZ4ODh1QXpoTVE2Q3I0UC0tcEJJd094U1M1OWRDVEF2UmVHNFc1SlA4azktS3hIMXdTTU9NNThGY3dWOFFUcktCc1pwWk00Wkc3S29OZmptV2oyOUJsdDc1SXFxS0liRE1xWE1nSGJ4SjYweDY0ZHVfQUFR?oc=5",
@@ -263,12 +269,6 @@
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcTBrQVN4b3d2by1TeUFaRTFBZk0xS3JtandhY1g0R0g3cDN0QThLZHc1eUlheFhYbFlXWS15LVA2WGhOY0FJQWlRZDdDcHd2MklpbUdMTVliNmJBeGkyWjZfbkVJT0hETDNZa3l3b2Z3Uk1EMGxVanBxc1pWLTh1Z2FTZmtiYk14bWFzYjVneXdqSWZJdnVWVlRTT3MyVkF5YWM1R1h3bWV6ZG9qM2pndHh6aUZSb1Qtb2FoSTlydXY2M0tZWGVkc1p0RU1JaVA2SnZ3RlMtdVJhM3dsYkRVbkxURnI3Mkk?oc=5",
           "source": "Milano Finanza",
           "publishedAt": "2026-11-20T08:00:00.000Z"
-        },
-        {
-          "title": "La tua banca è abbastanza «solida»? I risultati dei test Bce per il 2027: da Credem a Intesa, da UniCredit a Mps e Mediolanum, tutti i dati",
-          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQUEFoUWlCWVE0aEZiTk9OUTZkOU4wNzMyd0hGX1BDSGZHRzdtc2pocjZhSHdDRmxoa3dpUHU4WkxJa1l4VUxZMDFPMXVHY3RVeFRaQ2lTQ1JDM0hpMDFZeTRUczZvQVRqWmhOWWRxVUpSTy11aHRvNWhaVUVFbW82enc1d09WLWNQNEd0UmF0dm5xQ3RlNG13U2hfQXQyUDBRTWtVUkgyM2lnX2Ezc0VKSFZmQzR2M0lRTVlFUWJ1MWtaTmQxcmlxcGQ2N2FPS1BjZmszQ0o0R0pzTjBGWng4b2xyT3hieVcxVHN3M1VvOFVKUkJOTnlVSWhqQndQeE5XTGhCSG9La25UbUpRQ3dseFFQamdQSHE2cEp1UDF4V2NKaTBsTHhObXVjZENtdDNnR0JodEFLLWpNMjJD0gHCAkFVX3lxTE5rUFJzM0xXeW53ajRDdm5udjAtT3g3aVcyUWNmZnJUQXQwczJoS1FMWWVuc1o2ckVHLUE4S1NIRTBUVE5nRWp1bWp1aG80RHNsVmpoWE5CaHpsWE5oTkVKRnlGd3ViLWdjN3dGTkpTQUNXdzIxem42WGFyeFdpMzhqZy1RSEtnQ3VVOVg5YkZKWHNNcllUYlhYcW9Rdm1QWmVQTGF4cm5IbkF1eGdMU3JkNXp0cW0tLVZrX3Z5SlNTYVVtbUxpZzA0NVV5YXBub1hjdF9aVHFVNGsydzJBM2x6b3IyQzVpak9DeEJfUXgyTTFXX0k4RXdRUmh6LW5ZSG43RGo3alh2TlVGRHJUYjVKVGFQOVZvUUdjZ09EY0RzdG1pOXlFc1JJbXVWbjVCSjVabnZKR1FzTEZJZXVpd3llc3c?oc=5",
-          "source": "Corriere della Sera",
-          "publishedAt": "2026-11-19T08:00:00.000Z"
         }
       ]
     },
@@ -281,6 +281,18 @@
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaXZJQVBnWG1WLWxVTUNKRDFEVGptUms4U2hYUGtrQW5ObFl2Mi1oTU1iOHJMTWpLRFZFb3BtZFBERUFfOXVHQVMxVk5pN3pvTWt0a0MwTUUxYTZmSHJMSzViVlZ0ZnpxSkc2Y21HY1FHSzY5UTVCa3dTODZBdVduLW1HdmYwOTEzZVAyVVNXbjZEVGtVV21FR2hiaWVJSUkxeXp2eElYMUIwRS1MaFZTN0Z1djRId0NfQW5YaFhoa0VFTWNNV2pMalZZYXJvRTBSQl9zREs4Mmg?oc=5",
           "source": "Websim",
           "publishedAt": "2026-12-17T09:32:52.000Z"
+        },
+        {
+          "title": "Bond - L'inflazione frena, Spread Bund-BTP sotto quota cento",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRzZQZU1idFpxb09hUG1vdGVzZVltM21xZ3M0NnBVYjAyQVBGc00xT05mQjZoT0VrVVFEQ0xzOU5MUy1GeE9QQVpaem9HZ1FGV0tiaFJXQ1NJWkZObkh5UDJXaEJMekFWNkRnUzFSWTFuTVk1dDliamlIWDJfS0N0cUp3ZjNXZ01YeV9iU0oyQnJta0l1M1o0UmpyOFNFeGI4TWpic2FQNkdiOWh6dDdzbWFoRTA3VUNtV2JUTkZFd3dHRTJqUmo5WFRRUVJPZ2ZJNW9ncU1OVGRXNXJHREJr?oc=5",
+          "source": "Websim",
+          "publishedAt": "2026-12-01T10:38:12.000Z"
+        },
+        {
+          "title": "Bankitalia e Bce avevano segnalato il rischio sulle valutazioni dell'IA: la correzione colpisce i titoli italiani della filiera, lo spread resta a 107 punti",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOHZMUmNUWWxsUkVyOUxOLS14eE96T2FTRXRkUXdwMXp2dktmb2ZwT0FnaldSelkycGRGZllqTkcwOFRhVDNiUlFaX01sVGZqdnBSRnVMZHpsS1k1LWNRUDg3SG54R0JQZm5zMU5CcHdCSGxuemY2V09nYzlCS3l2TGJ6WW1JZnk4dU42RF9GM1FoQQ?oc=5",
+          "source": "CEO Economy",
+          "publishedAt": "2026-11-23T08:00:00.000Z"
         },
         {
           "title": "Borse europee in ordine sparso: cosa pesa prima della Bce",
@@ -311,18 +323,6 @@
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHhiMEpueHhGLXc5QkZXd2FMSVhxbko4cTBnVzFIMDJJRUhmSFNMMHhlYTd6WWF2YWVJWE1sQnRHSUJZQXVhbW5kVnNHZzNvcEhiQVZBNTBhbEY5Q1FLSU5aaFdxdkZsSk5HMVZfX1RiRDNRTUozWC1IWktLOHh0bzN4WXI4Z3NUU3lkcU1YNmVxbHRWekJtZ2NCUV9BWHREUnlXR0pvMnV3QWtmOVgtMXpxZXVGNmFVTHgyM0hVaw?oc=5",
           "source": "FinanzaOnline",
           "publishedAt": "2026-10-15T07:00:00.000Z"
-        },
-        {
-          "title": "Tensioni energetiche, attesa per i tassi Fed e spread in Europa: il punto sui mercati",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0JqRDc0SDBHNGR0THQ3alBNMnYyTzFWZk13a2RKWmYxZUFkVE5nY1FkRkJNUG8xeFZ4aGhJT2dIU3RJMEUyd3pkMkF2SEpqQXUyOHdocXFub29LcFB6cXptbUNmc2Z6MFF0XzBtZzByS1I4NU1TZG5NWDRoXzZtVEQtZzcweWM0X1FLSDQ2UlNjeDFMd2kyWUVFdVc1VDR0UTJ1RmpnM3E0Tnc?oc=5",
-          "source": "Websim",
-          "publishedAt": "2026-10-13T07:00:00.000Z"
-        },
-        {
-          "title": "C’è una manina che allarga gli spread per costringere la Bce a intervenire",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtNHhpOHNtSTBpTy1OdjhjTGh4bGg2VW5tTVU1cElXV3NOSmJON1ExcXF3TnlyalNwSHo4TXQ1NlVSUHltT3BaMThVT1M1NnRSaFE1XzZZMjNuWlVLTllyVzBxY3J0cmhid01HNA?oc=5",
-          "source": "La Verità",
-          "publishedAt": "2026-10-09T07:00:00.000Z"
         }
       ]
     }
