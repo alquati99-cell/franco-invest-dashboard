@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:59:13.026Z",
+  "generatedAt": "2026-12-21T22:59:16.270Z",
   "source": "Google News RSS",
   "topics": [
     {
@@ -20,9 +20,9 @@
         },
         {
           "title": "Eni, buyback di 5,07 milioni di azioni tra l'8 e l'11 dicembre",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSHhXcUQtc0tscnd4ZTBWbDRiUFRqNmFJTGYyVTh6Q1l2TzB2Z081ZXF4YXFKcDlQUEc1YjV6Ykc2dW51bjAtWEhLNDY5aVdiSFBEUzBnOUJUeThjODFHMU4zTFNyZGZnR1VhaFYtMzlqeFdnS0pENHdhSEU3MkY4YnlqbTZ4R0pSSklmY1FUdlNJZDd1dndCY2ZPUkNUamJGM2F1OWtSYU5mV29YQm5JS2puaVp3SFRKMURzYVp4RWVOVjJYNEdzd2xDcmd1RlBsVWRwd0VoTFBRcmE0cnVRN2xXM1NndFlp?oc=5",
-          "source": "Borsa Italiana",
-          "publishedAt": "2026-12-16T13:08:00.000Z"
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUkh2Q09DVU1IX0FYdFJnbWFjU244Q2p0aHAwajBuRTNMdmN5ajYxX0RZeWx1Z29KVFd0blBsNDJKNzRhT1pnaHRkOUZvWTRhSmtveEl0clBoSk1reDVrS3paZU82dzBQVDRaMnozU090bHNia09aNDQ0SFpOcm44bVpDUURJWTZTd0NadXBCc3ZqX3MxR2FhTHdUZVdHMWJtRkNBMXlaNU1FaEMxRWdZ?oc=5",
+          "source": "la Repubblica",
+          "publishedAt": "2026-12-16T13:13:00.000Z"
         },
         {
           "title": "ENI, acquistate 5.074.874 azioni proprie tra l’8 e l’11 dicembre 2026",
@@ -43,16 +43,16 @@
           "publishedAt": "2026-12-15T16:53:45.000Z"
         },
         {
-          "title": "Azioni Eni: stop alle vendite dopo i nuovi finanziamenti a Hergo Renewables",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcjdHS2U4SW1YWnpDOERMQ3ZYUmhhdUlPZ0VmcW03RU1XaFpPZkJPazN1UHUzbWhHZFUyREtmWmRkdDQyQmVHakdnQ18zeUhaUF90dGFSZWhjRTM4QVV2UWVEbkgwbm82bGFMQmNybHZPcXlwckstWjBodk9vZXNFUmRFRXR1YnF4R2hfcWxqamlZRXZlZDdXZnMyVGh3RW80aEE?oc=5",
-          "source": "Borsa&Finanza",
-          "publishedAt": "2026-12-15T14:00:00.000Z"
-        },
-        {
           "title": "Piano azionariato Eni 2026: perché hanno aderito in 14.000 dipendenti",
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnNtYWlxcGNhbHFaTkp5UEdLV1FUU3hXejVsWDc0emVwaEhIY25PM29mRlg1Q3hhajFCTFl2dXZYbnZYcThuUm9rNzF6Vk9IdWxnbVpEY2pzZ2d1ZEdQYUJlNUZlRjdaOUxTdmFITHlUUHloY3hPRnVzQkxxbzRiUHNkY0pHOE56YmpFV2ozM2JUeFBFT2N0RFBad3BBWUtUUTBXMUlyMTVqdXc0RGI2ZkkzRzhEZFE?oc=5",
           "source": "SoldiOnline.it",
           "publishedAt": "2026-12-15T12:49:00.000Z"
+        },
+        {
+          "title": "Eni conclude con successo la terza fase del Piano di Azionariato Diffuso",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTNiX0RVZldJUHViMHpYSm5ObDduNVNvcGk3Rm9LRWlsYVMyYzlyYlpYWE9KYnBRUUpzUTFmYUxBNGlya1BDaWVZVTFhTW80ZUVFTVpYcTJPNmVvdHRuaEk3dWhwZGVMVmh4VDRPVjBGb1dBVnVpbTM0RlJqaHJZcHJoeUpaQWhyc0VkVjBHdW1rdHg0bUJrUnpXSnZ1Y0FsaFhQb1RCZ2F5N2lRV2FvTEJSbXRHcEhFZUxhWC1Rc18?oc=5",
+          "source": "la Repubblica",
+          "publishedAt": "2026-12-15T12:30:00.000Z"
         }
       ]
     },
@@ -60,6 +60,12 @@
       "id": "enel",
       "label": "ENEL",
       "items": [
+        {
+          "title": "Le azioni Constellation Energy salgono di oltre il 3% mentre il prezzo resta sopra le principali medie mobili nonostante i segnali di ipercomprato",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOekdpWGNXRWZ5Q3RDdE9HalQ2WlpHQmFDRTYxd1gxOEJnR3dCay13N194SGIyRnhfam15MkpJRWs4cWN5bkQ0NjNHZjU1VnowdFlRM1VsQldiODR2TzNiSDJQV1pjWmh5OFctcmxVLVN2NHk4RzN6SVN4WGdSckswX0FNRGNJdEVyWml5dmZrbjNRSzhjdHhQNVM3bGNJRzRF?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-21T16:12:55.000Z"
+        },
         {
           "title": "Le azioni delle utility italiane penalizzate dalle norme proposte sull'energia idroelettrica nella legge di bilancio",
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVDVWQTU5QlZHZjVfVC1wTHB1MEpuajNfdXRYaXhUQ01fMTJGM0tWZ2dvU3lIRVRkV2dXTDc3bXJ4MnIxOXQ0ZGc2UGNFNmdTalMyQklfNVM0NjZ6c09SdzZfOVVqSGo3N2JxbDJxY2JzMGRIQnZrZnd6X3BfVzdBbGpKM1lIS25VdUdPM2UyU1JweTZ2U3VGN2R4anh6UlRGWmdmSllNWXVjTVBETWlGenQ0T0k1Q2VJRkVnekRjV3VmSEF3cENlSnhFOWxJcTdudmdWazF1NFppMmNkQ08tOUJnYzRybFJqTG13?oc=5",
@@ -101,12 +107,6 @@
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOW1xc1pXN2xKNTVuLXJxQlRXWVJKQlJLb3NvdC03RzNoX0tIcmFIUGNsb0ZQMk5OMTZoenZ4SUN3Q0N6MFo0bENFdk5oZGRiZ011cU5VRFcwUU9Tb0FGclJIdWpEN2RnTG1qem5VN1RtY2I2ODRUSHNEV1djOGZNT0s4Z2JXMFc2RGYzMWcycy14U21tdVhMZjlYWXlha00?oc=5",
           "source": "Traders Union",
           "publishedAt": "2026-12-14T21:06:08.000Z"
-        },
-        {
-          "title": "Dopo il rally, il titolo Enel può salire ancora?",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFdhamt4TVNOaHBQUGlmc0RxbjlHMTlZUEN3UDhDby1GVnk0V1pOMG8yVmh0MVpVVHVrVkZNSXprbEZBRzIwS1h6RkxuZFpCbDM1NXA5OFVvdVlRRDN1S0xPcW1RUkNLdUt6ZUQwbnFRdmtsQldybXBrSkVackQyRUU3M05Rc0g4WldzTU9zdw?oc=5",
-          "source": "Morningstar",
-          "publishedAt": "2026-12-14T17:01:19.000Z"
         }
       ]
     },
@@ -128,15 +128,21 @@
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45UkNiSjRJZmt6cjY5TjhpdFlOZU1rVlNwdXRsQVhLOU9jaDdoWmtXOFgtZVVzcHdjaWxOUlhpV29ObW9IWURodDVPNUhQN3Rodk9SaEJmZ01hWmtEa0U4aVVXU2ZLQQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03ZU9FdDc2R1F0Q3FyTFdBTy1XcTA5bEN4M0duVmR5QWZMdGpuNnpJTy1uR3NvVFltbXNxMkFFVFptYmI1TlNzanNVMldPWWt2M29PNFR0SW5PTXh5amxNRHZKWV8tUQ?oc=5",
           "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-12-11T10:53:53.000Z"
+          "publishedAt": "2026-12-09T10:16:15.000Z"
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uc3lUcUtZZXNlanllWlpZeXhkN0tTa3FSODdBV1JMS1drbEU0UDdaa3h1WF9Gb1lJemttV2ZPNENLOHMzckRKeVRkbFl2UmJfcWNvVGlVRUVTTmdHdHYyb3hVdGhpQQ?oc=5",
           "source": "Staffetta Quotidiana",
           "publishedAt": "2026-12-07T10:24:56.000Z"
+        },
+        {
+          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1seW9RZmdtbFRQNlFwZkxmY3FyLUNCRHJaakpRX3AtZjY3STQ3eWF3VUNpNVkzNERIYWJYTWhKUlU5RFlLZnAtUEd3RzhMa1BDdnNTZEtaU3ByMmUtZFFCRXIzQllNZw?oc=5",
+          "source": "Staffetta Quotidiana",
+          "publishedAt": "2026-11-26T11:41:33.000Z"
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
@@ -155,12 +161,6 @@
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xSGhwTU5ZT2h3V09BNEx1Y2t5UERoMHgzOVJPRlJtR216YmZBUnJLazdGMDI1c3pLRVVOV2dQMVc2OUdEWkdpR291UWpxVzRUdUV0bnhCM1lzWkNfSEVGVERXYXZ1QQ?oc=5",
           "source": "Staffetta Quotidiana",
           "publishedAt": "2026-11-04T11:45:49.000Z"
-        },
-        {
-          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zOFptTWhqaTdDUmFjd0FPREcyZ3FNVGgxRXRzUEJwdFI4elMzYXdRS20yZGxXQTVXR0Z4NW1JNkVUMTJUYU9lWkZTNlFJbE9rM2tja1p4YWVWLUprdzQzenRFaURCUQ?oc=5",
-          "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-11-03T10:40:19.000Z"
         }
       ]
     },
@@ -223,6 +223,12 @@
       "label": "Banche ITA",
       "items": [
         {
+          "title": "Risiko bancario 2027: Intesa, UniCredit, BPER e Banco BPM",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT1JCaTBfT3RvQy1fOTUwVkVTSHlqbzgwdHpNa1hnYm5tdTJSajdWbHV2TkNKNnQxLTRaYk5XWVZ5RVlJMU5jXzA3M19idkZ6dlVvTjBsRkpTUXpGT3FCTjEzbHVvUUNmUkY4OThNM184NWNKcGFDQVVncW02Tmc5REh4TTBlSjVQeUhCeVlWNWVOVjhpMnFEeFdHZXBpcGlZQzJUaWdWTQ?oc=5",
+          "source": "Benzinga Italia",
+          "publishedAt": "2026-12-21T14:57:10.000Z"
+        },
+        {
           "title": "Intesa Sanpaolo e UniCredit, integrazioni alle mosse finali: Opas di Messina su Mps verso la proroga al 5 febbraio 2027",
           "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOOVBYVTZmUzBJZXpxeFUwXzZvUjhfanlRdEZBa3Y3SWp2NGxjeU5Xb3JjSzFEZ3BSeV9QaFFKSjludk1JSi1FWllBRkY2dEhvZUc4SXB0a0J1em13UHUtLUFPWGdta3lCN0ZBVW0wSG0tWEZ3amNBd0Q5WDdkTmJfYlBxNEcyMFprUDFxd1ZZc3VhdmxsUmw5Nk9VMUpGdmxyYTJKNWU5VG5zRDNzNUNPa3VpNGFnalB1NGFWUndCWHJBMFFOaGRnZ1YyeWFGaDFZVWxZaDRJSWdGOVk4OGFVa0dXWmNPZjlnYXMxejgwUVhOQU9kWGFpMS1ZTDNDVGJGRjJoQlprRQ?oc=5",
           "source": "Il Giornale d'Italia",
@@ -263,12 +269,6 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2xyeEZrX1dmanh5UVRGOHlxejk4Rmt4cTYwOUhnZzBIRFVmLTZUMVNRVnc5eGNJX1hVbjdJYUhnM0E3VDI5dGpXbEd2eHllN2dNSU03YVJsMEtsZVM5U29KeHhrWl9sc1RBVFdzcUc3MkNBYXNyTExQYjh4ZUMzWTlpN01VeHczM2UxM0xVeXpiZXdQSy1ZaFQwRldpYV9qN1ZiSHJLSjA?oc=5",
           "source": "PLTV.it",
           "publishedAt": "2026-11-25T08:00:00.000Z"
-        },
-        {
-          "title": "Da Intesa Sanpaolo a Bper ecco come cambia la mappa delle banche in Italia dopo il risiko",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON25SN2lYZ2R3ZmhHbWlxS1dfWWZjemVlZlhjNUR0UVV0aF82S05ITWxWWGJtd0U2VzlKOUZtSW9EX0E0Q3kzV0M0cGRlaGVmWE1GQjlGcnVxSzdBdlozZjVYZTRNeWR0Q0xSVm1pV1ppd1RBLUFJencyX2hxWTcyN3hpTUs5NEtXalV6N0RwMTZEcWxhM3k4SzFmZXdxQ0xFeVV6Sk5EbUdxYjk2Q0xMWXFjWTBYVlM2LWhXeHJ4aUtzZ2VPeWhHQlhkNW1zNTdBNGpPZVJSVnRuUQ?oc=5",
-          "source": "Milano Finanza",
-          "publishedAt": "2026-11-23T08:00:00.000Z"
         }
       ]
     },
@@ -287,12 +287,6 @@
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRzZQZU1idFpxb09hUG1vdGVzZVltM21xZ3M0NnBVYjAyQVBGc00xT05mQjZoT0VrVVFEQ0xzOU5MUy1GeE9QQVpaem9HZ1FGV0tiaFJXQ1NJWkZObkh5UDJXaEJMekFWNkRnUzFSWTFuTVk1dDliamlIWDJfS0N0cUp3ZjNXZ01YeV9iU0oyQnJta0l1M1o0UmpyOFNFeGI4TWpic2FQNkdiOWh6dDdzbWFoRTA3VUNtV2JUTkZFd3dHRTJqUmo5WFRRUVJPZ2ZJNW9ncU1OVGRXNXJHREJr?oc=5",
           "source": "Websim",
           "publishedAt": "2026-12-01T10:38:12.000Z"
-        },
-        {
-          "title": "Mercati 2027, Assiom Forex: Borse sostenute dagli utili, Btp favoriti e AI sotto esame",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRcFpacUVDWjZyTmhLS3JSbGlRRGVTVUllR1VuVXRMSzBkaHJSaWRTOVByWHdSMnQ3UzRhUkxseUJkcVd2eUJvTTlJVy1HYVlDZXJCRHZGUnl1YUpETGdQTnR4MTJTUGEwa2RuTlE0UmxoZHVsMWZxbQ?oc=5",
-          "source": "FocusRisparmio",
-          "publishedAt": "2026-12-01T08:00:00.000Z"
         },
         {
           "title": "Bankitalia e Bce avevano segnalato il rischio sulle valutazioni dell'IA: la correzione colpisce i titoli italiani della filiera, lo spread resta a 107 punti",
@@ -323,6 +317,12 @@
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHYxZ1dzVmIyM3hwT3NLRmRzRjVWZjE1MVdZd1MzZHIxaTlHM3VkakVFT2MxSmNwS01fdEJpdFdEVC1acTRsc25GMUN2N0VZS0x6a2YxTXYxUWNrMGJCWDlsbEM3OGxuZHlRdkF4Sl80SkxfaTFPQnFmelFqSktBQ1B1M2k?oc=5",
           "source": "Startmag",
           "publishedAt": "2026-10-18T07:00:00.000Z"
+        },
+        {
+          "title": "BTP: Generali AM cauta nel breve ma promuove i fondamentali. Spread Oat-Bund verso 200?",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHhiMEpueHhGLXc5QkZXd2FMSVhxbko4cTBnVzFIMDJJRUhmSFNMMHhlYTd6WWF2YWVJWE1sQnRHSUJZQXVhbW5kVnNHZzNvcEhiQVZBNTBhbEY5Q1FLSU5aaFdxdkZsSk5HMVZfX1RiRDNRTUozWC1IWktLOHh0bzN4WXI4Z3NUU3lkcU1YNmVxbHRWekJtZ2NCUV9BWHREUnlXR0pvMnV3QWtmOVgtMXpxZXVGNmFVTHgyM0hVaw?oc=5",
+          "source": "FinanzaOnline",
+          "publishedAt": "2026-10-15T07:00:00.000Z"
         }
       ]
     }
