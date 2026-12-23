@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:37:39.791Z",
+  "generatedAt": "2026-12-23T19:55:30.924Z",
   "source": "Google News RSS",
   "topics": [
     {
@@ -49,10 +49,10 @@
           "publishedAt": "2026-12-16T10:11:00.000Z"
         },
         {
-          "title": "Eni, 14mila dipendenti hanno aderito alla 3^ fase del Piano di Azionariato Diffuso",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQekV3SGNQWkluZzZnUlQzX2lEWjY3bHBtVjc5WVNvcF9qSEZmeHV6NldmVGhRdE9sZ05rTXRuSXdnQkhQMER2dWUyZkNiN0pGXy1xUzZ6VVVxODhkR3NZd1BBMkYyVHBpVnotcDByd21hRWM3Vy0yZDZRblhUMmhmSEd3czJURTFBTDUyd0UxRUJXUXYzYzY3aUUxWFRKbkhrdkt0Rk8yX3E2OXhEakdvY1ZKUGs3UlYy?oc=5",
-          "source": "Radio Time",
-          "publishedAt": "2026-12-15T19:05:51.000Z"
+          "title": "Piano azionariato Eni 2026: perché hanno aderito in 14.000 dipendenti",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnNtYWlxcGNhbHFaTkp5UEdLV1FUU3hXejVsWDc0emVwaEhIY25PM29mRlg1Q3hhajFCTFl2dXZYbnZYcThuUm9rNzF6Vk9IdWxnbVpEY2pzZ2d1ZEdQYUJlNUZlRjdaOUxTdmFITHlUUHloY3hPRnVzQkxxbzRiUHNkY0pHOE56YmpFV2ozM2JUeFBFT2N0RFBad3BBWUtUUTBXMUlyMTVqdXc0RGI2ZkkzRzhEZFE?oc=5",
+          "source": "SoldiOnline.it",
+          "publishedAt": "2026-12-15T12:49:00.000Z"
         }
       ]
     },
@@ -60,6 +60,12 @@
       "id": "enel",
       "label": "ENEL",
       "items": [
+        {
+          "title": "Le azioni Talen Energy salgono di circa il 3,5% grazie ai ricavi futuri da capacità PJM",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQazNUYTZGd0lOVDI2YTFpYlFIajcya1k2LWQzaDhtTlZzclRHSnZOWkZtSV9UZkIxcERyWVpFMS1GTUxGekpuWHlOVUctS0lTOXd2OUlTTTMtVW9oMURkR1JtdVpTZk93VW5MbWljWXBmTF9zbGhKdkpaSU9fVEszSUJGNW4tTTd6clhCenRxTUJqZw?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-23T16:25:45.000Z"
+        },
         {
           "title": "Il titolo Constellation Energy sale mentre gli acquirenti mantengono il controllo nonostante le condizioni di ipercomprato",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQalN3TnR5TndPcmFtbVJPWGtXdmhTeXFqNEtfV3dCMEFRWXB0R2xNRTBlbTFhM09Fb09UNGpBa0RDdEVaOXpVUXNRM2RzQlRFNDhoXzRPZF93OGIxTnJ6ZnVkNmdzMk9IMjUzMDlNdko3amMwb204bmFUWGVLLV9iWFVySDdwWEtwbThjUHVLSkZtZjZ3T0JUWVBKTzFhMUk?oc=5",
@@ -76,7 +82,7 @@
           "title": "Enel SpA (BIT:ENEL) ha acquisito da Excelsior Energy Capital LP un parco eolico da 205 MW negli Stati Uniti per circa 360 Mio USD.",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcWRGb1Njcm1ON1hxUnNoTGlQNGdETW9wLW9rZkhCVk1XcXZaaVVuOHhiMFJia21CaWJGRUcxeDRhVUIwbEJjVUNxalp6T1BnQld0eTJEMEFxVDJOYzZGVS0tRGF3bmd1emZuM3FqbVlFc1lSRy1OSW54d3dOLUFZRWJWT051YjJsQ19vMmkxd0daQVFNdE9pM2NkNXplSkJFaXpZR0Y5b3RvSTdBZ0lQTFBWSW5HM1d1NlBJRHUyTGFfbEZILUNrV0VlNXZhNXN0V1hHU3QtaVRQNWdpN1AwaDZiS2xxM24y?oc=5",
           "source": "MarketScreener Italia",
-          "publishedAt": "2026-12-18T16:45:00.000Z"
+          "publishedAt": "2026-12-20T13:25:37.000Z"
         },
         {
           "title": "Analisi tecnica delle azioni Constellation Energy: il supporto degli acquirenti e lo slancio al rialzo indicano un orientamento rialzista",
@@ -101,12 +107,6 @@
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYjd5R3dnMS1SbWNqM3J2SXllR0tOMFRjTnlrMHc2NnphOHBQN212M3RZaHhnX05XRnhyaXpUTm4yMzYzOWRlV2dOSldqRTJVb2dIUkhrbE5Ha2MzNmFQYmRZRkRJZnlndVFXY2stdlZtZHJ2bXcyZC1iWGhqSWlZRTZEb1FUMGt3RlRzajZZdzRvSHBFd0hrMnlxaE1TNTZ4UFlWQkNJYWIyY0Q3MVBJNmJaekU4R1pVRUc4M2tzLVVUczFSc1VPaUZVeC16NDRIZ3NfdlZJeUt0TkhfNW43QmRWR0RqdzA?oc=5",
           "source": "Milano Finanza",
           "publishedAt": "2026-12-10T08:00:00.000Z"
-        },
-        {
-          "title": "Enel, Naturgy e Orsted: 45 miliardi per le acquisizioni. Ecco le utility su cui punta Citi nel 2027",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNNUJGNy0xSy1jT19GdGdKem8zbXI1OEp0bFFVdTFqay1Wa29CU2ctTGxXVzdySENueUxPMzRaNFp3MzFwTU8xWkYxRlZQZEE5YVQ1RnlNdzhYYjNFUk5vWVJWMldBZ09laTBacjRDZnhhLTVISWgyZ3dsOEl6YmVwMFZHYTg0YXJZallxOFJBZ1FOS0lqc2I4MF9GT29qRnV3MTkxU0gwTUtPdno2cVdiLWxlakxvbG1UaU1UNE9RcVo5d1luZGxBRGF3SWZlU3BnY2ZremJRWDFZbWtDWHc2aWNyMA?oc=5",
-          "source": "Milano Finanza",
-          "publishedAt": "2026-12-03T08:00:00.000Z"
         }
       ]
     },
@@ -181,15 +181,15 @@
           "publishedAt": "2026-11-30T08:00:00.000Z"
         },
         {
-          "title": "Saipem, contratti offshore da 650 milioni con Aramco",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHlOSEg2UDVQcEY4UHRJZkRZbzF5b013eXFfN0VSRjYyQllfZk04eDhQcmcwZ1hpM3ZadVZUMWNLeGRwUmc4SWhFZnlTb1c3cjB5d294b2w3Qm8xS0Fvb0hIRmxuZ29fYjE5WmhEak16dWxXbWRMZ0xQUHJRS21laVBmMHZWNFBzTjlFX1Y0NHE?oc=5",
-          "source": "Messaggero Marittimo",
-          "publishedAt": "2026-11-26T08:00:00.000Z"
-        },
-        {
           "title": "Saipem si aggiudica due nuovi contratti offshore da Aramco per 650 milioni di dollari",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeTNNVmpWSWdmb1dZbGVXOWZrZFN5UU10MUZwX0c4RERIYWlHRmZ4TmQ0RENCei1DcXdyYjhNSTMtaDlTTVdjYU1BLWZORWJuSldGQjlIR2l5eTdTYVR2Z1g0N1g4WlpIdWJvOEExM0c2V0ZyTVVqWllzYmdRU211X0JRNUhtVFpPRDRIRUJrelZmYkNpa3c0bk1TaHBGNlc2T19Ld3JTc3dhaDg3NlE?oc=5",
           "source": "Shipmag",
+          "publishedAt": "2026-11-26T08:00:00.000Z"
+        },
+        {
+          "title": "Saipem, contratti offshore da 650 milioni con Aramco",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHlOSEg2UDVQcEY4UHRJZkRZbzF5b013eXFfN0VSRjYyQllfZk04eDhQcmcwZ1hpM3ZadVZUMWNLeGRwUmc4SWhFZnlTb1c3cjB5d294b2w3Qm8xS0Fvb0hIRmxuZ29fYjE5WmhEak16dWxXbWRMZ0xQUHJRS21laVBmMHZWNFBzTjlFX1Y0NHE?oc=5",
+          "source": "Messaggero Marittimo",
           "publishedAt": "2026-11-26T08:00:00.000Z"
         },
         {
