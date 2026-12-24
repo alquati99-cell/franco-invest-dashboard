@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:42:50.109Z",
+  "generatedAt": "2026-12-24T19:56:41.678Z",
   "source": "Google News RSS",
   "topics": [
     {
@@ -11,12 +11,6 @@
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWJPT1lsT3dpd3cwcklybENjX3U1azZ0ZnpNaExOQk5laDBaWkFzdXRvcmlGNjgtZExPalFSel9WQVhlQmhRWjNEZjRnUkRtNG9JSXN0VEdNWnM1a1o3ZHJfZ0J2ZWtta0pfVkdEZE8taDFiTklTNU0wWTYxWGZ6enc3c05QQ29FLUVVRTNHUEJLY1FieWF1dzN3WnA?oc=5",
           "source": "SoldiOnline.it",
           "publishedAt": "2026-12-23T12:13:00.000Z"
-        },
-        {
-          "title": "ENI * BUYBACK: «ACQUISTATE OLTRE 6,7 MILIONI DI AZIONI PROPRIE PER 155 MILIONI, NELLA SETTIMANA DAL 14 AL 18 DICEMBRE",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcFhXX3ZfR3AtMDVPeEpBTHpRZGVNMzhCNjJNVXdYR2tpeHBFWWtHQVF1ZFVrMUozR1U5UHZYcUNoS19feGJrYkppMG5jWTJoZGo1VmJDak43dlRyRm5QZGQ3R3BDUFRtVzVka05LMk1oTVN4Tk5Ud2dXaXF5QjBkYmVkTDJsa3dzYUJVNnoxYWxvNDN2M2lrdXZlbnFJNTdUbDd3ZGhRUHB5YktwcGd2VDdwdU41QmJ5Z01xR2ItSXNRbVRUdlFyeVhsZHpHTmxTS2U0UmZmbDQyZjU5eWU2dldRVUFCV3M3Wm5MUVc0ZFNWdjhOOHRoM1JJWQ?oc=5",
-          "source": "agenzia giornalistica opinione",
-          "publishedAt": "2026-12-23T12:09:28.000Z"
         },
         {
           "title": "Eni prosegue i riacquisti e rileva azioni proprie per EUR155 milioni",
@@ -53,6 +47,12 @@
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnNtYWlxcGNhbHFaTkp5UEdLV1FUU3hXejVsWDc0emVwaEhIY25PM29mRlg1Q3hhajFCTFl2dXZYbnZYcThuUm9rNzF6Vk9IdWxnbVpEY2pzZ2d1ZEdQYUJlNUZlRjdaOUxTdmFITHlUUHloY3hPRnVzQkxxbzRiUHNkY0pHOE56YmpFV2ozM2JUeFBFT2N0RFBad3BBWUtUUTBXMUlyMTVqdXc0RGI2ZkkzRzhEZFE?oc=5",
           "source": "SoldiOnline.it",
           "publishedAt": "2026-12-15T12:49:00.000Z"
+        },
+        {
+          "title": "Eni conclude con successo la terza fase del Piano di Azionariato Diffuso",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTNiX0RVZldJUHViMHpYSm5ObDduNVNvcGk3Rm9LRWlsYVMyYzlyYlpYWE9KYnBRUUpzUTFmYUxBNGlya1BDaWVZVTFhTW80ZUVFTVpYcTJPNmVvdHRuaEk3dWhwZGVMVmh4VDRPVjBGb1dBVnVpbTM0RlJqaHJZcHJoeUpaQWhyc0VkVjBHdW1rdHg0bUJrUnpXSnZ1Y0FsaFhQb1RCZ2F5N2lRV2FvTEJSbXRHcEhFZUxhWC1Rc18?oc=5",
+          "source": "la Repubblica",
+          "publishedAt": "2026-12-15T12:30:00.000Z"
         }
       ]
     },
@@ -181,15 +181,15 @@
           "publishedAt": "2026-11-30T08:00:00.000Z"
         },
         {
-          "title": "Saipem, contratti offshore da 650 milioni con Aramco",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHlOSEg2UDVQcEY4UHRJZkRZbzF5b013eXFfN0VSRjYyQllfZk04eDhQcmcwZ1hpM3ZadVZUMWNLeGRwUmc4SWhFZnlTb1c3cjB5d294b2w3Qm8xS0Fvb0hIRmxuZ29fYjE5WmhEak16dWxXbWRMZ0xQUHJRS21laVBmMHZWNFBzTjlFX1Y0NHE?oc=5",
-          "source": "Messaggero Marittimo",
-          "publishedAt": "2026-11-26T08:00:00.000Z"
-        },
-        {
           "title": "Saipem si aggiudica due nuovi contratti offshore da Aramco per 650 milioni di dollari",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeTNNVmpWSWdmb1dZbGVXOWZrZFN5UU10MUZwX0c4RERIYWlHRmZ4TmQ0RENCei1DcXdyYjhNSTMtaDlTTVdjYU1BLWZORWJuSldGQjlIR2l5eTdTYVR2Z1g0N1g4WlpIdWJvOEExM0c2V0ZyTVVqWllzYmdRU211X0JRNUhtVFpPRDRIRUJrelZmYkNpa3c0bk1TaHBGNlc2T19Ld3JTc3dhaDg3NlE?oc=5",
           "source": "Shipmag",
+          "publishedAt": "2026-11-26T08:00:00.000Z"
+        },
+        {
+          "title": "Saipem, contratti offshore da 650 milioni con Aramco",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHlOSEg2UDVQcEY4UHRJZkRZbzF5b013eXFfN0VSRjYyQllfZk04eDhQcmcwZ1hpM3ZadVZUMWNLeGRwUmc4SWhFZnlTb1c3cjB5d294b2w3Qm8xS0Fvb0hIRmxuZ29fYjE5WmhEak16dWxXbWRMZ0xQUHJRS21laVBmMHZWNFBzTjlFX1Y0NHE?oc=5",
+          "source": "Messaggero Marittimo",
           "publishedAt": "2026-11-26T08:00:00.000Z"
         },
         {
@@ -277,6 +277,12 @@
       "label": "Geopolitica & Macro",
       "items": [
         {
+          "title": "Rendimento Bund 10 anni oggi: 3,18% dopo il rialzo BCE e cosa cambia per i BTP",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42MUFrQkZmeVV1Z1lrdFF3WXBaUjRJdFBEVE1YbW14ZjkzempsUTZzckZLUzRLdG9MTUtZNFVDTlVqdDhFYzQ5cEN5cUtBSkZqRVFoTw?oc=5",
+          "source": "Rankia IT",
+          "publishedAt": "2026-12-21T07:32:12.000Z"
+        },
+        {
           "title": "BTP a lunga scadenza, i favoriti se la BCE ferma il rialzo dei tassi",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaXZJQVBnWG1WLWxVTUNKRDFEVGptUms4U2hYUGtrQW5ObFl2Mi1oTU1iOHJMTWpLRFZFb3BtZFBERUFfOXVHQVMxVk5pN3pvTWt0a0MwTUUxYTZmSHJMSzViVlZ0ZnpxSkc2Y21HY1FHSzY5UTVCa3dTODZBdVduLW1HdmYwOTEzZVAyVVNXbjZEVGtVV21FR2hiaWVJSUkxeXp2eElYMUIwRS1MaFZTN0Z1djRId0NfQW5YaFhoa0VFTWNNV2pMalZZYXJvRTBSQl9zREs4Mmg?oc=5",
           "source": "Websim",
@@ -317,12 +323,6 @@
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeUozcVlWZEFBZGo5M0l1a0dpTDJGQ3ZKekJnVVcxeTIyV3c3MUp1c1VSTUZGRi1ueTVmYXBxcE9MQ3lud0NINk1NRmFHS3p5ZHRTWVIxY1JqVV9qbkZKdEtGT1RYR0hpX0djYzhFaV90MVZlRkpuNU1xZ20zYzFBTWdlX0xhNmd3dlVwOVlERHBfT3hUYWVPSm5ra0phRERac2tMWU5BeElFX2ZoMW1rVmNNLVBOa1liOTVYVFhUN0tXM3BSTGdfNWxzM2VKU21uTDR4eFlLU2VBUjZKV3l5M08yNkhxTnNJLWFF?oc=5",
           "source": "Milano Finanza",
           "publishedAt": "2026-10-19T07:00:00.000Z"
-        },
-        {
-          "title": "Come andrà lo spread e cosa succederà ai Btp",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUHYxZ1dzVmIyM3hwT3NLRmRzRjVWZjE1MVdZd1MzZHIxaTlHM3VkakVFT2MxSmNwS01fdEJpdFdEVC1acTRsc25GMUN2N0VZS0x6a2YxTXYxUWNrMGJCWDlsbEM3OGxuZHlRdkF4Sl80SkxfaTFPQnFmelFqSktBQ1B1M2k?oc=5",
-          "source": "Startmag",
-          "publishedAt": "2026-10-18T07:00:00.000Z"
         }
       ]
     }
