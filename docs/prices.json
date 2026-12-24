@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T14:50:04.893Z",
+  "generatedAt": "2026-12-24T21:29:37.551Z",
   "base": "EUR",
   "fx": {
     "EUR": 1,
-    "USD": 0.936505,
-    "GBP": 1.195172,
+    "USD": 0.935016,
+    "GBP": 1.194486,
     "CHF": 1.081198,
-    "JPY": 0.005789
+    "JPY": 0.005773
   },
   "counts": {
     "total": 78,
@@ -151,81 +151,81 @@
       "source": "yahoo:EL.PA"
     },
     "IE00B4BNMY34": {
-      "price": 226.53,
+      "price": 225.76,
       "currency": "USD",
-      "changePct": 5.865,
+      "changePct": 5.505,
       "name": "Accenture plc",
       "asOf": "2026-12-24",
       "source": "yahoo:ACN"
     },
     "ACN": {
-      "price": 226.53,
+      "price": 225.76,
       "currency": "USD",
-      "changePct": 5.865,
+      "changePct": 5.505,
       "name": "Accenture plc",
       "asOf": "2026-12-24",
       "source": "yahoo:ACN"
     },
     "US0846707026": {
-      "price": 587.37,
+      "price": 587.84,
       "currency": "USD",
-      "changePct": 3.662,
+      "changePct": 3.745,
       "name": "Berkshire Hathaway Inc. New",
       "asOf": "2026-12-24",
       "source": "yahoo:BRK-B"
     },
     "BRK-B": {
-      "price": 587.37,
+      "price": 587.84,
       "currency": "USD",
-      "changePct": 3.662,
+      "changePct": 3.745,
       "name": "Berkshire Hathaway Inc. New",
       "asOf": "2026-12-24",
       "source": "yahoo:BRK-B"
     },
     "US67066G1040": {
-      "price": 143.34,
+      "price": 141.83,
       "currency": "USD",
-      "changePct": 4.043,
+      "changePct": 2.947,
       "name": "NVIDIA Corporation",
       "asOf": "2026-12-24",
       "source": "yahoo:NVDA"
     },
     "NVDA": {
-      "price": 143.34,
+      "price": 141.83,
       "currency": "USD",
-      "changePct": 4.043,
+      "changePct": 2.947,
       "name": "NVIDIA Corporation",
       "asOf": "2026-12-24",
       "source": "yahoo:NVDA"
     },
     "US6745991058": {
-      "price": 52.03,
+      "price": 52.54,
       "currency": "USD",
-      "changePct": 5.666,
+      "changePct": 6.702,
       "name": "Occidental Petroleum Corporatio",
       "asOf": "2026-12-24",
       "source": "yahoo:OXY"
     },
     "OXY": {
-      "price": 52.03,
+      "price": 52.54,
       "currency": "USD",
-      "changePct": 5.666,
+      "changePct": 6.702,
       "name": "Occidental Petroleum Corporatio",
       "asOf": "2026-12-24",
       "source": "yahoo:OXY"
     },
     "US5949181045": {
-      "price": 463.705,
+      "price": 466.63,
       "currency": "USD",
-      "changePct": 5.579,
+      "changePct": 6.245,
       "name": "Microsoft Corporation",
       "asOf": "2026-12-24",
       "source": "yahoo:MSFT"
     },
     "MSFT": {
-      "price": 463.705,
+      "price": 466.63,
       "currency": "USD",
-      "changePct": 5.579,
+      "changePct": 6.245,
       "name": "Microsoft Corporation",
       "asOf": "2026-12-24",
       "source": "yahoo:MSFT"
@@ -279,49 +279,49 @@
       "source": "borsaitaliana:azioni"
     },
     "US0304201033": {
-      "price": 152.53,
+      "price": 153.79,
       "currency": "USD",
-      "changePct": -0.684,
+      "changePct": 0.137,
       "name": "American Water Works Company, I",
       "asOf": "2026-12-24",
       "source": "yahoo:AWK"
     },
     "AWK": {
-      "price": 152.53,
+      "price": 153.79,
       "currency": "USD",
-      "changePct": -0.684,
+      "changePct": 0.137,
       "name": "American Water Works Company, I",
       "asOf": "2026-12-24",
       "source": "yahoo:AWK"
     },
     "US02079K3059": {
-      "price": 287.94,
+      "price": 289.2,
       "currency": "USD",
-      "changePct": 4.595,
+      "changePct": 5.053,
       "name": "Alphabet Inc. Class C",
       "asOf": "2026-12-24",
       "source": "yahoo:GOOG"
     },
     "GOOG": {
-      "price": 287.94,
+      "price": 289.2,
       "currency": "USD",
-      "changePct": 4.595,
+      "changePct": 5.053,
       "name": "Alphabet Inc. Class C",
       "asOf": "2026-12-24",
       "source": "yahoo:GOOG"
     },
     "US68389X1054": {
-      "price": 120.46,
+      "price": 120.04,
       "currency": "USD",
-      "changePct": 0.375,
+      "changePct": 0.025,
       "name": "Oracle Corporation",
       "asOf": "2026-12-24",
       "source": "yahoo:ORCL"
     },
     "ORCL": {
-      "price": 120.46,
+      "price": 120.04,
       "currency": "USD",
-      "changePct": 0.375,
+      "changePct": 0.025,
       "name": "Oracle Corporation",
       "asOf": "2026-12-24",
       "source": "yahoo:ORCL"
@@ -343,17 +343,17 @@
       "source": "yahoo:MC.PA"
     },
     "US0378331005": {
-      "price": 343.41,
+      "price": 345.67,
       "currency": "USD",
-      "changePct": 4.466,
+      "changePct": 5.153,
       "name": "Apple Inc.",
       "asOf": "2026-12-24",
       "source": "yahoo:AAPL"
     },
     "AAPL": {
-      "price": 343.41,
+      "price": 345.67,
       "currency": "USD",
-      "changePct": 4.466,
+      "changePct": 5.153,
       "name": "Apple Inc.",
       "asOf": "2026-12-24",
       "source": "yahoo:AAPL"
@@ -425,50 +425,50 @@
     "IT0003796171": {
       "price": 24.98,
       "currency": "EUR",
-      "changePct": 6.935,
+      "changePct": 0.97,
       "name": "POSTE ITALIANE",
       "asOf": "2026-12-24",
-      "source": "yahoo:PST.MI"
+      "source": "borsaitaliana:azioni"
     },
     "PST.MI": {
       "price": 24.98,
       "currency": "EUR",
-      "changePct": 6.935,
+      "changePct": 0.97,
       "name": "POSTE ITALIANE",
       "asOf": "2026-12-24",
-      "source": "yahoo:PST.MI"
+      "source": "borsaitaliana:azioni"
     },
     "IT0003132476": {
       "price": 24.47,
       "currency": "EUR",
-      "changePct": 8.998,
+      "changePct": -0.24,
       "name": "ENI",
       "asOf": "2026-12-24",
-      "source": "yahoo:ENI.MI"
+      "source": "borsaitaliana:azioni"
     },
     "ENI.MI": {
       "price": 24.47,
       "currency": "EUR",
-      "changePct": 8.998,
+      "changePct": -0.24,
       "name": "ENI",
       "asOf": "2026-12-24",
-      "source": "yahoo:ENI.MI"
+      "source": "borsaitaliana:azioni"
     },
     "IT0005495657": {
       "price": 5.374,
       "currency": "EUR",
-      "changePct": 8.631,
+      "changePct": 0.6,
       "name": "SAIPEM",
       "asOf": "2026-12-24",
-      "source": "yahoo:SPM.MI"
+      "source": "borsaitaliana:azioni"
     },
     "SPM.MI": {
       "price": 5.374,
       "currency": "EUR",
-      "changePct": 8.631,
+      "changePct": 0.6,
       "name": "SAIPEM",
       "asOf": "2026-12-24",
-      "source": "yahoo:SPM.MI"
+      "source": "borsaitaliana:azioni"
     },
     "LU0058496836": {
       "price": 8.595,
@@ -497,18 +497,18 @@
     "IT0005218380": {
       "price": 14.43,
       "currency": "EUR",
-      "changePct": 8.252,
+      "changePct": 0.63,
       "name": "BANCO BPM",
       "asOf": "2026-12-24",
-      "source": "yahoo:BAMI.MI"
+      "source": "borsaitaliana:azioni"
     },
     "BAMI.MI": {
       "price": 14.43,
       "currency": "EUR",
-      "changePct": 8.252,
+      "changePct": 0.63,
       "name": "BANCO BPM",
       "asOf": "2026-12-24",
-      "source": "yahoo:BAMI.MI"
+      "source": "borsaitaliana:azioni"
     },
     "LU0579995191": {
       "price": 16.62,
@@ -577,18 +577,18 @@
     "IT0005508921": {
       "price": 11.044,
       "currency": "EUR",
-      "changePct": 6.871,
+      "changePct": 1.21,
       "name": "BANCA MONTE PASCHI SIENA",
       "asOf": "2026-12-24",
-      "source": "yahoo:BMPS.MI"
+      "source": "borsaitaliana:azioni"
     },
     "BMPS.MI": {
       "price": 11.044,
       "currency": "EUR",
-      "changePct": 6.871,
+      "changePct": 1.21,
       "name": "BANCA MONTE PASCHI SIENA",
       "asOf": "2026-12-24",
-      "source": "yahoo:BMPS.MI"
+      "source": "borsaitaliana:azioni"
     },
     "LU0937587227": {
       "price": 13.866,
