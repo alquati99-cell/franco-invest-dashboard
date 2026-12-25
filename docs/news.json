@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-25T19:46:28.441Z",
+  "generatedAt": "2026-12-25T23:55:22.399Z",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "eni",
       "label": "ENI",
       "items": [
+        {
+          "title": "Azioni Eni previsioni: target price e dividendi 2027",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwZHVwRXhSNnM3ZWJsOGJlYUtjR1Joc2VmRGs4dmF5QXdmY0hLRVJWc1FPbkFLUE5maW5xYVN2ZEhmMUxJWlNvOWdGbl9EckU5NkE?oc=5",
+          "source": "Rankia IT",
+          "publishedAt": "2026-12-23T16:35:10.000Z"
+        },
         {
           "title": "ENI, acquistate 6.715.754 azioni proprie tra il 14 e il 18 dicembre 2026",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMWJPT1lsT3dpd3cwcklybENjX3U1azZ0ZnpNaExOQk5laDBaWkFzdXRvcmlGNjgtZExPalFSel9WQVhlQmhRWjNEZjRnUkRtNG9JSXN0VEdNWnM1a1o3ZHJfZ0J2ZWtta0pfVkdEZE8taDFiTklTNU0wWTYxWGZ6enc3c05QQ29FLUVVRTNHUEJLY1FieWF1dzN3WnA?oc=5",
@@ -47,12 +53,6 @@
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnNtYWlxcGNhbHFaTkp5UEdLV1FUU3hXejVsWDc0emVwaEhIY25PM29mRlg1Q3hhajFCTFl2dXZYbnZYcThuUm9rNzF6Vk9IdWxnbVpEY2pzZ2d1ZEdQYUJlNUZlRjdaOUxTdmFITHlUUHloY3hPRnVzQkxxbzRiUHNkY0pHOE56YmpFV2ozM2JUeFBFT2N0RFBad3BBWUtUUTBXMUlyMTVqdXc0RGI2ZkkzRzhEZFE?oc=5",
           "source": "SoldiOnline.it",
           "publishedAt": "2026-12-15T12:49:00.000Z"
-        },
-        {
-          "title": "Eni conclude con successo la terza fase del Piano di Azionariato Diffuso",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTNiX0RVZldJUHViMHpYSm5ObDduNVNvcGk3Rm9LRWlsYVMyYzlyYlpYWE9KYnBRUUpzUTFmYUxBNGlya1BDaWVZVTFhTW80ZUVFTVpYcTJPNmVvdHRuaEk3dWhwZGVMVmh4VDRPVjBGb1dBVnVpbTM0RlJqaHJZcHJoeUpaQWhyc0VkVjBHdW1rdHg0bUJrUnpXSnZ1Y0FsaFhQb1RCZ2F5N2lRV2FvTEJSbXRHcEhFZUxhWC1Rc18?oc=5",
-          "source": "la Repubblica",
-          "publishedAt": "2026-12-15T12:30:00.000Z"
         }
       ]
     },
@@ -277,6 +277,12 @@
       "label": "Geopolitica & Macro",
       "items": [
         {
+          "title": "Rendimento Bund 10 anni oggi: 3,18% dopo il rialzo BCE e cosa cambia per i BTP",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42MUFrQkZmeVV1Z1lrdFF3WXBaUjRJdFBEVE1YbW14ZjkzempsUTZzckZLUzRLdG9MTUtZNFVDTlVqdDhFYzQ5cEN5cUtBSkZqRVFoTw?oc=5",
+          "source": "Rankia IT",
+          "publishedAt": "2026-12-21T07:32:12.000Z"
+        },
+        {
           "title": "BTP a lunga scadenza, i favoriti se la BCE ferma il rialzo dei tassi",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaXZJQVBnWG1WLWxVTUNKRDFEVGptUms4U2hYUGtrQW5ObFl2Mi1oTU1iOHJMTWpLRFZFb3BtZFBERUFfOXVHQVMxVk5pN3pvTWt0a0MwTUUxYTZmSHJMSzViVlZ0ZnpxSkc2Y21HY1FHSzY5UTVCa3dTODZBdVduLW1HdmYwOTEzZVAyVVNXbjZEVGtVV21FR2hiaWVJSUkxeXp2eElYMUIwRS1MaFZTN0Z1djRId0NfQW5YaFhoa0VFTWNNV2pMalZZYXJvRTBSQl9zREs4Mmg?oc=5",
           "source": "Websim",
@@ -317,12 +323,6 @@
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHhiMEpueHhGLXc5QkZXd2FMSVhxbko4cTBnVzFIMDJJRUhmSFNMMHhlYTd6WWF2YWVJWE1sQnRHSUJZQXVhbW5kVnNHZzNvcEhiQVZBNTBhbEY5Q1FLSU5aaFdxdkZsSk5HMVZfX1RiRDNRTUozWC1IWktLOHh0bzN4WXI4Z3NUU3lkcU1YNmVxbHRWekJtZ2NCUV9BWHREUnlXR0pvMnV3QWtmOVgtMXpxZXVGNmFVTHgyM0hVaw?oc=5",
           "source": "FinanzaOnline",
           "publishedAt": "2026-10-15T07:00:00.000Z"
-        },
-        {
-          "title": "Tensioni energetiche, attesa per i tassi Fed e spread in Europa: il punto sui mercati",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV0JqRDc0SDBHNGR0THQ3alBNMnYyTzFWZk13a2RKWmYxZUFkVE5nY1FkRkJNUG8xeFZ4aGhJT2dIU3RJMEUyd3pkMkF2SEpqQXUyOHdocXFub29LcFB6cXptbUNmc2Z6MFF0XzBtZzByS1I4NU1TZG5NWDRoXzZtVEQtZzcweWM0X1FLSDQ2UlNjeDFMd2kyWUVFdVc1VDR0UTJ1RmpnM3E0Tnc?oc=5",
-          "source": "Websim",
-          "publishedAt": "2026-10-13T07:00:00.000Z"
         }
       ]
     }
