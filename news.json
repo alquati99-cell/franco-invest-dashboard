@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:36:14.735Z",
+  "generatedAt": "2026-12-25T19:46:28.441Z",
   "source": "Google News RSS",
   "topics": [
     {
@@ -193,12 +193,6 @@
           "publishedAt": "2026-11-26T08:00:00.000Z"
         },
         {
-          "title": "Saipem, due contratti offshore per 650 mln $ in Arabia Saudita",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4ejY2YlppbDNMdV9ZOV82MGZhTWRnOEtZOWVGZGdJYS1zT2pnUExLY25PWE1wOE0yY1FnRHotejgxQXNycDA4REE4UU9DdWhFSk9yZGpVNURid1M2NjRuelFTM1ZNMktWT25SRkczTmlSX2s?oc=5",
-          "source": "Quotidiano Energia",
-          "publishedAt": "2026-11-25T11:26:16.000Z"
-        },
-        {
           "title": "Saipem si aggiudica due nuovi contratti offshore in Arabia Saudita da Aramco",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMG1YRVJaWHN6VjRFUG92cVJjcHpfd0pQb3FfN1h6VXdjTFpOczNIaE5EYmtHeFFTdnhETWNpOTVaQ3J2UmZSY25zU1JQSVZIM08zOUFCSEU2NVFzV201a3RzWnVOZi05aHdMcDZ4bW1IN2JJZmdfZXNRSEMyTUJyWDdxQzB0clZpWGl1ZjNMbXJRVTVKVUd2dTFmWnF5OUJTTUJBZE5yaDVqYWs2UXhBenNyai1wYy1LbzZIX1I3dURzX005am9HOQ?oc=5",
           "source": "Milano Finanza",
@@ -214,6 +208,12 @@
           "title": "Saipem, nuovi contratti offshore con Aramco: rafforzato il portafoglio ordini in Arabia Saudita",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRE9jUmJsMW5xaU1ibjhYb0FTQUhyZGZjWXgweFNCY0FaRl9MTW5FNXBsQ05sVUVPNE9JZk9mYzhvM0NVdEJLMzNUS01UOWw2Q2hseFU0RER1cjVYZ01ZYVhLTjYyMk1vOFl3OUp2OG1IVUY3RU13blJ1QXgtZG55ZTJXVXBLVnhJOE9GMzVyY3E0YXd1OEFPZmYxUXdISXE3WlBENjk2eDY3eXE0X19yeTJPMXhHN0V3TUNIdFhkVlY?oc=5",
           "source": "OraFinanza.it",
+          "publishedAt": "2026-11-25T08:00:00.000Z"
+        },
+        {
+          "title": "Saipem si aggiudica contratti offshore in Arabia Saudita per 650 milioni di dollari",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbFl6VnpnUXdoV01LZVVoUk1uSTVFYTZHdkFWeDZqdk9hVjJ3VmE0RGtOZW5UTzU3empscGdwNGZ0X1pseW81Z3ByN1RJZVVJaGhGTy1FZGpwX0hGNS1uLWFtN1NXOVhHeU1hTkJlOUFsdXowZHlDa2VWVUNxeWNmZUJJakhGRG5fX19wOHRTbUVhTXUtclRTdVhsLWRReHJfLWJnLXN3VTBrZjlqUDdSNm41REFsTFFXX3V3cjIxdHQ3dGR4QWRaV0FBcw?oc=5",
+          "source": "Teleborsa",
           "publishedAt": "2026-11-25T08:00:00.000Z"
         }
       ]
@@ -241,12 +241,6 @@
           "publishedAt": "2026-12-22T08:29:40.000Z"
         },
         {
-          "title": "Risiko bancario 2027: Intesa, UniCredit, BPER e Banco BPM",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT1JCaTBfT3RvQy1fOTUwVkVTSHlqbzgwdHpNa1hnYm5tdTJSajdWbHV2TkNKNnQxLTRaYk5XWVZ5RVlJMU5jXzA3M19idkZ6dlVvTjBsRkpTUXpGT3FCTjEzbHVvUUNmUkY4OThNM184NWNKcGFDQVVncW02Tmc5REh4TTBlSjVQeUhCeVlWNWVOVjhpMnFEeFdHZXBpcGlZQzJUaWdWTQ?oc=5",
-          "source": "Benzinga Italia",
-          "publishedAt": "2026-12-21T14:57:10.000Z"
-        },
-        {
           "title": "Banche a picco in Borsa, ecco perché. I due titoli con più upside tra Intesa, Unicredit, Mps, Bpm e Bper",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWkhhSVZUT05IUVZRcDRVOV9OQ3E5UDJVVWtWV3JTemUzNHlmNlBsRjVqckxySEJQX3REa3FIRlBMVEJkM0VxdHN4UXlTZC1iVHZNckFLa3F3OWp1OXlKdUZ4ODh1QXpoTVE2Q3I0UC0tcEJJd094U1M1OWRDVEF2UmVHNFc1SlA4azktS3hIMXdTTU9NNThGY3dWOFFUcktCc1pwWk00Wkc3S29OZmptV2oyOUJsdDc1SXFxS0liRE1xWE1nSGJ4SjYweDY0ZHVfQUFR?oc=5",
           "source": "FinanzaOnline",
@@ -269,6 +263,12 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2xyeEZrX1dmanh5UVRGOHlxejk4Rmt4cTYwOUhnZzBIRFVmLTZUMVNRVnc5eGNJX1hVbjdJYUhnM0E3VDI5dGpXbEd2eHllN2dNSU03YVJsMEtsZVM5U29KeHhrWl9sc1RBVFdzcUc3MkNBYXNyTExQYjh4ZUMzWTlpN01VeHczM2UxM0xVeXpiZXdQSy1ZaFQwRldpYV9qN1ZiSHJLSjA?oc=5",
           "source": "PLTV.it",
           "publishedAt": "2026-11-25T08:00:00.000Z"
+        },
+        {
+          "title": "Da Intesa Sanpaolo a Bper ecco come cambia la mappa delle banche in Italia dopo il risiko",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON25SN2lYZ2R3ZmhHbWlxS1dfWWZjemVlZlhjNUR0UVV0aF82S05ITWxWWGJtd0U2VzlKOUZtSW9EX0E0Q3kzV0M0cGRlaGVmWE1GQjlGcnVxSzdBdlozZjVYZTRNeWR0Q0xSVm1pV1ppd1RBLUFJencyX2hxWTcyN3hpTUs5NEtXalV6N0RwMTZEcWxhM3k4SzFmZXdxQ0xFeVV6Sk5EbUdxYjk2Q0xMWXFjWTBYVlM2LWhXeHJ4aUtzZ2VPeWhHQlhkNW1zNTdBNGpPZVJSVnRuUQ?oc=5",
+          "source": "Milano Finanza",
+          "publishedAt": "2026-11-23T08:00:00.000Z"
         }
       ]
     },
