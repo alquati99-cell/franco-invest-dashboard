@@ -1,11 +1,17 @@
 {
-  "generatedAt": "2026-12-28T16:25:31.951Z",
+  "generatedAt": "2026-12-29T01:47:57.644Z",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "eni",
       "label": "ENI",
       "items": [
+        {
+          "title": "Le azioni Eni sono stabili, con acquisti in supporto vicino a €24,24",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ2RBc0l4SnhoR3RkR0U3bjdhRnpIZFloQXdOSWJ5SmJtREFhYl9EQUhGUEhwRFgxWkNqeUF2NWdpTDU1SkNyZ19qR1pNNnRCeUF2Qk1vbXZ6clkzUHZ2NUIwTHZpRWxBS0cxcmRIOElFdmFBMGRTeURpbzBURVFNUWN6REF4VUhEYnJtVVljM2Q?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-28T08:13:13.000Z"
+        },
         {
           "title": "ENI: calendario finanziario e date stacco dividendi 2027",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSmFJZldOODd3d3ZyUER2SGVGODh0NVF3UFhjZXVMdHRqTjl4Ni1xa2lLaF9ZQk9QYXRDYTdDandfRkNKNzl0b0pYNmxQUUZKdVNVY0drT2xtWlhyZVFWZWluNW1qckJ2eEFpaUxDdWhjSFVtR2xhX09OYzZuRlEzLU56WEtiZW1uMFJ5OVJMQl9OM2hESVhaZUxfWEloVWdfVnhrZzAyUUVGWXZncVVDRXpR?oc=5",
@@ -37,22 +43,16 @@
           "publishedAt": "2026-12-23T11:02:05.000Z"
         },
         {
+          "title": "Analisi tecnica delle azioni Eni: supporto degli acquirenti e rialzo dei prezzi, con segnali contrastanti dagli oscillatori",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc29UZXd1RXRkNzJCbC1JVkhqMzVPZVRja2FUUlpQSmdLeE9wenhJUFI4VWtEcG1FWUlNRWVXS284WVpyVU1TTlRqeXlXNW5leDBJckFENEtsOTk2cVcxZUxLZWQwbEpMY2x0V3RiSkI0eEFUTWpLaXpZdmNxVWd2NDZ1cXJaN2NsSWtTRw?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-23T08:07:53.000Z"
+        },
+        {
           "title": "Dividendi ENI: tutte le cedole dal 2000",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQTg2QjBGTV9nVHJmMHRBZVZlb0hPVFpwVHRwNmROQlFaZWJMRTdhWEhNZ3FROEUyb3MtRnVLUjJYR0xCVmxXMHFJU3B1QVdKTVdFLW9QNmk5ZEU4eEotcVZITHdYTUtQcnVrMXdBSVlNZFRMa3pGRU92VTJhakNZcWVYSQ?oc=5",
           "source": "SoldiOnline.it",
           "publishedAt": "2026-12-16T08:00:00.000Z"
-        },
-        {
-          "title": "Eni conclude con successo la terza fase del Piano di Azionariato Diffuso",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTNiX0RVZldJUHViMHpYSm5ObDduNVNvcGk3Rm9LRWlsYVMyYzlyYlpYWE9KYnBRUUpzUTFmYUxBNGlya1BDaWVZVTFhTW80ZUVFTVpYcTJPNmVvdHRuaEk3dWhwZGVMVmh4VDRPVjBGb1dBVnVpbTM0RlJqaHJZcHJoeUpaQWhyc0VkVjBHdW1rdHg0bUJrUnpXSnZ1Y0FsaFhQb1RCZ2F5N2lRV2FvTEJSbXRHcEhFZUxhWC1Rc18?oc=5",
-          "source": "la Repubblica",
-          "publishedAt": "2026-12-15T12:30:00.000Z"
-        },
-        {
-          "title": "Piano azionariato Eni 2026: perché hanno aderito in 14.000 dipendenti",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnNtYWlxcGNhbHFaTkp5UEdLV1FUU3hXejVsWDc0emVwaEhIY25PM29mRlg1Q3hhajFCTFl2dXZYbnZYcThuUm9rNzF6Vk9IdWxnbVpEY2pzZ2d1ZEdQYUJlNUZlRjdaOUxTdmFITHlUUHloY3hPRnVzQkxxbzRiUHNkY0pHOE56YmpFV2ozM2JUeFBFT2N0RFBad3BBWUtUUTBXMUlyMTVqdXc0RGI2ZkkzRzhEZFE?oc=5",
-          "source": "SoldiOnline.it",
-          "publishedAt": "2026-12-15T08:00:00.000Z"
         }
       ]
     },
@@ -199,12 +199,6 @@
           "publishedAt": "2026-11-25T08:00:00.000Z"
         },
         {
-          "title": "Saipem, nuovi contratti offshore con Aramco: rafforzato il portafoglio ordini in Arabia Saudita",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRE9jUmJsMW5xaU1ibjhYb0FTQUhyZGZjWXgweFNCY0FaRl9MTW5FNXBsQ05sVUVPNE9JZk9mYzhvM0NVdEJLMzNUS01UOWw2Q2hseFU0RER1cjVYZ01ZYVhLTjYyMk1vOFl3OUp2OG1IVUY3RU13blJ1QXgtZG55ZTJXVXBLVnhJOE9GMzVyY3E0YXd1OEFPZmYxUXdISXE3WlBENjk2eDY3eXE0X19yeTJPMXhHN0V3TUNIdFhkVlY?oc=5",
-          "source": "OraFinanza.it",
-          "publishedAt": "2026-11-25T08:00:00.000Z"
-        },
-        {
           "title": "Saipem, due nuovi contratti offshore in Arabia Saudita",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3M3NWgtc1dWcnZCUFY1T0VLZGF3M21rWFNOUmZMdXMwdjlBSXBTb05tSkFWQWcwbkVYaFVLQnZXdkUwbnpiMXU0cWpBTjNFd0VBRzNWX2Fuc3pNdVRBMllNemVUckFNcVF6S2JiT3RWY2JWSW1zUnF2N05ac1RBUDlMckFGY2lXX05CQWllMkpBbTlRQXNVbTBVVjhFVzNY?oc=5",
           "source": "SoldiOnline.it",
@@ -215,6 +209,12 @@
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXJlNUhjZWI1NGJ0TjdEclNLTnlvUTJlemxENzhFRVNzT1FES2I3d1QwVGlidzlDcWg1M1hSTGFwTWpfSHNQMzljRXRPNjV3ejQ1dFgyQkN3VmxRemVPM0FwajZIRE9pcVB0M3NXYjJrWFlzSFBGOVo1ZENjUDVoLS0wNThGTk50RU01SWRuX29GZ3Zfc1Ew?oc=5",
           "source": "Borse.it",
           "publishedAt": "2026-11-25T08:00:00.000Z"
+        },
+        {
+          "title": "Saipem, nuovi contratti offshore con Aramco: rafforzato il portafoglio ordini in Arabia Saudita",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRE9jUmJsMW5xaU1ibjhYb0FTQUhyZGZjWXgweFNCY0FaRl9MTW5FNXBsQ05sVUVPNE9JZk9mYzhvM0NVdEJLMzNUS01UOWw2Q2hseFU0RER1cjVYZ01ZYVhLTjYyMk1vOFl3OUp2OG1IVUY3RU13blJ1QXgtZG55ZTJXVXBLVnhJOE9GMzVyY3E0YXd1OEFPZmYxUXdISXE3WlBENjk2eDY3eXE0X19yeTJPMXhHN0V3TUNIdFhkVlY?oc=5",
+          "source": "OraFinanza.it",
+          "publishedAt": "2026-11-25T08:00:00.000Z"
         }
       ]
     },
@@ -222,6 +222,12 @@
       "id": "banks",
       "label": "Banche ITA",
       "items": [
+        {
+          "title": "Banche: da Intesa-Mps a UniCredit-Commerzbank, il risiko che ridisegna il settore",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYVpLTUVqc29ST25WeGN1U1NFMURsbjZHeVp5VmVIeGxXRmo1ZVZ3R2dCZ3d6Z3F4dS1Ud0YyQWNKWmlSQUNNZVlYOHFVbENnTk9HS00wWmZoc29Ib2hzTWpKOExteVZvZUFSdmowNzRDWERBaWNZLU42Q19WUl9SUWZaNFBGUmlnWTdOS29PdlZUNW83SmgxbWN6UjhZWEVWdlI4Uw?oc=5",
+          "source": "Ore12",
+          "publishedAt": "2026-12-28T16:56:01.000Z"
+        },
         {
           "title": "Risiko, un 2026 scintillante per le banche: da Intesa-Mps a Unicredit-Commerz, le mosse che hanno cambiato il volto della finanza. E non è finita",
           "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTmxyamMwUlBoOGJld3dzSnRTeXc3OU5GeGxsRjlYb0xtNjZnZHhsMHZsYXphbU8yZFZEX21TanRyeng4STZ6dzZfemJPZXVwQXFTeDlUVUhBWWVmWXlIaGx2LXBEQ1JUTU1pcWQyV1dJdGg3elk5VmtQVklRZWM2X2NSM296T2FIRVc4Wl9BTVFUMkwtdkg3ME9uYnFhRXMtdjBwbllYZWhFOUFoOHBHVUJxckJNYlRJSF9SREVFdHpfOGd3VU1obmpEcGpXR2ZNUlQ2RzBxQlFfUDYzNXVWdXBfSTVseWxuTUowUW14bFdTVElONkk3SWFYWlBxVVh6?oc=5",
@@ -241,6 +247,12 @@
           "publishedAt": "2026-12-22T13:30:30.000Z"
         },
         {
+          "title": "Banche italiane, derivati Otc oltre 20.200 miliardi di dollari a giugno",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNXk0UzZvVHB3LTk3S1F2NG84MG0yQjVBZ0JSMGVfT24tN0htNFJjcGU3TW83d1l6UGFEQTdOblVsMk9UU0xZanBuYVJTbG9OUDZvN3NjOTNyMkhuNnJaSXVTT0Y1MzdwdUZUWW9fLVpRaDVraThjT0lZQ0hyak1hSzI4TmRfUUl1YVNIWVFWRUl6TW9Ncm9vdlVhRjQ?oc=5",
+          "source": "Be Bankers",
+          "publishedAt": "2026-12-22T08:29:40.000Z"
+        },
+        {
           "title": "Banche a picco in Borsa, ecco perché. I due titoli con più upside tra Intesa, Unicredit, Mps, Bpm e Bper",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWkhhSVZUT05IUVZRcDRVOV9OQ3E5UDJVVWtWV3JTemUzNHlmNlBsRjVqckxySEJQX3REa3FIRlBMVEJkM0VxdHN4UXlTZC1iVHZNckFLa3F3OWp1OXlKdUZ4ODh1QXpoTVE2Q3I0UC0tcEJJd094U1M1OWRDVEF2UmVHNFc1SlA4azktS3hIMXdTTU9NNThGY3dWOFFUcktCc1pwWk00Wkc3S29OZmptV2oyOUJsdDc1SXFxS0liRE1xWE1nSGJ4SjYweDY0ZHVfQUFR?oc=5",
           "source": "FinanzaOnline",
@@ -257,18 +269,6 @@
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOEtfNTByM254V1laTlJTZWJ0SkZnMWxVeERzdXpiRDQ2T0JfVU43OVpEZ1RDYjNwcllmdWVNWlZUQ0lINzBtYTQ4UnZDWEFFSk4zd0dOZHp0N3V1NlJVYzFyWC10NUNRLTJhU0QwZEtUN3VvVE8wRUZGYjdCc2F2ZU9yZDZIOHFyX0d2bA?oc=5",
           "source": "Forbes Italia",
           "publishedAt": "2026-11-30T08:00:00.000Z"
-        },
-        {
-          "title": "Dopo Intesa-MPS c’è Credit Agricole-BPM, Andrea Orcel: “Resteremo in quattro”",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ2xyeEZrX1dmanh5UVRGOHlxejk4Rmt4cTYwOUhnZzBIRFVmLTZUMVNRVnc5eGNJX1hVbjdJYUhnM0E3VDI5dGpXbEd2eHllN2dNSU03YVJsMEtsZVM5U29KeHhrWl9sc1RBVFdzcUc3MkNBYXNyTExQYjh4ZUMzWTlpN01VeHczM2UxM0xVeXpiZXdQSy1ZaFQwRldpYV9qN1ZiSHJLSjA?oc=5",
-          "source": "PLTV.it",
-          "publishedAt": "2026-11-25T08:00:00.000Z"
-        },
-        {
-          "title": "Da Intesa Sanpaolo a Bper ecco come cambia la mappa delle banche in Italia dopo il risiko",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON25SN2lYZ2R3ZmhHbWlxS1dfWWZjemVlZlhjNUR0UVV0aF82S05ITWxWWGJtd0U2VzlKOUZtSW9EX0E0Q3kzV0M0cGRlaGVmWE1GQjlGcnVxSzdBdlozZjVYZTRNeWR0Q0xSVm1pV1ppd1RBLUFJencyX2hxWTcyN3hpTUs5NEtXalV6N0RwMTZEcWxhM3k4SzFmZXdxQ0xFeVV6Sk5EbUdxYjk2Q0xMWXFjWTBYVlM2LWhXeHJ4aUtzZ2VPeWhHQlhkNW1zNTdBNGpPZVJSVnRuUQ?oc=5",
-          "source": "Milano Finanza",
-          "publishedAt": "2026-11-23T08:00:00.000Z"
         }
       ]
     },
