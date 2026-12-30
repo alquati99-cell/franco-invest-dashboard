@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:11:34.944Z",
+  "generatedAt": "2026-12-30T14:09:09.799Z",
   "source": "Google News RSS",
   "topics": [
     {
@@ -7,16 +7,16 @@
       "label": "ENI",
       "items": [
         {
-          "title": "Il titolo Eni supererà la resistenza a €24,85 grazie ai segnali di slancio rialzista?",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd24yNVZDSjhZRHpBb3NqN2N1NXN5Zk5JSDViMDlodVA3TkhKVDhRWWN6QjZFbDdCUWwxRTZyVEQ1Y2FRMjY5NFROTmI4RHphM252UXJXcFR5ZHIzZ2lSVGdUbGNMWVp4U09ydDZRNmV4SmVITEthM1YxRkNfczAtQ09GZVdfaUZfc1NSaDBmVEs?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-12-29T08:18:33.000Z"
+          "title": "Eni ha acquistato azioni ordinarie proprie per EUR93 milioni",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNVV1eXpaV2U3SDIzdnEtTC1RX1RoYmc5czMzcFlKYnpJeklaMlE2b0FQYkJlbmxrVlliaHlHRjEzVkFqS1duRklHdHhuQ0I4b2N6bm80NUtRSXN4SVA1bUtCWDJscUtuNFBjMi1xcnVYQW04ejFTZXZWNEpFMzYyRU5Cd0ttcUFVSUJXNWx5VDgxdEhEbXBKQmhueUFiVkM0VUZvdWNnTGJscGZBR0lLS1VtakcwQQ?oc=5",
+          "source": "MarketScreener Italia",
+          "publishedAt": "2026-12-30T12:56:06.000Z"
         },
         {
-          "title": "Le azioni Eni sono stabili, con acquisti in supporto vicino a €24,24",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ2RBc0l4SnhoR3RkR0U3bjdhRnpIZFloQXdOSWJ5SmJtREFhYl9EQUhGUEhwRFgxWkNqeUF2NWdpTDU1SkNyZ19qR1pNNnRCeUF2Qk1vbXZ6clkzUHZ2NUIwTHZpRWxBS0cxcmRIOElFdmFBMGRTeURpbzBURVFNUWN6REF4VUhEYnJtVVljM2Q?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-12-28T08:13:13.000Z"
+          "title": "Eni, acquistate 3,8 milioni di azione proprie per 93 milioni di euro",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNenN6VTB2OEtkSWN2SzJ0LUtPNDBUZlpXWWNmVjhxaEdmWGJBRGFoVGk1aHlPQUdGdU5yMzRtQWRPSzZjWlRTSXRER2x5VlQ2YS1mclBZbG90OXFzcXZZRWZma3RIM1o1VzZpaEs3NTlCNmo3bkcwM00yWmNnbS1ZLTlJbjJZX2JzZG9mdjgyaDIzZmNzd21PUA?oc=5",
+          "source": "Italpress",
+          "publishedAt": "2026-12-30T09:11:33.000Z"
         },
         {
           "title": "ENI, acquistate 6.715.754 azioni proprie tra il 14 e il 18 dicembre 2026",
@@ -31,12 +31,6 @@
           "publishedAt": "2026-12-23T11:41:08.000Z"
         },
         {
-          "title": "Analisi tecnica delle azioni Eni: supporto degli acquirenti e rialzo dei prezzi, con segnali contrastanti dagli oscillatori",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc29UZXd1RXRkNzJCbC1JVkhqMzVPZVRja2FUUlpQSmdLeE9wenhJUFI4VWtEcG1FWUlNRWVXS284WVpyVU1TTlRqeXlXNW5leDBJckFENEtsOTk2cVcxZUxLZWQwbEpMY2x0V3RiSkI0eEFUTWpLaXpZdmNxVWd2NDZ1cXJaN2NsSWtTRw?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-12-23T08:07:53.000Z"
-        },
-        {
           "title": "Dividendi ENI: tutte le cedole dal 2000",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQTg2QjBGTV9nVHJmMHRBZVZlb0hPVFpwVHRwNmROQlFaZWJMRTdhWEhNZ3FROEUyb3MtRnVLUjJYR0xCVmxXMHFJU3B1QVdKTVdFLW9QNmk5ZEU4eEotcVZITHdYTUtQcnVrMXdBSVlNZFRMa3pGRU92VTJhakNZcWVYSQ?oc=5",
           "source": "SoldiOnline.it",
@@ -44,15 +38,21 @@
         },
         {
           "title": "Azioni Eni: stop alle vendite dopo i nuovi finanziamenti a Hergo Renewables",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcjdHS2U4SW1YWnpDOERMQ3ZYUmhhdUlPZ0VmcW03RU1XaFpPZkJPazN1UHUzbWhHZFUyREtmWmRkdDQyQmVHakdnQ18zeUhaUF90dGFSZWhjRTM4QVV2UWVEbkgwbm82bGFMQmNybHZPcXlwckstWjBodk9vZXNFUmRFRXR1YnF4R2hfcWxqamlZRXZlZDdXZnMyVGh3RW80aEE?oc=5",
-          "source": "Borsa&Finanza",
-          "publishedAt": "2026-12-15T14:00:00.000Z"
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DR05kb0Z4WEtEYW95QmplZTV5dGJFUm50WlFRWUVqTVFYWHZTSE9uU2hTMHRvcjZueVBmRGx4ZHZXX0otQTVxYUJSUWhYVEZmSGIxcVlhMUxTUzVOSTQ3RjFySmVEb3h5LXJ4LWFjQQ?oc=5",
+          "source": "TradingView",
+          "publishedAt": "2026-12-15T14:00:46.000Z"
         },
         {
           "title": "Eni conclude con successo la terza fase del Piano di Azionariato Diffuso",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcTNiX0RVZldJUHViMHpYSm5ObDduNVNvcGk3Rm9LRWlsYVMyYzlyYlpYWE9KYnBRUUpzUTFmYUxBNGlya1BDaWVZVTFhTW80ZUVFTVpYcTJPNmVvdHRuaEk3dWhwZGVMVmh4VDRPVjBGb1dBVnVpbTM0RlJqaHJZcHJoeUpaQWhyc0VkVjBHdW1rdHg0bUJrUnpXSnZ1Y0FsaFhQb1RCZ2F5N2lRV2FvTEJSbXRHcEhFZUxhWC1Rc18?oc=5",
-          "source": "la Repubblica",
-          "publishedAt": "2026-12-15T12:30:00.000Z"
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWTlxQlBlWGRPXzNfVzJacTVqNjI4R0Njd0JVUGVaWWt6Z2cydnJ3ak9TdmlhREdZOVdma0EybFM5Z3JaV2lyZ0QwcUdZckJxZ1BGM3BXZF9jMHdERHdJNXlMOVE5M2tJVkc2OUxmRkNxbDBGOWF3YmVPR2F6UWFjU0syUkR3YXR5WFlGOGtEZW1nQ2wxb3hXNlNLdHZWUkhOS2JhSlZzUGl4Y2ZyNDhDcEJaNGFESmJ3a1VWTzZOWE5YclpVeGlIRHJVNVYtWUxYZFdLMm1KXzNnQ1AxdThVblNiMXlwNl9oWUVCVG1B?oc=5",
+          "source": "Borsa Italiana",
+          "publishedAt": "2026-12-15T08:00:00.000Z"
+        },
+        {
+          "title": "Piano azionariato Eni 2026: perché hanno aderito in 14.000 dipendenti",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdnNtYWlxcGNhbHFaTkp5UEdLV1FUU3hXejVsWDc0emVwaEhIY25PM29mRlg1Q3hhajFCTFl2dXZYbnZYcThuUm9rNzF6Vk9IdWxnbVpEY2pzZ2d1ZEdQYUJlNUZlRjdaOUxTdmFITHlUUHloY3hPRnVzQkxxbzRiUHNkY0pHOE56YmpFV2ozM2JUeFBFT2N0RFBad3BBWUtUUTBXMUlyMTVqdXc0RGI2ZkkzRzhEZFE?oc=5",
+          "source": "SoldiOnline.it",
+          "publishedAt": "2026-12-15T08:00:00.000Z"
         }
       ]
     },
@@ -73,12 +73,6 @@
           "publishedAt": "2026-12-21T20:28:23.000Z"
         },
         {
-          "title": "Le azioni Constellation Energy salgono di oltre il 3% mentre il prezzo resta sopra le principali medie mobili nonostante i segnali di ipercomprato",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOekdpWGNXRWZ5Q3RDdE9HalQ2WlpHQmFDRTYxd1gxOEJnR3dCay13N194SGIyRnhfam15MkpJRWs4cWN5bkQ0NjNHZjU1VnowdFlRM1VsQldiODR2TzNiSDJQV1pjWmh5OFctcmxVLVN2NHk4RzN6SVN4WGdSckswX0FNRGNJdEVyWml5dmZrbjNRSzhjdHhQNVM3bGNJRzRF?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-12-21T16:12:55.000Z"
-        },
-        {
           "title": "Utility in calo a Piazza Affari, Equita: articolo 78 su idroelettrico pesa poco sui conti, ma c'è incertezza",
           "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZ1FnTjJ6WXJYRlZNTk1GTThvUEdITm9JOUFQZk9EX1Vmc2hwQVVFTkRyTlVpQzVnUzJ6RDhsR1pseDZpYlpsZ1dMalVrcDVmT1p4LW4tRUl3SUNBZWxEMk5JWmJNYklwWmlmeDRmaGNqZHBVdkwxNnZLemctbEQ5WXkwb0o3Q0dzcGVvaUZZLV9TeEJOdXQ4LVFzLXFiOG9ZVFZYT1VJdFQ5VG16YWgwY0Q1S1hENUhrc0RNbVpCNHE5MzBQYjRqNVM0a1FVZndCTEVoMUlHa2t6OUZ3dXFYc0s1WmQteTBCa183RnBmNGRQb19FYUtFZnJpQzZXOHdVWklwWHZhU0JHWU1LZWVvYzU0RFpIOE15eHNnRFlWSnFSSjA?oc=5",
           "source": "Borsa Italiana",
@@ -97,16 +91,22 @@
           "publishedAt": "2026-12-16T23:00:00.000Z"
         },
         {
-          "title": "Cosa si cela dietro l’ultimo rialzo del 5,5% del titolo Constellation Energy?",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOW1xc1pXN2xKNTVuLXJxQlRXWVJKQlJLb3NvdC03RzNoX0tIcmFIUGNsb0ZQMk5OMTZoenZ4SUN3Q0N6MFo0bENFdk5oZGRiZ011cU5VRFcwUU9Tb0FGclJIdWpEN2RnTG1qem5VN1RtY2I2ODRUSHNEV1djOGZNT0s4Z2JXMFc2RGYzMWcycy14U21tdVhMZjlYWXlha00?oc=5",
-          "source": "Traders Union",
-          "publishedAt": "2026-12-14T21:06:08.000Z"
-        },
-        {
           "title": "Dopo il rally, il titolo Enel può salire ancora?",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFdhamt4TVNOaHBQUGlmc0RxbjlHMTlZUEN3UDhDby1GVnk0V1pOMG8yVmh0MVpVVHVrVkZNSXprbEZBRzIwS1h6RkxuZFpCbDM1NXA5OFVvdVlRRDN1S0xPcW1RUkNLdUt6ZUQwbnFRdmtsQldybXBrSkVackQyRUU3M05Rc0g4WldzTU9zdw?oc=5",
           "source": "Morningstar",
           "publishedAt": "2026-12-14T08:00:00.000Z"
+        },
+        {
+          "title": "Enel tra le utility da comprare nel 2027: un anno a due facce secondo JP Morgan. Tutti i nuovi target price",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYjd5R3dnMS1SbWNqM3J2SXllR0tOMFRjTnlrMHc2NnphOHBQN212M3RZaHhnX05XRnhyaXpUTm4yMzYzOWRlV2dOSldqRTJVb2dIUkhrbE5Ha2MzNmFQYmRZRkRJZnlndVFXY2stdlZtZHJ2bXcyZC1iWGhqSWlZRTZEb1FUMGt3RlRzajZZdzRvSHBFd0hrMnlxaE1TNTZ4UFlWQkNJYWIyY0Q3MVBJNmJaekU4R1pVRUc4M2tzLVVUczFSc1VPaUZVeC16NDRIZ3NfdlZJeUt0TkhfNW43QmRWR0RqdzA?oc=5",
+          "source": "Milano Finanza",
+          "publishedAt": "2026-12-10T08:00:00.000Z"
+        },
+        {
+          "title": "Azioni Enel 8 Dic: oggi Brasilia decide su Rio, il titolo rompe i 10 euro",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xQzRkMnNfa2s0QVRjTmIyRzk0aFh4ak9mVl92TXE3MWw2Y1JOTV9PNWF3b2JHRHBDQzlDb3BiS0FodnlUTmU0QnRSVERoN3BoVmpsRm93bnlaQnpVQ245cnU0V1NWQTRvOHB2emxpR3k?oc=5",
+          "source": "Finanza Italiacom",
+          "publishedAt": "2026-12-08T08:00:00.000Z"
         }
       ]
     },
@@ -146,9 +146,9 @@
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45UkNiSjRJZmt6cjY5TjhpdFlOZU1rVlNwdXRsQVhLOU9jaDdoWmtXOFgtZVVzcHdjaWxOUlhpV29ObW9IWURodDVPNUhQN3Rodk9SaEJmZ01hWmtEa0U4aVVXU2ZLQQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zZTFRTFpYZkRFb0lOaTdPMGpFa0lnVkY2a3QwLUw5YS1DbXlnc1FnZkd2dkRUdFpSeWNoTG55RW9VVjgxZXN0WXBwU3R0ZUNzLV90YVJFZlJLbG1Fd2IwYUZUbG9MUQ?oc=5",
           "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-12-11T10:53:53.000Z"
+          "publishedAt": "2026-12-14T10:25:09.000Z"
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
@@ -158,9 +158,9 @@
         },
         {
           "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wRmdzc2tYdVBzdUxva1VEc3dYclVGaXRsajltZWU4VmNMdXlRanN4bzZ2UUhzaE5ZMWw4aVhHNGZjWll5U3hHMk1ETGxLTUtiNUYyQkFCSjZoMjdZYmJqNjQtVWo4Zw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQeUlqdnAxd19mYTlHQlg2TnRjUUhWWVZfUjk2aHg2dkxPUDNLc2FRbko5WDBYQVREOWJXRGNlWW5hMVg4WnFOWmFrOHh0OUNtc0dLRXQ3bzV6bXM5ZXRGS2F0dzhKOWR1UjRuZER2cmFyTE9xV0Y4?oc=5",
           "source": "Staffetta Quotidiana",
-          "publishedAt": "2026-11-27T11:15:01.000Z"
+          "publishedAt": "2026-12-03T01:36:25.000Z"
         }
       ]
     },
@@ -168,6 +168,36 @@
       "id": "saipem",
       "label": "Saipem",
       "items": [
+        {
+          "title": "Azioni Saipem: +1,3%, contratto offshore da 3 miliardi di dollari in Africa (30 dicembre 2026)",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX05qOS1ONTlOdGJRdUdpYU5pLUU3bUZBSmtlRnQwaFA3RlhDS2doLXFXNGc5SjVNcENDaFBQZVZFcFRabEZiSW93YWhVVFB4SThfTTBxMThIMTFKcG1IRHB3SWxzQ3NheGlXRnQyX2NGRWdHLTNMczNJUWlhRVY2SWdYRmRFWnZTZzNVTWthTjUzcUVr?oc=5",
+          "source": "Finanzareport",
+          "publishedAt": "2026-12-30T13:40:31.000Z"
+        },
+        {
+          "title": "Saipem, maxi contratto nell’Africa subsahariana. Vale 3 miliardi di dollari",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnVCTXMyQm91MlJJUktiRGlvcjVkWDM5ZE5VLXJOTENUanc4SjVnNy1mVFV5SS1lU2lzNS1kYy1OenVFV2ZudC1meUVpX1MtWXJnOEVwZ0RoeXVsTHVxeXRlT2txNjVCN3Z1anRXNjBYWDdsR05lRGcxc010Nm9tb3RhZm84MWtKbnY2ZUp3?oc=5",
+          "source": "Forbes Italia",
+          "publishedAt": "2026-12-30T10:40:47.000Z"
+        },
+        {
+          "title": "Saipem in vetta al Ftse Mib: contratto offshore da 3 miliardi di dollari nell'Africa subsahariana",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORU5STWVBM3RFRTQzZmZzbTliQ0RwMzdya3RKOXUyZHlpOERhQ20xOUFCX3VtQjk0QTY4elNWMkcxREI2dG44VzBDdm5Jcmk1cjU2Zmk0Vk0xdXJsbjJHSkpVNFZ5bkk4T2UtTzdJQUpxTlZQb2U0bnEwOVVyUHpPSFlTODV2SVlncWkzRlBWSGlzMHYwdGZOSzRXWHFLLUZqVzdmQmxwQzcya2hobnNDd3piS1RzdHlOdDg3M1dUdVVkenc?oc=5",
+          "source": "FIRSTonline",
+          "publishedAt": "2026-12-30T10:18:46.000Z"
+        },
+        {
+          "title": "Saipem si aggiudica un maxi-contratto offshore da 3 miliardi: cosa significa la prima tranche da 600 milioni",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWXhCQ1hzUjEtaVI5QnV6UEdkWTZsSUpULXdDWXFjbm1kM19UQUJVSG5pdGpFcDBPdXdVU2ZoWnN2aGRRbDdUYTdJTmg5RXZnWnhyQ3BBTDk5NnN6WGNLZDl4U0RuRUJKbDltUmlsTGtYemJ4VXM3NVJ0bl9WM21icXVKNUZXX2tBaVcyWFdGNGVrdWp6czlkMnhYNUVYcVR3aEh1QlBRM1pXM3NaUzI4cFN0ckxPOGlodm9pU1p0UEg5TVQ1dVpyMw?oc=5",
+          "source": "SoldiOnline.it",
+          "publishedAt": "2026-12-30T07:27:00.000Z"
+        },
+        {
+          "title": "A Saipem contratto offshore in Africa subsahariana da 3 miliardi dollari",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZ0w5THQwQ2hmMWpOTFJKclFZTXJyVWFHNTlPMk9zdGJtaDZhU0t0eXNkcmxTMkFpRENEc2Jma1ZGVjhLZVM0d25fWC10clpnLVBLUEpYbnVIRTRjenlzbHp5Z01jMXNjelRidmc5RlloTmU2RFMtMDNMNWFyNDJnNGVJcG14SVUtTGZ5UE5xck5VNS0wczJqb3dGQUwxdVJTQVF0Zm8yZElqekN2NzFXaHFnQlZBTHdkbmVPR0hpckZrNElUMGVUWDMwdm1hVjI5cW1na2JYWHdmLTdHYWwyeFViTGJRTGV3RnpIbWpZNDF4TUlpM241RzlwQdIBgAJBVV95cUxPcXlnWVN6VVJUd0daOVNSOWg1Qk02RnViSWY0VGlyWFd4VnhfVHdxZHJrVnJER0pqZ0RJRi0zV2djQlVnVDdheEE2TXBEVEdhTVduNTFsTHNmZlI2Z0NONS1uTWR2QkNfQ1VsNHQtS0puR2k3Y2hhd3lXUDB2X1BhUmhlWi1VMVk0WTdQeWxacmxBRzFXdFFxUGRud2M4UW9XS2taX2N3d3dSWHMyZWdTcm84Q3I5ckdBUzF6RXBxZm5GOHdadThqV3hHY05OWmxfbVJsYS1lZm52bmJWTVNEZGQyRGVldjlKZHhOdmlTbDd3X0YxMzQyeUl4T09fbXZm?oc=5",
+          "source": "ANSA",
+          "publishedAt": "2026-12-30T07:20:00.000Z"
+        },
         {
           "title": "Saipem, contratto offshore fino a 3 mld dollari in Africa subsahariana",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONzFSbzBaYzhFVUVmbF9TMTZHaU1qd25jc2lta1hVLVJoRnRqZW1jb2hULXVxLUQ4TERqTE5qOHdYZURDS1Z6VGNIbHhFeXVkbE5Zc1VxbEh1WE1KelpkRTBSaG9BZS1JelhuUzBjUlY3UnNVb2xDMWxILXQ0REFxTWVSVXlESG1vYjZ3ZEczYXl6LXNoMFBCSnc2WEJWZ0d4eEY1dURWOHlndVVNdzZxRVZzN2JnQTladUQzNFNBWUlodw?oc=5",
@@ -185,36 +215,6 @@
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yQW5SUWtrTEpiUHpLeGtFQUtxbGkzLU1OTUZ4aFB1SnE4bHVXd1JtdzhHVzA4T0oxM01JcERIVjVUOHJlMnVLbXJScG14UVNHNVJDMGFJc1ZJVHJrQ1RrQXhkQzl0SVRxX2FYMXByRnA4NS1XTjFJQmpBdw?oc=5",
           "source": "OilGas News",
           "publishedAt": "2026-11-30T08:00:00.000Z"
-        },
-        {
-          "title": "Saipem, contratti offshore da 650 milioni con Aramco",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHlOSEg2UDVQcEY4UHRJZkRZbzF5b013eXFfN0VSRjYyQllfZk04eDhQcmcwZ1hpM3ZadVZUMWNLeGRwUmc4SWhFZnlTb1c3cjB5d294b2w3Qm8xS0Fvb0hIRmxuZ29fYjE5WmhEak16dWxXbWRMZ0xQUHJRS21laVBmMHZWNFBzTjlFX1Y0NHE?oc=5",
-          "source": "Messaggero Marittimo",
-          "publishedAt": "2026-11-26T08:00:00.000Z"
-        },
-        {
-          "title": "Saipem si aggiudica due nuovi contratti offshore da Aramco per 650 milioni di dollari",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeTNNVmpWSWdmb1dZbGVXOWZrZFN5UU10MUZwX0c4RERIYWlHRmZ4TmQ0RENCei1DcXdyYjhNSTMtaDlTTVdjYU1BLWZORWJuSldGQjlIR2l5eTdTYVR2Z1g0N1g4WlpIdWJvOEExM0c2V0ZyTVVqWllzYmdRU211X0JRNUhtVFpPRDRIRUJrelZmYkNpa3c0bk1TaHBGNlc2T19Ld3JTc3dhaDg3NlE?oc=5",
-          "source": "Shipmag",
-          "publishedAt": "2026-11-26T08:00:00.000Z"
-        },
-        {
-          "title": "Saipem si aggiudica due nuovi contratti offshore in Arabia Saudita da Aramco",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMG1YRVJaWHN6VjRFUG92cVJjcHpfd0pQb3FfN1h6VXdjTFpOczNIaE5EYmtHeFFTdnhETWNpOTVaQ3J2UmZSY25zU1JQSVZIM08zOUFCSEU2NVFzV201a3RzWnVOZi05aHdMcDZ4bW1IN2JJZmdfZXNRSEMyTUJyWDdxQzB0clZpWGl1ZjNMbXJRVTVKVUd2dTFmWnF5OUJTTUJBZE5yaDVqYWs2UXhBenNyai1wYy1LbzZIX1I3dURzX005am9HOQ?oc=5",
-          "source": "Milano Finanza",
-          "publishedAt": "2026-11-25T08:00:00.000Z"
-        },
-        {
-          "title": "Saipem, due nuovi contratti offshore in Arabia Saudita",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3M3NWgtc1dWcnZCUFY1T0VLZGF3M21rWFNOUmZMdXMwdjlBSXBTb05tSkFWQWcwbkVYaFVLQnZXdkUwbnpiMXU0cWpBTjNFd0VBRzNWX2Fuc3pNdVRBMllNemVUckFNcVF6S2JiT3RWY2JWSW1zUnF2N05ac1RBUDlMckFGY2lXX05CQWllMkpBbTlRQXNVbTBVVjhFVzNY?oc=5",
-          "source": "SoldiOnline.it",
-          "publishedAt": "2026-11-25T08:00:00.000Z"
-        },
-        {
-          "title": "Saipem: contratti offshore con Aramco in Arabia Saudita per 650 mln$",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUXJlNUhjZWI1NGJ0TjdEclNLTnlvUTJlemxENzhFRVNzT1FES2I3d1QwVGlidzlDcWg1M1hSTGFwTWpfSHNQMzljRXRPNjV3ejQ1dFgyQkN3VmxRemVPM0FwajZIRE9pcVB0M3NXYjJrWFlzSFBGOVo1ZENjUDVoLS0wNThGTk50RU01SWRuX29GZ3Zfc1Ew?oc=5",
-          "source": "Borse.it",
-          "publishedAt": "2026-11-25T08:00:00.000Z"
         }
       ]
     },
