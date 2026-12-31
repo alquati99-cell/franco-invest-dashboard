@@ -1,36 +1,330 @@
 {
-  "generatedAt": "2026-12-31T14:23:26.895Z",
+  "generatedAt": "2026-12-31T21:50:47.809Z",
   "source": "Google News RSS",
   "topics": [
     {
       "id": "eni",
       "label": "ENI",
-      "items": []
+      "items": [
+        {
+          "title": "Le azioni Eni avanzano grazie al sostegno degli acquirenti e al momentum rialzista",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY0x4QXRvbVVmcXM0bVA0YXRIeVd0Z2FMdzFlZ0hYcTQ2N3F2TGdvUGpFWXlWODF6dzRTd2E4WG0teXgyX211R1BSOThDckh1NnkyZlp2N0t1RmxCSGFfMDh1WUM0TFZqZlh5NkIteUZaWDFqSk1yZnJqR3Z1M29Tdko3cm15Q1hQ?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-30T14:41:24.000Z"
+        },
+        {
+          "title": "Eni ha acquistato azioni ordinarie proprie per EUR93 milioni",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNVV1eXpaV2U3SDIzdnEtTC1RX1RoYmc5czMzcFlKYnpJeklaMlE2b0FQYkJlbmxrVlliaHlHRjEzVkFqS1duRklHdHhuQ0I4b2N6bm80NUtRSXN4SVA1bUtCWDJscUtuNFBjMi1xcnVYQW04ejFTZXZWNEpFMzYyRU5Cd0ttcUFVSUJXNWx5VDgxdEhEbXBKQmhueUFiVkM0VUZvdWNnTGJscGZBR0lLS1VtakcwQQ?oc=5",
+          "source": "MarketScreener Italia",
+          "publishedAt": "2026-12-30T12:56:06.000Z"
+        },
+        {
+          "title": "Il titolo Eni supererà la resistenza a €24,85 grazie ai segnali di slancio rialzista?",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd24yNVZDSjhZRHpBb3NqN2N1NXN5Zk5JSDViMDlodVA3TkhKVDhRWWN6QjZFbDdCUWwxRTZyVEQ1Y2FRMjY5NFROTmI4RHphM252UXJXcFR5ZHIzZ2lSVGdUbGNMWVp4U09ydDZRNmV4SmVITEthM1YxRkNfczAtQ09GZVdfaUZfc1NSaDBmVEs?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-29T08:18:33.000Z"
+        },
+        {
+          "title": "Eni prosegue i riacquisti e rileva azioni proprie per EUR155 milioni",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbHEzLW5Bdm8xSEVJZzZFMXBRNXI4ZTVnRTJxSjNOZVVocFYzQ01LdHFZWVZWLWtqLUR5dU9qbnk0UF9HVTFNVTZfS1FkNFV0OUpITXpNTkV2RFUzd3M5OXZ0akRYTG00eXJEZWhPVnVFRUNrNll4Tk5IWVE3c1czSjhyTzR5T3hpdXB5Q3pzdERQYUdKdmZOdlFuTnVmZFBtS0gwbGVRVU1PaC1nWlA1cGVSc2pTTHlyQnhrUUp4Y0k?oc=5",
+          "source": "MarketScreener Italia",
+          "publishedAt": "2026-12-23T11:41:08.000Z"
+        },
+        {
+          "title": "Eni, buyback di 5,07 milioni di azioni tra l'8 e l'11 dicembre",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUkh2Q09DVU1IX0FYdFJnbWFjU244Q2p0aHAwajBuRTNMdmN5ajYxX0RZeWx1Z29KVFd0blBsNDJKNzRhT1pnaHRkOUZvWTRhSmtveEl0clBoSk1reDVrS3paZU82dzBQVDRaMnozU090bHNia09aNDQ0SFpOcm44bVpDUURJWTZTd0NadXBCc3ZqX3MxR2FhTHdUZVdHMWJtRkNBMXlaNU1FaEMxRWdZ?oc=5",
+          "source": "la Repubblica",
+          "publishedAt": "2026-12-16T13:13:00.000Z"
+        },
+        {
+          "title": "Dividendi ENI: tutte le cedole dal 2000",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQTg2QjBGTV9nVHJmMHRBZVZlb0hPVFpwVHRwNmROQlFaZWJMRTdhWEhNZ3FROEUyb3MtRnVLUjJYR0xCVmxXMHFJU3B1QVdKTVdFLW9QNmk5ZEU4eEotcVZITHdYTUtQcnVrMXdBSVlNZFRMa3pGRU92VTJhakNZcWVYSQ?oc=5",
+          "source": "SoldiOnline.it",
+          "publishedAt": "2026-12-16T08:00:00.000Z"
+        },
+        {
+          "title": "Eni ha concluso la terza fase del piano di azionariato diffuso",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWVB6SF9xTWVPYy1UYlZfOUJkUEU1eWJmcG5hd3lWdGxndVNnOTlGeXhLS083UHhoRlRXZlh3cnptSTB5aXU4R2pkUjBKN1lkQnI0MmVnZVFjUUluTTVKZ2p3T09mVzdoSkVkMGpObHNmeEFHUHpmSXBPdFRaOVBWRENITWwyMGVWVFJkNHlJcE5KVDhPZkwwZmxnamU1dE4tUUZheHVNYldpZTY1NUlfdE1xTlhYcHZl?oc=5",
+          "source": "MarketScreener Italia",
+          "publishedAt": "2026-12-15T12:44:29.000Z"
+        },
+        {
+          "title": "Eni conclude con successo la terza fase del Piano di Azionariato Diffuso",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWTlxQlBlWGRPXzNfVzJacTVqNjI4R0Njd0JVUGVaWWt6Z2cydnJ3ak9TdmlhREdZOVdma0EybFM5Z3JaV2lyZ0QwcUdZckJxZ1BGM3BXZF9jMHdERHdJNXlMOVE5M2tJVkc2OUxmRkNxbDBGOWF3YmVPR2F6UWFjU0syUkR3YXR5WFlGOGtEZW1nQ2wxb3hXNlNLdHZWUkhOS2JhSlZzUGl4Y2ZyNDhDcEJaNGFESmJ3a1VWTzZOWE5YclpVeGlIRHJVNVYtWUxYZFdLMm1KXzNnQ1AxdThVblNiMXlwNl9oWUVCVG1B?oc=5",
+          "source": "Borsa Italiana",
+          "publishedAt": "2026-12-15T08:00:00.000Z"
+        }
+      ]
     },
     {
       "id": "enel",
       "label": "ENEL",
-      "items": []
+      "items": [
+        {
+          "title": "Analisi tecnica delle azioni Constellation Energy: i venditori restano in controllo mentre viene testato il supporto a $262,01",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPckxFR1duQmZ4bU1UZFJudU5Qckt3QkpQdk1UYlZWdVpIN3dDZjE4TTBkSFJELUhjWGR3V2RiTk1DUVg4cnZOMnJ2MDdKYnNSUXFlV0g5bXNoR2NqUmF2QVZJYXJFN3ByUlZZOXN6eGlvZ1JzRmotS2VXODhOcVdMVGs2SUljb0pHdFh0NkdkWXdwX1BYVjNOb2s0QWdhM1dY?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-30T19:47:57.000Z"
+        },
+        {
+          "title": "Idroelettrico, Equita stima utili più bassi per A2A, Iren ed Enel con i contratti obbligatori",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR1V3OXdBT00yV3I2dWdkZVZfa3NfSlJ2Q1lOc1lFVk5PcHFzS0R0d3h6NVhjR2hJZS1wdGZpLVFvRHotZ1JJeVE0NGZZc3NVa1gyd1Nvb1dsTmhXX084ZHBMVmRtYzhHRzY4NWlXdko1SjAxQmlmZml4WlEyY0s0RXd3UXJMYmdfTDBjR2Q4ZzV3TUxKRmJ3NUR6YlBINHh1REdseWhZSQ?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-30T17:50:27.000Z"
+        },
+        {
+          "title": "Cosa si cela dietro l'ultimo rialzo del 3,4% delle azioni di NRG Energy?",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVkVYUkN5OG1lWXZwYXY4eklBcGU2cjFtR00wRFl3b1diVTJMRWdoQkhvNFBkZDI5MDlzYXZ2UGx1aDh4R0xGVkI3TVhZcGdiYVdmYVMwd19ZZS1MLWRGbzBnelpxTUhvR2lNaVNpeGdtVFMzSTNNR1BMLWQ5OHc3MzJ6bXpfeDVFcndjR2l6VlFsQQ?oc=5",
+          "source": "Traders Union",
+          "publishedAt": "2026-12-30T14:51:05.000Z"
+        },
+        {
+          "title": "Utility in calo a Piazza Affari, Equita: articolo 78 su idroelettrico pesa poco sui conti, ma c'è incertezza",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZ1FnTjJ6WXJYRlZNTk1GTThvUEdITm9JOUFQZk9EX1Vmc2hwQVVFTkRyTlVpQzVnUzJ6RDhsR1pseDZpYlpsZ1dMalVrcDVmT1p4LW4tRUl3SUNBZWxEMk5JWmJNYklwWmlmeDRmaGNqZHBVdkwxNnZLemctbEQ5WXkwb0o3Q0dzcGVvaUZZLV9TeEJOdXQ4LVFzLXFiOG9ZVFZYT1VJdFQ5VG16YWgwY0Q1S1hENUhrc0RNbVpCNHE5MzBQYjRqNVM0a1FVZndCTEVoMUlHa2t6OUZ3dXFYc0s1WmQteTBCa183RnBmNGRQb19FYUtFZnJpQzZXOHdVWklwWHZhU0JHWU1LZWVvYzU0RFpIOE15eHNnRFlWSnFSSjA?oc=5",
+          "source": "Borsa Italiana",
+          "publishedAt": "2026-12-18T08:00:00.000Z"
+        },
+        {
+          "title": "Selloff sulle utilities: A2A (-6%), Enel (-2,4%), giù Iren ed Hera: ecco perché. Gli analisti",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQekg2SnBXWDQzcjBmOS16VmlrNGtIUlp4U000NXRoc2JfODVtWW5ZdG5CNHByeVhnOTVGZGpidVVjMWE0SU1mRXgxRDQwT2xnX2JoR1FSSDRXaVNCMENXNHQ1S0htelZSTWZJdF9pc3kzR0gwZHkzdXhsYmM3YUV1elV4ZEkwNkttRTRZalFwZFRzOFhJd0FKN09DQ2I0LU42MlA3UHhkdTlucE84?oc=5",
+          "source": "Milano Finanza",
+          "publishedAt": "2026-12-18T08:00:00.000Z"
+        },
+        {
+          "title": "Enel SpA (BIT:ENEL) ha acquisito da Excelsior Energy Capital LP un parco eolico da 205 MW negli Stati Uniti per circa 360 Mio USD.",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcWRGb1Njcm1ON1hxUnNoTGlQNGdETW9wLW9rZkhCVk1XcXZaaVVuOHhiMFJia21CaWJGRUcxeDRhVUIwbEJjVUNxalp6T1BnQld0eTJEMEFxVDJOYzZGVS0tRGF3bmd1emZuM3FqbVlFc1lSRy1OSW54d3dOLUFZRWJWT051YjJsQ19vMmkxd0daQVFNdE9pM2NkNXplSkJFaXpZR0Y5b3RvSTdBZ0lQTFBWSW5HM1d1NlBJRHUyTGFfbEZILUNrV0VlNXZhNXN0V1hHU3QtaVRQNWdpN1AwaDZiS2xxM24y?oc=5",
+          "source": "MarketScreener Italia",
+          "publishedAt": "2026-12-16T23:00:00.000Z"
+        },
+        {
+          "title": "Dopo il rally, il titolo Enel può salire ancora?",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFdhamt4TVNOaHBQUGlmc0RxbjlHMTlZUEN3UDhDby1GVnk0V1pOMG8yVmh0MVpVVHVrVkZNSXprbEZBRzIwS1h6RkxuZFpCbDM1NXA5OFVvdVlRRDN1S0xPcW1RUkNLdUt6ZUQwbnFRdmtsQldybXBrSkVackQyRUU3M05Rc0g4WldzTU9zdw?oc=5",
+          "source": "Morningstar",
+          "publishedAt": "2026-12-14T08:00:00.000Z"
+        },
+        {
+          "title": "Enel tra le utility da comprare nel 2027: un anno a due facce secondo JP Morgan. Tutti i nuovi target price",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNYjd5R3dnMS1SbWNqM3J2SXllR0tOMFRjTnlrMHc2NnphOHBQN212M3RZaHhnX05XRnhyaXpUTm4yMzYzOWRlV2dOSldqRTJVb2dIUkhrbE5Ha2MzNmFQYmRZRkRJZnlndVFXY2stdlZtZHJ2bXcyZC1iWGhqSWlZRTZEb1FUMGt3RlRzajZZdzRvSHBFd0hrMnlxaE1TNTZ4UFlWQkNJYWIyY0Q3MVBJNmJaekU4R1pVRUc4M2tzLVVUczFSc1VPaUZVeC16NDRIZ3NfdlZJeUt0TkhfNW43QmRWR0RqdzA?oc=5",
+          "source": "Milano Finanza",
+          "publishedAt": "2026-12-10T08:00:00.000Z"
+        }
+      ]
     },
     {
       "id": "snam",
       "label": "SNAM",
-      "items": []
+      "items": [
+        {
+          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SMFYxbTZIZEI4aGJKSlBMQ01UZ2JpRmtxbDNzVG5KcmZBTlplTjRrN2FKclRTNmhTblhKcVRBLUdxcm8xR3NmYzF0RGUwSUlyRG4tdUZNRDFHWGVxX3JsOV9INV9xQQ?oc=5",
+          "source": "Staffetta Quotidiana",
+          "publishedAt": "2026-12-31T10:32:10.000Z"
+        },
+        {
+          "title": "Snam, 85 anni di energia: dalla prima rete del gas al sistema integrato del futuro",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa3RIVE96VHc1TWdwRGRXRFFhRjBLTVJRZlVPZFc5c2tNQ0tEcG5lNEpXUVZ3RmJyTi1NMENjUFdyOFdFQUFrLU94MTY0bXE2SmdrVlpXRmlSMk1yTm9Jbjk5SExOLTN4T0VLQlVSdy1fOU14czhUOXRlSFlVRV9rZF83S2x5azlfWlpLZXdJd0Z5ZExERTJ4d0N6d2xCWmJPSmZYMDZQMWNVbHBhckpDSmhlS0RyZmpnQnl3Ykgza0xxZVR2aDFGY9IB0AFBVV95cUxQU2EweGJadWJWZS1yRHdUMnVtY3VwMUJXNG5RU3FuMGNoMWp5Y1psUVJmUE1XSjlfQ1VndzFnZzFTRHp1YUp3OU1TeTRsYm9selFZLTRyaWRfWXAzV0NTUFVvNkJoeVQ1RlBIanVqNXNndldYZlNyRHdJWjN4eldwUUxwMzBwd3czU3ozS1RTUU1LSjZ3MEpvR1BrQzQyQTVrcTJNd2tTaFdwMDBtTWVscXBJZktvY3Z5a2JGQWJMLVFGSDVmc3FMTy03YnptQVhY?oc=5",
+          "source": "L'Unione Sarda",
+          "publishedAt": "2026-12-26T15:00:00.000Z"
+        },
+        {
+          "title": "Snam cede Bioenerys Agri al consorzio F2i e Femo Gas; corrispettivo stimato a €635 milioni, closing nel primo semestre 2027",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPUllSZUEzbDg1WnNDODZqOWwwX0lWT05SZzJOWlluUU5yektHajQwcU1VY1Z1Y2VpQjN6OEhwSHUzVHlwZmxIUWV6cXl4YkZvUzZXdFl2U1FyVU1SVk4xOHZQVnNvNnVWbjdNZzl0Y0dTRUhpWmxVZ0dZenR5WFdvRUlUaFBuaHl5VGVuQkMzdEZxTVhDX05VcnBuRGV0bXROZE8zZUFZY3lla3JoYzUxd0ttTmJFbW9ERm4tczNGZEh5V2lrcFFMcjBUNnVXTFFBcktSeG5yV3hTazFZS3dHdlA3bG9HUk5pWW1sMkYwT2ZOMGxCclJWU3pmUWZQak52azJjcVFDX3F2dW9tbDRlSllB?oc=5",
+          "source": "Il Giornale d'Italia",
+          "publishedAt": "2026-12-26T11:05:15.000Z"
+        },
+        {
+          "title": "Bosco urbano di Crotone, il contratto passa da Arbolia a Snam Rete Gas: l'associazione Piantiamola chiede chiarimenti al Comune",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNVZubC15My1vUnB5d05JSS0zaGZMQ0Fld1hLYkJoQUhyYlRoYnhXS0ZOTEZmb240T2NMSUJ5SU9Vcmg0dmQxb1hkMkJoT3RPTEVHdXJWdWNaRlFtcnpRY0RHUjhIdjdEYzhiV3ppQ2NqT2JJbHh0ZFhVajAxRUJPZW9RTkRWeFRsTTFVWGRKV0hjY003TWtoQkZrb1d5NElCOHRVNWM2R3pCM3RpcTlxcFpscmRScHhleWlDd2RWTnlvQ0ozc0R0LW82QkdINlZTY0xXZnVfRE1wUC1uSk9Hb1pLRFMxTGM5MllUTFVnSXdrclU?oc=5",
+          "source": "CrotoneNews",
+          "publishedAt": "2026-12-16T08:40:26.000Z"
+        },
+        {
+          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oMXUtMEg3ZGRZVTc3WEpFcW82VkdITHJsdEVJTEVOYjk0b2R6ZkxHbF9TX0NRY3lkVVRXV05jNmluaTVLWUttd2FMWkRPeHRMUUhPNDdoblR4bEE2NGNkNGREazlkZw?oc=5",
+          "source": "Staffetta Quotidiana",
+          "publishedAt": "2026-12-15T11:07:26.000Z"
+        },
+        {
+          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uc3lUcUtZZXNlanllWlpZeXhkN0tTa3FSODdBV1JMS1drbEU0UDdaa3h1WF9Gb1lJemttV2ZPNENLOHMzckRKeVRkbFl2UmJfcWNvVGlVRUVTTmdHdHYyb3hVdGhpQQ?oc=5",
+          "source": "Staffetta Quotidiana",
+          "publishedAt": "2026-12-07T10:24:56.000Z"
+        },
+        {
+          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQeUlqdnAxd19mYTlHQlg2TnRjUUhWWVZfUjk2aHg2dkxPUDNLc2FRbko5WDBYQVREOWJXRGNlWW5hMVg4WnFOWmFrOHh0OUNtc0dLRXQ3bzV6bXM5ZXRGS2F0dzhKOWR1UjRuZER2cmFyTE9xV0Y4?oc=5",
+          "source": "Staffetta Quotidiana",
+          "publishedAt": "2026-12-03T01:36:25.000Z"
+        },
+        {
+          "title": "Bilancio quotidiano del gas trasportato da Snam Rete Gas",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wRmdzc2tYdVBzdUxva1VEc3dYclVGaXRsajltZWU4VmNMdXlRanN4bzZ2UUhzaE5ZMWw4aVhHNGZjWll5U3hHMk1ETGxLTUtiNUYyQkFCSjZoMjdZYmJqNjQtVWo4Zw?oc=5",
+          "source": "Staffetta Quotidiana",
+          "publishedAt": "2026-11-27T11:15:01.000Z"
+        }
+      ]
     },
     {
       "id": "saipem",
       "label": "Saipem",
-      "items": []
+      "items": [
+        {
+          "title": "Azioni Saipem: +1,3%, contratto offshore da 3 miliardi di dollari in Africa (30 dicembre 2026)",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX05qOS1ONTlOdGJRdUdpYU5pLUU3bUZBSmtlRnQwaFA3RlhDS2doLXFXNGc5SjVNcENDaFBQZVZFcFRabEZiSW93YWhVVFB4SThfTTBxMThIMTFKcG1IRHB3SWxzQ3NheGlXRnQyX2NGRWdHLTNMczNJUWlhRVY2SWdYRmRFWnZTZzNVTWthTjUzcUVr?oc=5",
+          "source": "Finanza Report",
+          "publishedAt": "2026-12-30T14:37:00.000Z"
+        },
+        {
+          "title": "Saipem, maxi contratto nell’Africa subsahariana. Vale 3 miliardi di dollari",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnVCTXMyQm91MlJJUktiRGlvcjVkWDM5ZE5VLXJOTENUanc4SjVnNy1mVFV5SS1lU2lzNS1kYy1OenVFV2ZudC1meUVpX1MtWXJnOEVwZ0RoeXVsTHVxeXRlT2txNjVCN3Z1anRXNjBYWDdsR05lRGcxc010Nm9tb3RhZm84MWtKbnY2ZUp3?oc=5",
+          "source": "Forbes Italia",
+          "publishedAt": "2026-12-30T10:40:47.000Z"
+        },
+        {
+          "title": "Saipem in vetta al Ftse Mib: contratto offshore da 3 miliardi di dollari nell'Africa subsahariana",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORU5STWVBM3RFRTQzZmZzbTliQ0RwMzdya3RKOXUyZHlpOERhQ20xOUFCX3VtQjk0QTY4elNWMkcxREI2dG44VzBDdm5Jcmk1cjU2Zmk0Vk0xdXJsbjJHSkpVNFZ5bkk4T2UtTzdJQUpxTlZQb2U0bnEwOVVyUHpPSFlTODV2SVlncWkzRlBWSGlzMHYwdGZOSzRXWHFLLUZqVzdmQmxwQzcya2hobnNDd3piS1RzdHlOdDg3M1dUdVVkenc?oc=5",
+          "source": "FIRSTonline",
+          "publishedAt": "2026-12-30T10:18:46.000Z"
+        },
+        {
+          "title": "Saipem si aggiudica un maxi-contratto offshore da 3 miliardi: cosa significa la prima tranche da 600 milioni",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWXhCQ1hzUjEtaVI5QnV6UEdkWTZsSUpULXdDWXFjbm1kM19UQUJVSG5pdGpFcDBPdXdVU2ZoWnN2aGRRbDdUYTdJTmg5RXZnWnhyQ3BBTDk5NnN6WGNLZDl4U0RuRUJKbDltUmlsTGtYemJ4VXM3NVJ0bl9WM21icXVKNUZXX2tBaVcyWFdGNGVrdWp6czlkMnhYNUVYcVR3aEh1QlBRM1pXM3NaUzI4cFN0ckxPOGlodm9pU1p0UEg5TVQ1dVpyMw?oc=5",
+          "source": "SoldiOnline.it",
+          "publishedAt": "2026-12-30T07:27:00.000Z"
+        },
+        {
+          "title": "A Saipem contratto offshore in Africa subsahariana da 3 miliardi dollari",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZ0w5THQwQ2hmMWpOTFJKclFZTXJyVWFHNTlPMk9zdGJtaDZhU0t0eXNkcmxTMkFpRENEc2Jma1ZGVjhLZVM0d25fWC10clpnLVBLUEpYbnVIRTRjenlzbHp5Z01jMXNjelRidmc5RlloTmU2RFMtMDNMNWFyNDJnNGVJcG14SVUtTGZ5UE5xck5VNS0wczJqb3dGQUwxdVJTQVF0Zm8yZElqekN2NzFXaHFnQlZBTHdkbmVPR0hpckZrNElUMGVUWDMwdm1hVjI5cW1na2JYWHdmLTdHYWwyeFViTGJRTGV3RnpIbWpZNDF4TUlpM241RzlwQdIBgAJBVV95cUxPcXlnWVN6VVJUd0daOVNSOWg1Qk02RnViSWY0VGlyWFd4VnhfVHdxZHJrVnJER0pqZ0RJRi0zV2djQlVnVDdheEE2TXBEVEdhTVduNTFsTHNmZlI2Z0NONS1uTWR2QkNfQ1VsNHQtS0puR2k3Y2hhd3lXUDB2X1BhUmhlWi1VMVk0WTdQeWxacmxBRzFXdFFxUGRud2M4UW9XS2taX2N3d3dSWHMyZWdTcm84Q3I5ckdBUzF6RXBxZm5GOHdadThqV3hHY05OWmxfbVJsYS1lZm52bmJWTVNEZGQyRGVldjlKZHhOdmlTbDd3X0YxMzQyeUl4T09fbXZm?oc=5",
+          "source": "ANSA",
+          "publishedAt": "2026-12-30T07:20:00.000Z"
+        },
+        {
+          "title": "Saipem, contratto offshore fino a 3 mld dollari in Africa subsahariana",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONzFSbzBaYzhFVUVmbF9TMTZHaU1qd25jc2lta1hVLVJoRnRqZW1jb2hULXVxLUQ4TERqTE5qOHdYZURDS1Z6VGNIbHhFeXVkbE5Zc1VxbEh1WE1KelpkRTBSaG9BZS1JelhuUzBjUlY3UnNVb2xDMWxILXQ0REFxTWVSVXlESG1vYjZ3ZEczYXl6LXNoMFBCSnc2WEJWZ0d4eEY1dURWOHlndVVNdzZxRVZzN2JnQTladUQzNFNBWUlodw?oc=5",
+          "source": "MarketScreener Italia",
+          "publishedAt": "2026-12-29T17:23:18.000Z"
+        },
+        {
+          "title": "Saipem rafforza la presenza in Arabia: due contratti da 650 milioni con Aramco",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94SkJmbkZOOEVmTHprVTNKWDRTMnQ5c09JT19BVWN3Z3hfblNsb3BSek9QTGszaEpieHU2VlJmeTRNeXN3RThjN254VmEwZTNhamNlQkdfdnNjWEhkVWFnZGN0LVRYMnVz?oc=5",
+          "source": "La Verità",
+          "publishedAt": "2026-12-01T08:00:00.000Z"
+        },
+        {
+          "title": "Due nuovi contratti per Saipem in Arabia Saudita",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5yQW5SUWtrTEpiUHpLeGtFQUtxbGkzLU1OTUZ4aFB1SnE4bHVXd1JtdzhHVzA4T0oxM01JcERIVjVUOHJlMnVLbXJScG14UVNHNVJDMGFJc1ZJVHJrQ1RrQXhkQzl0SVRxX2FYMXByRnA4NS1XTjFJQmpBdw?oc=5",
+          "source": "OilGas News",
+          "publishedAt": "2026-11-30T08:00:00.000Z"
+        }
+      ]
     },
     {
       "id": "banks",
       "label": "Banche ITA",
-      "items": []
+      "items": [
+        {
+          "title": "Banche: da Intesa-Mps a UniCredit-Commerzbank, il risiko che ridisegna il settore",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYVpLTUVqc29ST25WeGN1U1NFMURsbjZHeVp5VmVIeGxXRmo1ZVZ3R2dCZ3d6Z3F4dS1Ud0YyQWNKWmlSQUNNZVlYOHFVbENnTk9HS00wWmZoc29Ib2hzTWpKOExteVZvZUFSdmowNzRDWERBaWNZLU42Q19WUl9SUWZaNFBGUmlnWTdOS29PdlZUNW83SmgxbWN6UjhZWEVWdlI4Uw?oc=5",
+          "source": "Ore12",
+          "publishedAt": "2026-12-28T16:56:01.000Z"
+        },
+        {
+          "title": "Risiko, un 2026 scintillante per le banche: da Intesa-Mps a Unicredit-Commerz, le mosse che hanno cambiato il volto della finanza. E non è finita",
+          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTmxyamMwUlBoOGJld3dzSnRTeXc3OU5GeGxsRjlYb0xtNjZnZHhsMHZsYXphbU8yZFZEX21TanRyeng4STZ6dzZfemJPZXVwQXFTeDlUVUhBWWVmWXlIaGx2LXBEQ1JUTU1pcWQyV1dJdGg3elk5VmtQVklRZWM2X2NSM296T2FIRVc4Wl9BTVFUMkwtdkg3ME9uYnFhRXMtdjBwbllYZWhFOUFoOHBHVUJxckJNYlRJSF9SREVFdHpfOGd3VU1obmpEcGpXR2ZNUlQ2RzBxQlFfUDYzNXVWdXBfSTVseWxuTUowUW14bFdTVElONkk3SWFYWlBxVVh6?oc=5",
+          "source": "FIRSTonline",
+          "publishedAt": "2026-12-26T05:40:00.000Z"
+        },
+        {
+          "title": "Intesa e Unicredit, l'anno delle mosse finali: ecco cosa accadrà con Montepaschi e Commerzbank",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQTmJQUDFUTGVlTWxiTDZaQk1Db1h2Um1yeEtveXUtSEpyY2Q2bE15cGxNS3VHTC1rSFhrWE81ZmR1azdoTXpYQUdROVhMWE84UlVVOEJvQzFqOWdKTm1PLXA5NW8zN3VFZHltR1U3ak83ckVrMjNnQmNCQVZtZ3U5REhTY2JxQWVCYjlxX2xuYnV0cmZocEhRT3dycEdPVkdUT1UyR21uZ0dpZUZ1T2k0T1hnSFdiUExKRnZoSGU0RE9LRFRtT1Q0cklJb3NIczl6alZzUjZ5ZUJRbnBFeVdLUFdFMFJOQzVDTHlUYmhkekkyaEM0djJDLU8zSm5yS1JOMk1zWnFyREotaC1FQkZ5ckMtTkIzWkNDMzU00gGgAkFVX3lxTE5fZUNnVDF4WFRQWWEwQmpXNkU4QXZibnlHVTBmVURDSUcyZFhNcWRhaUIwMUwwY05FZUFyanBHU3k1cDJla1dZYlBVWEpYbjVHbzczTnRTdWM1QVFrbi1uY05qc0VSOHVyejhUaTNPUVNGVndaYUlCUkJjZzN6emVRdC1zMTEwZEVfVl9CMHpzM2hvLVpXaVFEZ3JsZlRiUHFnSGstc1ZWZFhQU0NlRlBBLTZoNFhBYWVwcU1EajMwSTdGM0FFZVhreXh0enlQRjkxMmpzak9TU1RRSGlEQnVkd3pBMUR0NXZ1cjJ6Tjd1YTNxT0xvN295a3VzQVFqd1I4NldsdWhHSXdPNi1NR2RPN3hPNWRodWszbURsQmFveA?oc=5",
+          "source": "Corriere della Sera",
+          "publishedAt": "2026-12-23T06:43:00.000Z"
+        },
+        {
+          "title": "Banche italiane, derivati Otc oltre 20.200 miliardi di dollari a giugno",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNXk0UzZvVHB3LTk3S1F2NG84MG0yQjVBZ0JSMGVfT24tN0htNFJjcGU3TW83d1l6UGFEQTdOblVsMk9UU0xZanBuYVJTbG9OUDZvN3NjOTNyMkhuNnJaSXVTT0Y1MzdwdUZUWW9fLVpRaDVraThjT0lZQ0hyak1hSzI4TmRfUUl1YVNIWVFWRUl6TW9Ncm9vdlVhRjQ?oc=5",
+          "source": "Be Bankers",
+          "publishedAt": "2026-12-22T08:29:40.000Z"
+        },
+        {
+          "title": "Risiko bancario, dopo Intesa e UniCredit tocca all’Europa: le banche da seguire nel 2027",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbEJQQ2pCTWkzdWhDMXNSWktwUDdONXFJdWRSTUZlankxdFpTTkt4YmxvRzQxLS1aZW9YNnVuQ2tldUR3MnhxaVJOSXN4ejdEU0ZkdFFVeEtvbHViLWRQclhQRkFhR0tWbExZcnhqRVZSU095MXNRUWxNUWx4Wms1ZTZEU0s3T0o1dFJUaUdDVQ?oc=5",
+          "source": "Forbes Italia",
+          "publishedAt": "2026-12-22T08:00:00.000Z"
+        },
+        {
+          "title": "Banche a picco in Borsa, ecco perché. I due titoli con più upside tra Intesa, Unicredit, Mps, Bpm e Bper",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWkhhSVZUT05IUVZRcDRVOV9OQ3E5UDJVVWtWV3JTemUzNHlmNlBsRjVqckxySEJQX3REa3FIRlBMVEJkM0VxdHN4UXlTZC1iVHZNckFLa3F3OWp1OXlKdUZ4ODh1QXpoTVE2Q3I0UC0tcEJJd094U1M1OWRDVEF2UmVHNFc1SlA4azktS3hIMXdTTU9NNThGY3dWOFFUcktCc1pwWk00Wkc3S29OZmptV2oyOUJsdDc1SXFxS0liRE1xWE1nSGJ4SjYweDY0ZHVfQUFR?oc=5",
+          "source": "FinanzaOnline",
+          "publishedAt": "2026-12-14T08:00:00.000Z"
+        },
+        {
+          "title": "Mps, spinta alle adesioni all’Opas. Intesa Sanpaolo rialza la posta e il conto sale a 33,6 miliardi",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORmEwLW5YVTNBX3dTMzBjREU2MEc3aTZUaldtNGhoUTZRLWswdGNud1VEdEd0aEdZeWc1d1VoZk43WUdiNDBwS0ZxbGo4c1I1OEJUbUdTdXVEZ1prTnRtTDRCdkxOV2hsWms5WkRudm00cjJreWFndTNrN01kYk9sOVppQm0?oc=5",
+          "source": "Quotidiano Nazionale",
+          "publishedAt": "2026-12-09T08:00:00.000Z"
+        },
+        {
+          "title": "Attenzione sulle banche dopo il rilancio di Intesa su Mps",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQODlfSzExSURZT0pNUU9qdUpseE5qbzhYRlRmRWdFOG5BVWtZTkNlSElmYVZnUzNhT3dWbnNhc0JzNHQxdEhpTnoybjFSY0VYMjUycThuUkMyRmZwRnItY01TV3B1bVZKQ19nUHRuUjNtMGpjTWxla1FhLXRUVjZTZEwwRXpwM2Vn?oc=5",
+          "source": "Il Sole 24 ORE",
+          "publishedAt": "2026-12-09T08:00:00.000Z"
+        }
+      ]
     },
     {
       "id": "geopolitics",
       "label": "Geopolitica & Macro",
-      "items": []
+      "items": [
+        {
+          "title": "Borse oggi in diretta | Il Ftse Mib chiude in rialzo dello 0,2% con Inwit, Saipem e Ferrari. Spread Btp-Bund a 108 punti",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPLTdCelBZRVJZX1J4TUNVRU9MVGw1MUJPcEZjb0V2ZWlOdm9VR0JxbWVXM3lXU2RSZW1BbVJNSkIyRGx2RzAta3ZlOEJfLVU2VHpUNWd3T2tKM0xSSjNpNjBSSjNjNGZrOW5yeF9DSUMzOGFUaUo4QmlEdUFraVE3UEo0UUxLNmpvazVFVkNod3Frc0tSUlZQMFhsUDJOODRDdk5CRXFxNE9qU2Z4Q1QycWJMNi1nc3dwWmhkeGJmYVRqNkE3azhVMHFJbWZDS0p4Y3B1eHV0X3NJN244Q3hsLVMwano?oc=5",
+          "source": "Milano Finanza",
+          "publishedAt": "2026-12-30T07:25:00.000Z"
+        },
+        {
+          "title": "Previsioni borsa 2027: scenari e rischi dei prossimi mesi",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OUWppWEMybHpac19sMDFqQk9jTzVPc3V6QnRja3p4U1dwT1luTkRZU1JuMnlvOGNMX2MtemZvU2diaXBXd3pjV0Q0anVWeVc2djdJWk5DOFJHdzl0SUszeXp3aUh1WEwyWVo3Uk50V1o?oc=5",
+          "source": "Investing.com",
+          "publishedAt": "2026-12-29T08:00:00.000Z"
+        },
+        {
+          "title": "BTP a lunga scadenza, i favoriti se la BCE ferma il rialzo dei tassi",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaXZJQVBnWG1WLWxVTUNKRDFEVGptUms4U2hYUGtrQW5ObFl2Mi1oTU1iOHJMTWpLRFZFb3BtZFBERUFfOXVHQVMxVk5pN3pvTWt0a0MwTUUxYTZmSHJMSzViVlZ0ZnpxSkc2Y21HY1FHSzY5UTVCa3dTODZBdVduLW1HdmYwOTEzZVAyVVNXbjZEVGtVV21FR2hiaWVJSUkxeXp2eElYMUIwRS1MaFZTN0Z1djRId0NfQW5YaFhoa0VFTWNNV2pMalZZYXJvRTBSQl9zREs4Mmg?oc=5",
+          "source": "Websim",
+          "publishedAt": "2026-12-17T08:00:00.000Z"
+        },
+        {
+          "title": "Italia tra spread BTP-Bund in calo, settore tech debole e rischio cyber attacchi",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYVJTXzNTTEJFSndwUVAwRFdOQ3ZGck9Xd3QzMTI3QXpmYXR1TXdJblM3cEpSakc1V3UwazA0YTJWN2tTOF9rcW5NV1Z6OWVqUFBtWUN4a1pYWW9zMjlIeGliSmJYbTNwZE1YVzlqalhOdlp6LXBlU2hxS016dlp0OWZWNXpMOEZadHlZWEFpZkh5N0JHczVpQnRjUGFoUmthV2NSUkZidWJvelhl?oc=5",
+          "source": "Websim",
+          "publishedAt": "2026-12-09T08:00:00.000Z"
+        },
+        {
+          "title": "Bond - L'inflazione frena, Spread Bund-BTP sotto quota cento",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRzZQZU1idFpxb09hUG1vdGVzZVltM21xZ3M0NnBVYjAyQVBGc00xT05mQjZoT0VrVVFEQ0xzOU5MUy1GeE9QQVpaem9HZ1FGV0tiaFJXQ1NJWkZObkh5UDJXaEJMekFWNkRnUzFSWTFuTVk1dDliamlIWDJfS0N0cUp3ZjNXZ01YeV9iU0oyQnJta0l1M1o0UmpyOFNFeGI4TWpic2FQNkdiOWh6dDdzbWFoRTA3VUNtV2JUTkZFd3dHRTJqUmo5WFRRUVJPZ2ZJNW9ncU1OVGRXNXJHREJr?oc=5",
+          "source": "Websim",
+          "publishedAt": "2026-12-01T08:00:00.000Z"
+        },
+        {
+          "title": "Borse europee in ordine sparso: cosa pesa prima della Bce",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUnRIZG9PM2pOVXBWdjdFWTVRT3hYTzFXSm9VQUVEQk82LXNZWlRDVjNtbkxxRF9DR1VJSEFDRnE0S3U2SkZyWTNoMXFCSDRxMXBUYmNZaW1QNGw1Mm9vQm1GVGNTbFp2NWtsOWlkS1BOUER5LTQyYnBDd2VHcWxkM0s5ZUV6OTNEdEg3MERIZlRTNzh3ZjYycVFtV3EzUEN4NkhIQlhqakoyZw?oc=5",
+          "source": "SoldiOnline.it",
+          "publishedAt": "2026-10-29T07:00:00.000Z"
+        },
+        {
+          "title": "Borse in calo e spread in tensione, cos’è il rischio Paese che preoccupa improvvisamente gli investitori",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeUozcVlWZEFBZGo5M0l1a0dpTDJGQ3ZKekJnVVcxeTIyV3c3MUp1c1VSTUZGRi1ueTVmYXBxcE9MQ3lud0NINk1NRmFHS3p5ZHRTWVIxY1JqVV9qbkZKdEtGT1RYR0hpX0djYzhFaV90MVZlRkpuNU1xZ20zYzFBTWdlX0xhNmd3dlVwOVlERHBfT3hUYWVPSm5ra0phRERac2tMWU5BeElFX2ZoMW1rVmNNLVBOa1liOTVYVFhUN0tXM3BSTGdfNWxzM2VKU21uTDR4eFlLU2VBUjZKV3l5M08yNkhxTnNJLWFF?oc=5",
+          "source": "Milano Finanza",
+          "publishedAt": "2026-10-19T07:00:00.000Z"
+        },
+        {
+          "title": "BTP: Generali AM cauta nel breve ma promuove i fondamentali. Spread Oat-Bund verso 200?",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdHhiMEpueHhGLXc5QkZXd2FMSVhxbko4cTBnVzFIMDJJRUhmSFNMMHhlYTd6WWF2YWVJWE1sQnRHSUJZQXVhbW5kVnNHZzNvcEhiQVZBNTBhbEY5Q1FLSU5aaFdxdkZsSk5HMVZfX1RiRDNRTUozWC1IWktLOHh0bzN4WXI4Z3NUU3lkcU1YNmVxbHRWekJtZ2NCUV9BWHREUnlXR0pvMnV3QWtmOVgtMXpxZXVGNmFVTHgyM0hVaw?oc=5",
+          "source": "FinanzaOnline",
+          "publishedAt": "2026-10-15T07:00:00.000Z"
+        }
+      ]
     }
   ]
 }
